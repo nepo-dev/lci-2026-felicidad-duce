@@ -219,6 +219,7 @@
 [ext_resource type="Texture2D" uid="uid://b0jm0aavs1cw1" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0066.png" id="206_r4hvm"]
 [ext_resource type="Texture2D" uid="uid://dpmj1sput4cgw" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0067.png" id="207_0npg0"]
 [ext_resource type="Texture2D" uid="uid://oay3yy2l4mbe" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0068.png" id="208_ewueq"]
+[ext_resource type="Script" uid="uid://c4itkq77nxtn0" path="res://scenes/part1/cuadro.gd" id="208_xgcfd"]
 [ext_resource type="Texture2D" uid="uid://d1tt1c60qx0il" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0069.png" id="209_uku8j"]
 [ext_resource type="Texture2D" uid="uid://igohaq5fet1m" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0070.png" id="210_yy0m4"]
 [ext_resource type="Texture2D" uid="uid://ccx0ymv71jbjo" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0071.png" id="211_33g6t"]
@@ -908,6 +909,47 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("201_l0fym")
+}],
+"loop": 0,
+"name": &"giro",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("190_dq44c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_2uqbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_shl1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_3b854")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_0liqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_cmoat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_ha7ds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_5kxey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_yra7v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_ejc1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_taa13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_l0fym")
 }, {
 "duration": 1.0,
 "texture": ExtResource("202_t6i5j")
@@ -942,8 +984,8 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("212_4oinh")
 }],
-"loop": 2,
-"name": &"cuadroFelicidadDuce",
+"loop": 1,
+"name": &"idle_pestañeo",
 "speed": 14.0
 }]
 
@@ -1106,8 +1148,8 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 position = Vector2(726, 730)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_dwrc3")
-animation = &"cuadroFelicidadDuce"
-frame_progress = 0.8654456
+animation = &"idle_pestañeo"
+script = ExtResource("208_xgcfd")
 
 [node name="ParedCuadros" type="Node2D" parent="Beat3" unique_id=1142854656]
 position = Vector2(-3261, 96)
@@ -1342,6 +1384,7 @@ autostart = true
 [connection signal="timeout" from="Beat/Timer" to="Beat" method="stop"]
 [connection signal="finished" from="Beat2" to="Beat3/Cuadro" method="play"]
 [connection signal="timeout" from="Beat2/Timer" to="Beat2" method="stop"]
+[connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
 [connection signal="timeout" from="Beat3/Timer" to="Beat3" method="stop"]
 [connection signal="finished" from="Beat4/EscuelaMonjas/EscuelaMonjasText" to="Beat4/EscuelaMonjas/Timer" method="start"]
 [connection signal="timeout" from="Beat4/EscuelaMonjas/Timer" to="Beat4/EscuelaMonjas/EscuelaMonjasText2" method="set_process_mode" binds= [0]]
