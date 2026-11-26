@@ -1290,6 +1290,7 @@ wait_time = 0.7
 one_shot = true
 
 [node name="EscuelaMonjasText2" parent="Beat4/EscuelaMonjas" unique_id=717508414 instance=ExtResource("10_mk7yd")]
+process_mode = 4
 z_index = 15
 offset_left = 7630.0
 offset_top = 358.0
@@ -1950,7 +1951,7 @@ autostart = true
 [connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
 [connection signal="timeout" from="Beat3/Timer" to="Beat3" method="stop"]
 [connection signal="finished" from="Beat4/EscuelaMonjas/EscuelaMonjasText" to="Beat4/EscuelaMonjas/Timer" method="start"]
-[connection signal="timeout" from="Beat4/EscuelaMonjas/Timer" to="Beat4/EscuelaMonjas/EscuelaMonjasText2" method="set_process_mode" binds= [0]]
+[connection signal="timeout" from="Beat4/EscuelaMonjas/Timer" to="Beat4/EscuelaMonjas/EscuelaMonjasText2" method="animate_text"]
 [connection signal="timeout" from="Beat4/Timer" to="Beat4" method="stop"]
 [connection signal="timeout" from="Beat5/Timer" to="Beat5" method="stop"]
 [connection signal="timeout" from="Beat6/Timer" to="Beat6" method="stop"]

@@ -15,6 +15,10 @@ const CHARACTERS_PER_SECOND: float = 50
 		text_label.text = value
 		_animate_text()
 
+func animate_text() -> void:
+	if process_mode == Node.PROCESS_MODE_DISABLED:
+		process_mode = Node.PROCESS_MODE_INHERIT
+
 func _animate_text() -> void:
 	var tween := create_tween()
 	text_label.visible_ratio = 0
@@ -23,7 +27,3 @@ func _animate_text() -> void:
 
 	tween.tween_property($RichTextLabel, "visible_ratio", 1, duration)
 	tween.tween_callback(finished.emit)
-
-
-func _on_timer_timeout() -> void:
-	pass # Replace with function body.
