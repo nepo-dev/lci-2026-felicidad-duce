@@ -1012,7 +1012,6 @@ scale = Vector2(22.75, 16.84)
 texture = ExtResource("9_arecf")
 
 [node name="fondo" type="Sprite2D" parent="Layer/Parallax2D" unique_id=961638486]
-visible = false
 modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
 z_index = -1
 position = Vector2(15120.001, 736)
@@ -1179,10 +1178,11 @@ transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Cuadro" type="AnimatedSprite2D" parent="Beat3" unique_id=616681379]
+z_index = 1
 position = Vector2(726, 730)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_dwrc3")
-animation = &"idle_pestañeo"
+animation = &"giro"
 script = ExtResource("208_xgcfd")
 
 [node name="ParedCuadros" type="Node2D" parent="Beat3" unique_id=1142854656]
@@ -1197,7 +1197,7 @@ offset_bottom = 858.0
 text = "Fui la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]segunda de seis hermanos[/font][/color] [br]y, como buena hermana mayor, siempre me ocupé de cuidar de mis hermanos y ayudar en los labores del hogar."
 
 [node name="Pared" type="Sprite2D" parent="Beat3/ParedCuadros" unique_id=186456705]
-z_index = 5
+z_index = 10
 position = Vector2(4010, 645)
 scale = Vector2(1.01, 1.01)
 texture = ExtResource("31_x75mo")
