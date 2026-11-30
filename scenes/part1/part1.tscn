@@ -224,6 +224,37 @@
 [ext_resource type="Texture2D" uid="uid://igohaq5fet1m" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0070.png" id="210_yy0m4"]
 [ext_resource type="Texture2D" uid="uid://ccx0ymv71jbjo" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0071.png" id="211_33g6t"]
 [ext_resource type="Texture2D" uid="uid://bbmf8hdvmm7e3" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0072.png" id="212_4oinh"]
+[ext_resource type="Texture2D" uid="uid://cj8n2bvkdw4qh" path="res://scenes/part1/05_Farigola/sprites/felicidad_maleta.png" id="225_42mbo"]
+[ext_resource type="Texture2D" uid="uid://df2xwdsqmei4u" path="res://scenes/part1/05_Farigola/sprites/escola_farigola.png" id="226_qjwcc"]
+[ext_resource type="Texture2D" uid="uid://bew7vd3hne6y7" path="res://scenes/part1/05_Farigola/sprites/arbustos_farigola.png" id="227_0t18b"]
+[ext_resource type="Texture2D" uid="uid://dsc74a7n6ye1h" path="res://scenes/part1/05_Farigola/sprites/feli_maestra_farigola.png" id="228_3aacf"]
+[ext_resource type="Texture2D" uid="uid://21hg8pe2d34" path="res://scenes/part1/05_Farigola/sprites/estudiantas_farigola.png" id="229_e1hxs"]
+[ext_resource type="Texture2D" uid="uid://bmrq8541tdes5" path="res://scenes/part1/06_5Pesetas/Sprite/mapa_gracia.png" id="230_qjwcc"]
+[ext_resource type="Texture2D" uid="uid://c40eylcfvn3ti" path="res://scenes/part1/06_5Pesetas/Sprite/edificios fondo.png" id="231_e1hxs"]
+[ext_resource type="Texture2D" uid="uid://b76wlff6nogql" path="res://scenes/part1/06_5Pesetas/Sprite/mujeres_confusas.png" id="232_jwyun"]
+[ext_resource type="Texture2D" uid="uid://b56iahswjtc6s" path="res://scenes/part1/06_5Pesetas/Sprite/felicity_pesetas.png" id="233_4eujo"]
+[ext_resource type="Texture2D" uid="uid://cypmdveip7qxn" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/mano_fondo.png" id="234_pho7g"]
+[ext_resource type="Texture2D" uid="uid://w1gno4s2lmc2" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/patron1.png" id="235_3mlyr"]
+[ext_resource type="Texture2D" uid="uid://cg6hvyfc3jsn2" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente1_A.png" id="236_4ljeo"]
+[ext_resource type="Texture2D" uid="uid://ypbecg1wkvxj" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente1_B.png" id="237_3mlyr"]
+[ext_resource type="Texture2D" uid="uid://kj3o4tafne5u" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_A.png" id="238_ew6sr"]
+[ext_resource type="Texture2D" uid="uid://cqmq5bb6eljgf" path="res://scenes/part1/08_EscuelaTaller/Sprites/pared_aulataller.png" id="239_xgaed"]
+[ext_resource type="Texture2D" uid="uid://bijs83imcgs0w" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_B.png" id="240_xgaed"]
+[ext_resource type="Texture2D" uid="uid://d3gplb7tcg1a2" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_D.png" id="241_prx7i"]
+[ext_resource type="Texture2D" uid="uid://dbs0tfvt8c827" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumnas_taller_C.png" id="242_6p4fq"]
+[ext_resource type="Texture2D" uid="uid://dwetvccjjou6u" path="res://scenes/part1/08_EscuelaTaller/Sprites/felicity_orgullosa.png" id="243_2e072"]
+[ext_resource type="Texture2D" uid="uid://c0bovr4uyhowi" path="res://scenes/part1/08_EscuelaTaller/Sprites/metodo_feli.png" id="244_f6ei5"]
+[ext_resource type="Texture2D" uid="uid://c8h114k43il7x" path="res://scenes/part1/09_GuerraCivil/Sprites/feli_guerracivil.png" id="245_pou0v"]
+[ext_resource type="Texture2D" uid="uid://dfgahwh0kde78" path="res://scenes/part1/09_GuerraCivil/Sprites/soldados.png" id="246_rbqow"]
+[ext_resource type="Texture2D" uid="uid://by2hnrst24jtu" path="res://scenes/part2/10_Siluetas_Radio/Sprites/revista_abierta.png" id="247_ab6pm"]
+[ext_resource type="Texture2D" uid="uid://blyidwa7wqm4a" path="res://scenes/part2/10_Siluetas_Radio/Sprites/chicas_leyendo.png" id="248_unuuu"]
+[ext_resource type="Texture2D" uid="uid://b57fyadxsjbbs" path="res://scenes/part2/10_Siluetas_Radio/Sprites/pared_radio.png" id="249_dhtr0"]
+[ext_resource type="Texture2D" uid="uid://dc2443xmg00i1" path="res://scenes/part2/10_Siluetas_Radio/Sprites/feli_radio.png" id="250_qyxwx"]
+[ext_resource type="Texture2D" uid="uid://l4gpkwt3jhbk" path="res://scenes/part2/11_Intearccion_Radio/Sprites/radio.png" id="251_4g44h"]
+[ext_resource type="Texture2D" uid="uid://bu68omino1gj7" path="res://scenes/part2/11_Intearccion_Radio/Sprites/ondas_radio.png" id="252_3yyye"]
+[ext_resource type="Texture2D" uid="uid://qhj8efbxmrvs" path="res://scenes/part2/12_Expansion/Sprites/tren.png" id="253_3yyye"]
+[ext_resource type="Texture2D" uid="uid://c6pnspdqag1af" path="res://scenes/part2/12_Expansion/Sprites/alumnas expansion.png" id="254_qtu2c"]
+[ext_resource type="Texture2D" uid="uid://c2dd4d30liwxr" path="res://scenes/part2/12_Expansion/Sprites/edificio expansion.png" id="255_rus5j"]
 
 [sub_resource type="Animation" id="Animation_c37kj"]
 length = 0.001
@@ -1413,6 +1444,341 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
+[node name="Beat8" type="Node2D" parent="." unique_id=1137420932]
+position = Vector2(17321, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Timer" type="Timer" parent="Beat8" unique_id=1706897246]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="FelicidadMaleta" type="Sprite2D" parent="Beat8" unique_id=2086083667]
+z_index = 15
+position = Vector2(-535, 396)
+texture = ExtResource("225_42mbo")
+
+[node name="EscolaFarigola" type="Sprite2D" parent="Beat8" unique_id=941631338]
+position = Vector2(2026, 4.999939)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("226_qjwcc")
+
+[node name="CameraGuide" type="Node2D" parent="Beat8" unique_id=1330417993]
+script = ExtResource("9_rrv0d")
+
+[node name="Beat9" type="Node2D" parent="." unique_id=1297942467]
+position = Vector2(19940, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ArbustosFarigola" type="Sprite2D" parent="Beat9" unique_id=1358800957]
+z_index = 15
+position = Vector2(479, 650)
+texture = ExtResource("227_0t18b")
+
+[node name="FeliMaestraFarigola" type="Sprite2D" parent="Beat9" unique_id=577471555]
+position = Vector2(591, 345)
+texture = ExtResource("228_3aacf")
+
+[node name="CameraGuide" type="Node2D" parent="Beat9" unique_id=218705470]
+script = ExtResource("9_rrv0d")
+
+[node name="EstudiantasFarigola" type="Sprite2D" parent="Beat9" unique_id=1270667314]
+position = Vector2(-379, 491)
+texture = ExtResource("229_e1hxs")
+
+[node name="Timer" type="Timer" parent="Beat9" unique_id=795775268]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat10" type="Node2D" parent="." unique_id=460877259]
+position = Vector2(21986, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="MapaGracia" type="Sprite2D" parent="Beat10" unique_id=940531161]
+position = Vector2(17, 1)
+texture = ExtResource("230_qjwcc")
+
+[node name="CameraGuide" type="Node2D" parent="Beat10" unique_id=438960654]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat10" unique_id=2122364284]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat11" type="Node2D" parent="." unique_id=1411065978]
+position = Vector2(24037, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="EdificiosFondo" type="Sprite2D" parent="Beat11" unique_id=1427945953]
+z_index = -5
+position = Vector2(700.99805, 156.99994)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("231_e1hxs")
+
+[node name="MujeresConfusas" type="Sprite2D" parent="Beat11" unique_id=1241067388]
+position = Vector2(-552, 451)
+texture = ExtResource("232_jwyun")
+
+[node name="FelicityPesetas" type="Sprite2D" parent="Beat11" unique_id=1894712276]
+position = Vector2(532, 467)
+texture = ExtResource("233_4eujo")
+
+[node name="CameraGuide" type="Node2D" parent="Beat11" unique_id=2047029642]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat11" unique_id=1642038743]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat12" type="Node2D" parent="." unique_id=1027796466]
+position = Vector2(27475, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ManoFondo" type="Sprite2D" parent="Beat12" unique_id=1299200619]
+position = Vector2(-495, 492)
+texture = ExtResource("234_pho7g")
+
+[node name="Patron1" type="Sprite2D" parent="Beat12" unique_id=908955579]
+position = Vector2(440, 400)
+texture = ExtResource("235_3mlyr")
+
+[node name="Cliente1A" type="Sprite2D" parent="Beat12" unique_id=130688166]
+z_index = -1
+position = Vector2(-69, 133)
+texture = ExtResource("236_4ljeo")
+
+[node name="CameraGuide" type="Node2D" parent="Beat12" unique_id=1875704690]
+script = ExtResource("9_rrv0d")
+
+[node name="Cliente1B" type="Sprite2D" parent="Beat12" unique_id=823916719]
+z_index = -6
+position = Vector2(-70, 132)
+texture = ExtResource("237_3mlyr")
+
+[node name="Timer" type="Timer" parent="Beat12" unique_id=1251663049]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat13" type="Node2D" parent="." unique_id=1865022064]
+position = Vector2(29583, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="AlumnaTallerA" type="Sprite2D" parent="Beat13" unique_id=1102266898]
+position = Vector2(-617, 383)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("238_ew6sr")
+
+[node name="ParedAulataller" type="Sprite2D" parent="Beat13" unique_id=1785326466]
+z_index = -5
+position = Vector2(2310, 24)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("239_xgaed")
+
+[node name="AlumnaTallerB" type="Sprite2D" parent="Beat13" unique_id=903635090]
+position = Vector2(466, 502)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("240_xgaed")
+
+[node name="CameraGuide" type="Node2D" parent="Beat13" unique_id=860425054]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat13" unique_id=1514960374]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat14" type="Node2D" parent="." unique_id=1995201781]
+position = Vector2(31561, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat14" unique_id=200382189]
+script = ExtResource("9_rrv0d")
+
+[node name="AlumnaTallerD" type="Sprite2D" parent="Beat14" unique_id=1965687191]
+position = Vector2(438, 456.99988)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("241_prx7i")
+
+[node name="AlumnasTallerC" type="Sprite2D" parent="Beat14" unique_id=1832533484]
+position = Vector2(-676, 448.90002)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("242_6p4fq")
+
+[node name="Timer" type="Timer" parent="Beat14" unique_id=505242600]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat15" type="Node2D" parent="." unique_id=784023403]
+position = Vector2(33660, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="FelicityOrgullosa" type="Sprite2D" parent="Beat15" unique_id=1257726348]
+position = Vector2(523, 419)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("243_2e072")
+
+[node name="MetodoFeli" type="Sprite2D" parent="Beat15" unique_id=1252674857]
+position = Vector2(-355, 354)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("244_f6ei5")
+
+[node name="CameraGuide" type="Node2D" parent="Beat15" unique_id=1508201192]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat15" unique_id=629299397]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat16" type="Node2D" parent="." unique_id=2034227463]
+position = Vector2(37391, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="FeliGuerracivil" type="Sprite2D" parent="Beat16" unique_id=1204896233]
+position = Vector2(535, 406)
+texture = ExtResource("245_pou0v")
+
+[node name="Soldados" type="Sprite2D" parent="Beat16" unique_id=1233012387]
+z_index = -1
+position = Vector2(4188, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("246_rbqow")
+
+[node name="CameraGuide" type="Node2D" parent="Beat16" unique_id=1473211689]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat16" unique_id=2135680499]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat17" type="Node2D" parent="." unique_id=571431948]
+position = Vector2(45836, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat17" unique_id=1578067993]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat17" unique_id=586543215]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat18" type="Node2D" parent="." unique_id=1416117299]
+position = Vector2(48682, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="RevistaAbierta" type="Sprite2D" parent="Beat18" unique_id=819030136]
+position = Vector2(6, -88.5)
+texture = ExtResource("247_ab6pm")
+
+[node name="ChicasLeyendo" type="Sprite2D" parent="Beat18" unique_id=1917302263]
+position = Vector2(-13, 557.5)
+texture = ExtResource("248_unuuu")
+
+[node name="CameraGuide" type="Node2D" parent="Beat18" unique_id=1505083535]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat18" unique_id=1210573739]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat19" type="Node2D" parent="." unique_id=1380089806]
+position = Vector2(50853, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ParedRadio" type="Sprite2D" parent="Beat19" unique_id=957822000]
+z_index = -5
+position = Vector2(852.9961, 6)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("249_dhtr0")
+
+[node name="FeliRadio" type="Sprite2D" parent="Beat19" unique_id=63528044]
+position = Vector2(-400, 334)
+texture = ExtResource("250_qyxwx")
+
+[node name="CameraGuide" type="Node2D" parent="Beat19" unique_id=793469894]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat19" unique_id=939781981]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat20" type="Node2D" parent="." unique_id=1448731298]
+position = Vector2(53286, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Radio" type="Sprite2D" parent="Beat20" unique_id=553574516]
+position = Vector2(-19, 288)
+texture = ExtResource("251_4g44h")
+
+[node name="OndasRadio" type="Sprite2D" parent="Beat20" unique_id=917625288]
+position = Vector2(-871, -327)
+texture = ExtResource("252_3yyye")
+
+[node name="OndasRadio2" type="Sprite2D" parent="Beat20" unique_id=1151060339]
+position = Vector2(872, -336)
+scale = Vector2(-1, 1)
+texture = ExtResource("252_3yyye")
+
+[node name="CameraGuide" type="Node2D" parent="Beat20" unique_id=1414279606]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat20" unique_id=1155966860]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat21" type="Node2D" parent="." unique_id=1415551585]
+z_index = 5
+position = Vector2(56161, 762)
+script = ExtResource("8_r4ud0")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Tren" type="Sprite2D" parent="Beat21" unique_id=1407910644]
+position = Vector2(477.47656, 231.39996)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("253_3yyye")
+
+[node name="AlumnasExpansion" type="Sprite2D" parent="Beat21" unique_id=932595754]
+position = Vector2(20.847658, 484.40002)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("254_qtu2c")
+
+[node name="EdificioExpansion" type="Sprite2D" parent="Beat21" unique_id=95816026]
+position = Vector2(2425.4766, 141.39996)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("255_rus5j")
+
+[node name="CameraGuide" type="Node2D" parent="Beat21" unique_id=838744428]
+position = Vector2(578, 0)
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat21" unique_id=138167313]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
 [connection signal="finished" from="Beat" to="Beat/Layer 1" method="hide_layer"]
 [connection signal="finished" from="Beat" to="Beat2/Layer 2" method="show_layer"]
 [connection signal="timeout" from="Beat/Timer" to="Beat" method="stop"]
@@ -1426,3 +1792,5 @@ autostart = true
 [connection signal="timeout" from="Beat5/Timer" to="Beat5" method="stop"]
 [connection signal="timeout" from="Beat6/Timer" to="Beat6" method="stop"]
 [connection signal="timeout" from="Beat7/Timer" to="Beat7" method="stop"]
+[connection signal="timeout" from="Beat8/Timer" to="Beat8" method="stop"]
+[connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]
