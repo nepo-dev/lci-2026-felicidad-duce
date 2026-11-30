@@ -1444,9 +1444,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat8" type="Node2D" parent="." unique_id=1137420932]
+[node name="Beat8" type="Node2D" parent="." unique_id=1137420932 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(17321, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Timer" type="Timer" parent="Beat8" unique_id=1706897246]
@@ -1467,9 +1470,12 @@ texture = ExtResource("226_qjwcc")
 [node name="CameraGuide" type="Node2D" parent="Beat8" unique_id=1330417993]
 script = ExtResource("9_rrv0d")
 
-[node name="Beat9" type="Node2D" parent="." unique_id=1297942467]
+[node name="Beat9" type="Node2D" parent="." unique_id=1297942467 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(19940, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="ArbustosFarigola" type="Sprite2D" parent="Beat9" unique_id=1358800957]
@@ -1493,9 +1499,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat10" type="Node2D" parent="." unique_id=460877259]
+[node name="Beat10" type="Node2D" parent="." unique_id=460877259 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(21986, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="MapaGracia" type="Sprite2D" parent="Beat10" unique_id=940531161]
@@ -1510,9 +1519,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat11" type="Node2D" parent="." unique_id=1411065978]
+[node name="Beat11" type="Node2D" parent="." unique_id=1411065978 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(24037, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EdificiosFondo" type="Sprite2D" parent="Beat11" unique_id=1427945953]
@@ -1537,9 +1549,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat12" type="Node2D" parent="." unique_id=1027796466]
+[node name="Beat12" type="Node2D" parent="." unique_id=1027796466 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(27475, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="ManoFondo" type="Sprite2D" parent="Beat12" unique_id=1299200619]
@@ -1568,9 +1583,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat13" type="Node2D" parent="." unique_id=1865022064]
+[node name="Beat13" type="Node2D" parent="." unique_id=1865022064 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(29583, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="AlumnaTallerA" type="Sprite2D" parent="Beat13" unique_id=1102266898]
@@ -1597,9 +1615,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat14" type="Node2D" parent="." unique_id=1995201781]
+[node name="Beat14" type="Node2D" parent="." unique_id=1995201781 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(31561, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="CameraGuide" type="Node2D" parent="Beat14" unique_id=200382189]
@@ -1620,9 +1641,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat15" type="Node2D" parent="." unique_id=784023403]
+[node name="Beat15" type="Node2D" parent="." unique_id=784023403 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(33660, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="FelicityOrgullosa" type="Sprite2D" parent="Beat15" unique_id=1257726348]
@@ -1643,9 +1667,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat16" type="Node2D" parent="." unique_id=2034227463]
+[node name="Beat16" type="Node2D" parent="." unique_id=2034227463 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(37391, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="FeliGuerracivil" type="Sprite2D" parent="Beat16" unique_id=1204896233]
@@ -1658,6 +1685,30 @@ position = Vector2(4188, 126)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("246_rbqow")
 
+[node name="Soldados2" type="Sprite2D" parent="Beat16" unique_id=1319024223]
+z_index = -1
+position = Vector2(7115.6016, 106)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("246_rbqow")
+
+[node name="Soldados3" type="Sprite2D" parent="Beat16" unique_id=649592115]
+z_index = -1
+position = Vector2(9548.602, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("246_rbqow")
+
+[node name="Soldados4" type="Sprite2D" parent="Beat16" unique_id=233361770]
+z_index = -1
+position = Vector2(11962.602, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("246_rbqow")
+
+[node name="Soldados5" type="Sprite2D" parent="Beat16" unique_id=7618710]
+z_index = -1
+position = Vector2(14296, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("246_rbqow")
+
 [node name="CameraGuide" type="Node2D" parent="Beat16" unique_id=1473211689]
 script = ExtResource("9_rrv0d")
 
@@ -1666,9 +1717,13 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat17" type="Node2D" parent="." unique_id=571431948]
-position = Vector2(45836, 762)
+[node name="Beat17" type="Node2D" parent="." unique_id=571431948 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(56348, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+duration = 6.0
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="CameraGuide" type="Node2D" parent="Beat17" unique_id=1578067993]
@@ -1679,9 +1734,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat18" type="Node2D" parent="." unique_id=1416117299]
-position = Vector2(48682, 762)
+[node name="Beat18" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(59194, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="RevistaAbierta" type="Sprite2D" parent="Beat18" unique_id=819030136]
@@ -1700,9 +1758,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat19" type="Node2D" parent="." unique_id=1380089806]
-position = Vector2(50853, 762)
+[node name="Beat19" type="Node2D" parent="." unique_id=1380089806 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(61365, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="ParedRadio" type="Sprite2D" parent="Beat19" unique_id=957822000]
@@ -1723,9 +1784,12 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat20" type="Node2D" parent="." unique_id=1448731298]
-position = Vector2(53286, 762)
+[node name="Beat20" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(63798, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Radio" type="Sprite2D" parent="Beat20" unique_id=553574516]
@@ -1749,10 +1813,13 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat21" type="Node2D" parent="." unique_id=1415551585]
+[node name="Beat21" type="Node2D" parent="." unique_id=1415551585 node_paths=PackedStringArray("camera_guide")]
 z_index = 5
-position = Vector2(56161, 762)
+position = Vector2(66673, 762)
 script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Tren" type="Sprite2D" parent="Beat21" unique_id=1407910644]
@@ -1794,3 +1861,15 @@ autostart = true
 [connection signal="timeout" from="Beat7/Timer" to="Beat7" method="stop"]
 [connection signal="timeout" from="Beat8/Timer" to="Beat8" method="stop"]
 [connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]
+[connection signal="timeout" from="Beat10/Timer" to="Beat10" method="stop"]
+[connection signal="timeout" from="Beat11/Timer" to="Beat11" method="stop"]
+[connection signal="timeout" from="Beat12/Timer" to="Beat12" method="stop"]
+[connection signal="timeout" from="Beat13/Timer" to="Beat13" method="stop"]
+[connection signal="timeout" from="Beat14/Timer" to="Beat14" method="stop"]
+[connection signal="timeout" from="Beat15/Timer" to="Beat15" method="stop"]
+[connection signal="timeout" from="Beat16/Timer" to="Beat16" method="stop"]
+[connection signal="timeout" from="Beat17/Timer" to="Beat17" method="stop"]
+[connection signal="timeout" from="Beat18/Timer" to="Beat18" method="stop"]
+[connection signal="timeout" from="Beat19/Timer" to="Beat19" method="stop"]
+[connection signal="timeout" from="Beat20/Timer" to="Beat20" method="stop"]
+[connection signal="timeout" from="Beat21/Timer" to="Beat21" method="stop"]
