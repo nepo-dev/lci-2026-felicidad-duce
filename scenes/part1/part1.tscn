@@ -1539,45 +1539,21 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Layer" type="Node2D" parent="Beat10" unique_id=1601958951]
-script = ExtResource("5_rx8lk")
-metadata/_custom_type_script = "uid://b5yui4s13ipdq"
-
-[node name="TextBox" parent="Beat10/Layer" unique_id=1636565114 instance=ExtResource("10_mk7yd")]
+[node name="TextBox" parent="Beat10" unique_id=1636565114 instance=ExtResource("10_mk7yd")]
 offset_left = 113.0
 offset_top = 241.0
 offset_right = 937.0
 offset_bottom = 685.0
 text = "La abrí en el 19 de la Rambla del Prat. Era pequeña, y a menudo hacía más de taller que de escuela. Pero las chicas venían a aprender a coser, a arreglarse su ropa."
 
-[node name="Beat11" type="Node2D" parent="." unique_id=33640022 node_paths=PackedStringArray("camera_guide")]
-position = Vector2(21986, 762)
-script = ExtResource("8_r4ud0")
-camera_guide = NodePath("CameraGuide")
-zoom_out = 1.0
-transition_type = 4
-metadata/_custom_type_script = "uid://ch0m0yimte0qe"
-
-[node name="CameraGuide" type="Node2D" parent="Beat11" unique_id=1846466376]
-script = ExtResource("9_rrv0d")
-
-[node name="Timer" type="Timer" parent="Beat11" unique_id=1473305978]
-wait_time = 2.0
-one_shot = true
-autostart = true
-
-[node name="Layer" type="Node2D" parent="Beat11" unique_id=272170888]
-script = ExtResource("5_rx8lk")
-metadata/_custom_type_script = "uid://b5yui4s13ipdq"
-
-[node name="TextBox2" parent="Beat11/Layer" unique_id=2103639162 instance=ExtResource("10_mk7yd")]
+[node name="TextBox2" parent="Beat10" unique_id=311475692 instance=ExtResource("10_mk7yd")]
 offset_left = 113.0
 offset_top = 241.0
 offset_right = 937.0
 offset_bottom = 685.0
 text = "Cambiamos un par de veces de sitio, primero el 131 de Gran de Gracia y, al final, acabamos en el 74, un par de calles más abajo."
 
-[node name="Beat12" type="Node2D" parent="." unique_id=1411065978 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat11" type="Node2D" parent="." unique_id=1411065978 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(24037, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1585,33 +1561,7 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="EdificiosFondo" type="Sprite2D" parent="Beat12" unique_id=1427945953]
-z_index = -5
-position = Vector2(700.99805, 156.99994)
-scale = Vector2(1.05, 1.05)
-texture = ExtResource("231_e1hxs")
-
-[node name="MujeresConfusas" type="Sprite2D" parent="Beat12" unique_id=1241067388]
-position = Vector2(-552, 451)
-texture = ExtResource("232_jwyun")
-
-[node name="FelicityPesetas" type="Sprite2D" parent="Beat12" unique_id=1894712276]
-position = Vector2(532, 467)
-texture = ExtResource("233_4eujo")
-
-[node name="CameraGuide" type="Node2D" parent="Beat12" unique_id=2047029642]
-script = ExtResource("9_rrv0d")
-
-[node name="Timer" type="Timer" parent="Beat12" unique_id=1642038743]
-wait_time = 2.0
-one_shot = true
-autostart = true
-
-[node name="Layer" type="Node2D" parent="Beat12" unique_id=46325776]
-script = ExtResource("5_rx8lk")
-metadata/_custom_type_script = "uid://b5yui4s13ipdq"
-
-[node name="5Pesetas_Inicio" parent="Beat12/Layer" unique_id=2006780864 instance=ExtResource("10_mk7yd")]
+[node name="TextBox3" parent="Beat11" unique_id=2006780864 instance=ExtResource("10_mk7yd")]
 offset_left = -853.0
 offset_top = -666.0
 offset_right = 225.0
@@ -1620,27 +1570,7 @@ text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero el 
   
 "
 
-[node name="Beat13" type="Node2D" parent="." unique_id=1924944138 node_paths=PackedStringArray("camera_guide")]
-position = Vector2(24037, 762)
-script = ExtResource("8_r4ud0")
-camera_guide = NodePath("CameraGuide")
-zoom_out = 1.0
-transition_type = 4
-metadata/_custom_type_script = "uid://ch0m0yimte0qe"
-
-[node name="CameraGuide" type="Node2D" parent="Beat13" unique_id=322166614]
-script = ExtResource("9_rrv0d")
-
-[node name="Timer" type="Timer" parent="Beat13" unique_id=1654659687]
-wait_time = 2.0
-one_shot = true
-autostart = true
-
-[node name="Layer" type="Node2D" parent="Beat13" unique_id=410498577]
-script = ExtResource("5_rx8lk")
-metadata/_custom_type_script = "uid://b5yui4s13ipdq"
-
-[node name="5Pesetas_Final" parent="Beat13/Layer" unique_id=1970194754 instance=ExtResource("10_mk7yd")]
+[node name="TextBox4" parent="Beat11" unique_id=2032155291 instance=ExtResource("10_mk7yd")]
 offset_left = -853.0
 offset_top = -666.0
 offset_right = 225.0
@@ -1650,7 +1580,29 @@ Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de “
  
 "
 
-[node name="Beat14" type="Node2D" parent="." unique_id=1027796466 node_paths=PackedStringArray("camera_guide")]
+[node name="EdificiosFondo" type="Sprite2D" parent="Beat11" unique_id=1427945953]
+z_index = -5
+position = Vector2(700.99805, 156.99994)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("231_e1hxs")
+
+[node name="MujeresConfusas" type="Sprite2D" parent="Beat11" unique_id=1241067388]
+position = Vector2(-552, 451)
+texture = ExtResource("232_jwyun")
+
+[node name="FelicityPesetas" type="Sprite2D" parent="Beat11" unique_id=1894712276]
+position = Vector2(532, 467)
+texture = ExtResource("233_4eujo")
+
+[node name="CameraGuide" type="Node2D" parent="Beat11" unique_id=2047029642]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat11" unique_id=1642038743]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat12" type="Node2D" parent="." unique_id=1027796466 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(27475, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1658,33 +1610,33 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="ManoFondo" type="Sprite2D" parent="Beat14" unique_id=1299200619]
+[node name="ManoFondo" type="Sprite2D" parent="Beat12" unique_id=1299200619]
 position = Vector2(-495, 492)
 texture = ExtResource("234_pho7g")
 
-[node name="Patron1" type="Sprite2D" parent="Beat14" unique_id=908955579]
+[node name="Patron1" type="Sprite2D" parent="Beat12" unique_id=908955579]
 position = Vector2(440, 400)
 texture = ExtResource("235_3mlyr")
 
-[node name="Cliente1A" type="Sprite2D" parent="Beat14" unique_id=130688166]
+[node name="Cliente1A" type="Sprite2D" parent="Beat12" unique_id=130688166]
 z_index = -1
 position = Vector2(-69, 133)
 texture = ExtResource("236_4ljeo")
 
-[node name="CameraGuide" type="Node2D" parent="Beat14" unique_id=1875704690]
+[node name="CameraGuide" type="Node2D" parent="Beat12" unique_id=1875704690]
 script = ExtResource("9_rrv0d")
 
-[node name="Cliente1B" type="Sprite2D" parent="Beat14" unique_id=823916719]
+[node name="Cliente1B" type="Sprite2D" parent="Beat12" unique_id=823916719]
 z_index = -6
 position = Vector2(-70, 132)
 texture = ExtResource("237_3mlyr")
 
-[node name="Timer" type="Timer" parent="Beat14" unique_id=1251663049]
+[node name="Timer" type="Timer" parent="Beat12" unique_id=1251663049]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat15" type="Node2D" parent="." unique_id=1865022064 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat13" type="Node2D" parent="." unique_id=1865022064 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(29583, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1692,38 +1644,38 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="AlumnaTallerA" type="Sprite2D" parent="Beat15" unique_id=1102266898]
+[node name="AlumnaTallerA" type="Sprite2D" parent="Beat13" unique_id=1102266898]
 position = Vector2(-617, 383)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("238_ew6sr")
 
-[node name="ParedAulataller" type="Sprite2D" parent="Beat15" unique_id=1785326466]
+[node name="ParedAulataller" type="Sprite2D" parent="Beat13" unique_id=1785326466]
 z_index = -5
 position = Vector2(2310, 24)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("239_xgaed")
 
-[node name="AlumnaTallerB" type="Sprite2D" parent="Beat15" unique_id=903635090]
+[node name="AlumnaTallerB" type="Sprite2D" parent="Beat13" unique_id=903635090]
 position = Vector2(466, 502)
 scale = Vector2(1.1, 1.1)
 texture = ExtResource("240_xgaed")
 
-[node name="CameraGuide" type="Node2D" parent="Beat15" unique_id=860425054]
+[node name="CameraGuide" type="Node2D" parent="Beat13" unique_id=860425054]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat15" unique_id=1514960374]
+[node name="Timer" type="Timer" parent="Beat13" unique_id=1514960374]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="TextBox" parent="Beat15" unique_id=2129768396 instance=ExtResource("10_mk7yd")]
+[node name="TextBox" parent="Beat13" unique_id=2129768396 instance=ExtResource("10_mk7yd")]
 offset_left = -570.0
 offset_top = -589.0
 offset_right = 318.0
 offset_bottom = -145.0
 text = "Cada vez teníamos más trabajo y había que encontrar una manera de medir más deprisa."
 
-[node name="Beat16" type="Node2D" parent="." unique_id=1995201781 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat14" type="Node2D" parent="." unique_id=1995201781 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(31561, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1731,32 +1683,32 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="CameraGuide" type="Node2D" parent="Beat16" unique_id=200382189]
+[node name="CameraGuide" type="Node2D" parent="Beat14" unique_id=200382189]
 script = ExtResource("9_rrv0d")
 
-[node name="AlumnaTallerD" type="Sprite2D" parent="Beat16" unique_id=1965687191]
+[node name="AlumnaTallerD" type="Sprite2D" parent="Beat14" unique_id=1965687191]
 position = Vector2(438, 456.99988)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("241_prx7i")
 
-[node name="AlumnasTallerC" type="Sprite2D" parent="Beat16" unique_id=1832533484]
+[node name="AlumnasTallerC" type="Sprite2D" parent="Beat14" unique_id=1832533484]
 position = Vector2(-676, 448.90002)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("242_6p4fq")
 
-[node name="Timer" type="Timer" parent="Beat16" unique_id=505242600]
+[node name="Timer" type="Timer" parent="Beat14" unique_id=505242600]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="TextBox2" parent="Beat16" unique_id=271502549 instance=ExtResource("10_mk7yd")]
+[node name="TextBox2" parent="Beat14" unique_id=271502549 instance=ExtResource("10_mk7yd")]
 offset_left = -708.0
 offset_top = -589.0
 offset_right = 180.0
 offset_bottom = -145.0
 text = "Cada vez teníamos más trabajo y había que encontrar una manera de medir más deprisa."
 
-[node name="Beat17" type="Node2D" parent="." unique_id=784023403 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat15" type="Node2D" parent="." unique_id=784023403 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(33660, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1764,32 +1716,32 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="TextBox3" parent="Beat17" unique_id=1909676380 instance=ExtResource("10_mk7yd")]
+[node name="TextBox3" parent="Beat15" unique_id=1909676380 instance=ExtResource("10_mk7yd")]
 offset_left = -781.0
 offset_top = -589.0
 offset_right = 107.0
 offset_bottom = -145.0
 text = "Cada vez teníamos más trabajo y había que encontrar una manera de medir más deprisa."
 
-[node name="FelicityOrgullosa" type="Sprite2D" parent="Beat17" unique_id=1257726348]
+[node name="FelicityOrgullosa" type="Sprite2D" parent="Beat15" unique_id=1257726348]
 position = Vector2(523, 419)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("243_2e072")
 
-[node name="MetodoFeli" type="Sprite2D" parent="Beat17" unique_id=1252674857]
+[node name="MetodoFeli" type="Sprite2D" parent="Beat15" unique_id=1252674857]
 position = Vector2(-355, 354)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("244_f6ei5")
 
-[node name="CameraGuide" type="Node2D" parent="Beat17" unique_id=1508201192]
+[node name="CameraGuide" type="Node2D" parent="Beat15" unique_id=1508201192]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat17" unique_id=629299397]
+[node name="Timer" type="Timer" parent="Beat15" unique_id=629299397]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat18" type="Node2D" parent="." unique_id=2034227463 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat16" type="Node2D" parent="." unique_id=2034227463 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(37391, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1797,7 +1749,7 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="TextBox4" parent="Beat18" unique_id=1741854739 instance=ExtResource("10_mk7yd")]
+[node name="TextBox4" parent="Beat16" unique_id=1741854739 instance=ExtResource("10_mk7yd")]
 offset_left = -850.0
 offset_top = -526.0
 offset_right = 180.0
@@ -1810,49 +1762,49 @@ Nos pagaban con suministros y cartillas para las alumnas y para mí.
 
 "
 
-[node name="FeliGuerracivil" type="Sprite2D" parent="Beat18" unique_id=1204896233]
+[node name="FeliGuerracivil" type="Sprite2D" parent="Beat16" unique_id=1204896233]
 position = Vector2(535, 406)
 texture = ExtResource("245_pou0v")
 
-[node name="Soldados" type="Sprite2D" parent="Beat18" unique_id=1233012387]
+[node name="Soldados" type="Sprite2D" parent="Beat16" unique_id=1233012387]
 z_index = -1
 position = Vector2(4188, 126)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("246_rbqow")
 
-[node name="Soldados2" type="Sprite2D" parent="Beat18" unique_id=1319024223]
+[node name="Soldados2" type="Sprite2D" parent="Beat16" unique_id=1319024223]
 z_index = -1
 position = Vector2(7115.6016, 106)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("246_rbqow")
 
-[node name="Soldados3" type="Sprite2D" parent="Beat18" unique_id=649592115]
+[node name="Soldados3" type="Sprite2D" parent="Beat16" unique_id=649592115]
 z_index = -1
 position = Vector2(9548.602, 126)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("246_rbqow")
 
-[node name="Soldados4" type="Sprite2D" parent="Beat18" unique_id=233361770]
+[node name="Soldados4" type="Sprite2D" parent="Beat16" unique_id=233361770]
 z_index = -1
 position = Vector2(11962.602, 126)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("246_rbqow")
 
-[node name="Soldados5" type="Sprite2D" parent="Beat18" unique_id=7618710]
+[node name="Soldados5" type="Sprite2D" parent="Beat16" unique_id=7618710]
 z_index = -1
 position = Vector2(14296, 126)
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("246_rbqow")
 
-[node name="CameraGuide" type="Node2D" parent="Beat18" unique_id=1473211689]
+[node name="CameraGuide" type="Node2D" parent="Beat16" unique_id=1473211689]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat18" unique_id=2135680499]
+[node name="Timer" type="Timer" parent="Beat16" unique_id=2135680499]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat19" type="Node2D" parent="." unique_id=571431948 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat17" type="Node2D" parent="." unique_id=571431948 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(56348, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1861,7 +1813,7 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="TextBox5" parent="Beat19" unique_id=1368676445 instance=ExtResource("10_mk7yd")]
+[node name="TextBox5" parent="Beat17" unique_id=1368676445 instance=ExtResource("10_mk7yd")]
 offset_left = -804.0
 offset_top = -671.0
 offset_right = 226.0
@@ -1870,15 +1822,15 @@ text = "Era la primera vez que hacía ropa de hombre así que preparé una escal
 
 Mi hermana Mercé me ayudó mucho durante aquellos años."
 
-[node name="CameraGuide" type="Node2D" parent="Beat19" unique_id=1578067993]
+[node name="CameraGuide" type="Node2D" parent="Beat17" unique_id=1578067993]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat19" unique_id=586543215]
+[node name="Timer" type="Timer" parent="Beat17" unique_id=586543215]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat20" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat18" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1886,23 +1838,23 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="RevistaAbierta" type="Sprite2D" parent="Beat20" unique_id=819030136]
+[node name="RevistaAbierta" type="Sprite2D" parent="Beat18" unique_id=819030136]
 position = Vector2(6, -88.5)
 texture = ExtResource("247_ab6pm")
 
-[node name="ChicasLeyendo" type="Sprite2D" parent="Beat20" unique_id=1917302263]
+[node name="ChicasLeyendo" type="Sprite2D" parent="Beat18" unique_id=1917302263]
 position = Vector2(-13, 557.5)
 texture = ExtResource("248_unuuu")
 
-[node name="CameraGuide" type="Node2D" parent="Beat20" unique_id=1505083535]
+[node name="CameraGuide" type="Node2D" parent="Beat18" unique_id=1505083535]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat20" unique_id=1210573739]
+[node name="Timer" type="Timer" parent="Beat18" unique_id=1210573739]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat21" type="Node2D" parent="." unique_id=1380089806 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat19" type="Node2D" parent="." unique_id=1380089806 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(61365, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1910,25 +1862,25 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="ParedRadio" type="Sprite2D" parent="Beat21" unique_id=957822000]
+[node name="ParedRadio" type="Sprite2D" parent="Beat19" unique_id=957822000]
 z_index = -5
 position = Vector2(852.9961, 6)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("249_dhtr0")
 
-[node name="FeliRadio" type="Sprite2D" parent="Beat21" unique_id=63528044]
+[node name="FeliRadio" type="Sprite2D" parent="Beat19" unique_id=63528044]
 position = Vector2(-400, 334)
 texture = ExtResource("250_qyxwx")
 
-[node name="CameraGuide" type="Node2D" parent="Beat21" unique_id=793469894]
+[node name="CameraGuide" type="Node2D" parent="Beat19" unique_id=793469894]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat21" unique_id=939781981]
+[node name="Timer" type="Timer" parent="Beat19" unique_id=939781981]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat22" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat20" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(63798, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
@@ -1936,28 +1888,28 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="Radio" type="Sprite2D" parent="Beat22" unique_id=553574516]
+[node name="Radio" type="Sprite2D" parent="Beat20" unique_id=553574516]
 position = Vector2(-19, 288)
 texture = ExtResource("251_4g44h")
 
-[node name="OndasRadio" type="Sprite2D" parent="Beat22" unique_id=917625288]
+[node name="OndasRadio" type="Sprite2D" parent="Beat20" unique_id=917625288]
 position = Vector2(-871, -327)
 texture = ExtResource("252_3yyye")
 
-[node name="OndasRadio2" type="Sprite2D" parent="Beat22" unique_id=1151060339]
+[node name="OndasRadio2" type="Sprite2D" parent="Beat20" unique_id=1151060339]
 position = Vector2(872, -336)
 scale = Vector2(-1, 1)
 texture = ExtResource("252_3yyye")
 
-[node name="CameraGuide" type="Node2D" parent="Beat22" unique_id=1414279606]
+[node name="CameraGuide" type="Node2D" parent="Beat20" unique_id=1414279606]
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat22" unique_id=1155966860]
+[node name="Timer" type="Timer" parent="Beat20" unique_id=1155966860]
 wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat23" type="Node2D" parent="." unique_id=1415551585 node_paths=PackedStringArray("camera_guide")]
+[node name="Beat21" type="Node2D" parent="." unique_id=1415551585 node_paths=PackedStringArray("camera_guide")]
 z_index = 5
 position = Vector2(66673, 762)
 script = ExtResource("8_r4ud0")
@@ -1966,26 +1918,26 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="Tren" type="Sprite2D" parent="Beat23" unique_id=1407910644]
+[node name="Tren" type="Sprite2D" parent="Beat21" unique_id=1407910644]
 position = Vector2(477.47656, 231.39996)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("253_3yyye")
 
-[node name="AlumnasExpansion" type="Sprite2D" parent="Beat23" unique_id=932595754]
+[node name="AlumnasExpansion" type="Sprite2D" parent="Beat21" unique_id=932595754]
 position = Vector2(20.847658, 484.40002)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("254_qtu2c")
 
-[node name="EdificioExpansion" type="Sprite2D" parent="Beat23" unique_id=95816026]
+[node name="EdificioExpansion" type="Sprite2D" parent="Beat21" unique_id=95816026]
 position = Vector2(2425.4766, 141.39996)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("255_rus5j")
 
-[node name="CameraGuide" type="Node2D" parent="Beat23" unique_id=838744428]
+[node name="CameraGuide" type="Node2D" parent="Beat21" unique_id=838744428]
 position = Vector2(578, 0)
 script = ExtResource("9_rrv0d")
 
-[node name="Timer" type="Timer" parent="Beat23" unique_id=138167313]
+[node name="Timer" type="Timer" parent="Beat21" unique_id=138167313]
 wait_time = 2.0
 one_shot = true
 autostart = true
@@ -2005,12 +1957,8 @@ autostart = true
 [connection signal="timeout" from="Beat7/Timer" to="Beat7" method="stop"]
 [connection signal="timeout" from="Beat8/Timer" to="Beat8" method="stop"]
 [connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]
-[connection signal="finished" from="Beat10" to="Beat10/Layer" method="hide_layer"]
-[connection signal="finished" from="Beat10" to="Beat11/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat10/Timer" to="Beat10" method="stop"]
 [connection signal="timeout" from="Beat11/Timer" to="Beat11" method="stop"]
-[connection signal="finished" from="Beat12" to="Beat12/Layer" method="hide_layer"]
-[connection signal="finished" from="Beat12" to="Beat13/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat12/Timer" to="Beat12" method="stop"]
 [connection signal="timeout" from="Beat13/Timer" to="Beat13" method="stop"]
 [connection signal="timeout" from="Beat14/Timer" to="Beat14" method="stop"]
@@ -2021,5 +1969,3 @@ autostart = true
 [connection signal="timeout" from="Beat19/Timer" to="Beat19" method="stop"]
 [connection signal="timeout" from="Beat20/Timer" to="Beat20" method="stop"]
 [connection signal="timeout" from="Beat21/Timer" to="Beat21" method="stop"]
-[connection signal="timeout" from="Beat22/Timer" to="Beat22" method="stop"]
-[connection signal="timeout" from="Beat23/Timer" to="Beat23" method="stop"]
