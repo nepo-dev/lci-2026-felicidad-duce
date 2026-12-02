@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://xfx1w2l23vse"]
+
+[ext_resource type="Texture2D" uid="uid://vgngw188nejh" path="res://scenes/part1/04_minijuego_pintar/caballete.png" id="1_3jfp7"]
+[ext_resource type="Script" uid="uid://d3lkcsin6q6mv" path="res://scenes/drawing_minigame/dibujar.gd" id="1_10lr7"]
+[ext_resource type="Texture2D" uid="uid://cdwiukhv3n1gc" path="res://scenes/drawing_minigame/dibujo_A.png" id="2_fstge"]
+[ext_resource type="Texture2D" uid="uid://ytpexrowgd6" path="res://scenes/drawing_minigame/dibujo_B.png" id="3_10lr7"]
+[ext_resource type="Texture2D" uid="uid://12blrbwu3ug1" path="res://scenes/drawing_minigame/dibujo_C.png" id="4_84nnd"]
+[ext_resource type="Shader" uid="uid://b8312ffhu8j6a" path="res://scenes/drawing_minigame/mask.gdshader" id="5_3jfp7"]
+[ext_resource type="Script" uid="uid://dhrl706aicsm3" path="res://scenes/drawing_minigame/DrawLayer.gd" id="6_m7gij"]
+[ext_resource type="Texture2D" uid="uid://bxprhssepwdj6" path="res://scenes/drawing_minigame/Brush.png" id="7_fstge"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nye1r"]
+shader = ExtResource("5_3jfp7")
+
+[node name="Dibujar" type="Node2D" unique_id=1154869635 node_paths=PackedStringArray("drawings")]
+script = ExtResource("1_10lr7")
+drawings = [NodePath("DibujoA"), NodePath("DibujoB"), NodePath("DibujoC")]
+
+[node name="Caballete" type="Sprite2D" parent="." unique_id=563634256]
+texture = ExtResource("1_3jfp7")
+
+[node name="DibujoA" type="Sprite2D" parent="." unique_id=51054144]
+position = Vector2(9, 1)
+texture = ExtResource("2_fstge")
+
+[node name="DibujoB" type="Sprite2D" parent="." unique_id=388641899]
+position = Vector2(9, 1)
+texture = ExtResource("3_10lr7")
+
+[node name="DibujoC" type="Sprite2D" parent="." unique_id=223932052]
+position = Vector2(9, 1)
+texture = ExtResource("4_84nnd")
+
+[node name="DrawingBoard" type="ColorRect" parent="." unique_id=1123352757]
+material = SubResource("ShaderMaterial_nye1r")
+offset_left = -471.0
+offset_top = -518.0
+offset_right = 487.64502
+offset_bottom = 532.0
+color = Color(0.9607843, 0.95686275, 0.92941177, 1)
+script = ExtResource("6_m7gij")
+percentage = 0.6
+brush_texture = ExtResource("7_fstge")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1581239833]
+
+[connection signal="finished" from="DrawingBoard" to="." method="_on_drawing_finished"]

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxprhssepwdj6"
-path="res://.godot/imported/Brush.png-d1d2a34bf2ce5a6456a55d21be0152dd.ctex"
+path="res://.godot/imported/Brush.png-da8e2595718dc1c1cc16b35d9fc7e31d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TestDrawingMinigame/Brush.png"
-dest_files=["res://.godot/imported/Brush.png-d1d2a34bf2ce5a6456a55d21be0152dd.ctex"]
+source_file="res://scenes/drawing_minigame/Brush.png"
+dest_files=["res://.godot/imported/Brush.png-da8e2595718dc1c1cc16b35d9fc7e31d.ctex"]
 
 [params]
 

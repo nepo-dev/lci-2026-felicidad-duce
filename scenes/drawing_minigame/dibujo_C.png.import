@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://12blrbwu3ug1"
-path="res://.godot/imported/dibujo_C.png-a097ea27096f47fc6060443a66a228c0.ctex"
+path="res://.godot/imported/dibujo_C.png-537daa250609ff2093271b51b943b2e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/part1/04_minijuego_pintar/dibujo_C.png"
-dest_files=["res://.godot/imported/dibujo_C.png-a097ea27096f47fc6060443a66a228c0.ctex"]
+source_file="res://scenes/drawing_minigame/dibujo_C.png"
+dest_files=["res://.godot/imported/dibujo_C.png-537daa250609ff2093271b51b943b2e0.ctex"]
 
 [params]
 
