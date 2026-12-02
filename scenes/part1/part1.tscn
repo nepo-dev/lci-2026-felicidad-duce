@@ -149,7 +149,6 @@
 [ext_resource type="Texture2D" uid="uid://xa37b2qdjtjp" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0040.png" id="109_t238u"]
 [ext_resource type="Texture2D" uid="uid://c1m3ie6gmicph" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0041.png" id="110_2aatb"]
 [ext_resource type="Texture2D" uid="uid://duhbmdh5l0b2f" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0042.png" id="111_6mvr2"]
-[ext_resource type="Texture2D" uid="uid://bjycketxpitd" path="res://scenes/part1/02_trabajoCasaMonjas/placeholders/estudiantyes clase.png" id="138_d27ea"]
 [ext_resource type="Texture2D" uid="uid://dbushpthxu7jj" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0001.png" id="141_u6o3a"]
 [ext_resource type="Texture2D" uid="uid://bb0esg7ykftpj" path="res://scenes/part1/02_trabajoCasaMonjas/placeholders/pelota.png" id="142_dg6qf"]
 [ext_resource type="Texture2D" uid="uid://dutvjlimcnn2" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0002.png" id="142_xgcfd"]
@@ -222,6 +221,7 @@
 [ext_resource type="Script" uid="uid://c4itkq77nxtn0" path="res://scenes/part1/cuadro.gd" id="208_xgcfd"]
 [ext_resource type="Texture2D" uid="uid://d1tt1c60qx0il" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0069.png" id="209_uku8j"]
 [ext_resource type="Texture2D" uid="uid://igohaq5fet1m" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0070.png" id="210_yy0m4"]
+[ext_resource type="Texture2D" uid="uid://c2oruy0jkj257" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/alumnas_monjas.png" id="211_3yyye"]
 [ext_resource type="Texture2D" uid="uid://ccx0ymv71jbjo" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0071.png" id="211_33g6t"]
 [ext_resource type="Texture2D" uid="uid://bbmf8hdvmm7e3" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0072.png" id="212_4oinh"]
 [ext_resource type="Texture2D" uid="uid://cj8n2bvkdw4qh" path="res://scenes/part1/05_Farigola/sprites/felicidad_maleta.png" id="225_42mbo"]
@@ -255,6 +255,9 @@
 [ext_resource type="Texture2D" uid="uid://qhj8efbxmrvs" path="res://scenes/part2/12_Expansion/Sprites/tren.png" id="253_3yyye"]
 [ext_resource type="Texture2D" uid="uid://c6pnspdqag1af" path="res://scenes/part2/12_Expansion/Sprites/alumnas expansion.png" id="254_qtu2c"]
 [ext_resource type="Texture2D" uid="uid://c2dd4d30liwxr" path="res://scenes/part2/12_Expansion/Sprites/edificio expansion.png" id="255_rus5j"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3yyye"]
+load_path = "res://.godot/imported/square.svg-01d809cd0119c5927a93a2d4ee4c42ae.ctex"
 
 [sub_resource type="Animation" id="Animation_c37kj"]
 length = 0.001
@@ -1049,6 +1052,13 @@ position = Vector2(15120.001, 736)
 scale = Vector2(22.75, 16.84)
 texture = ExtResource("9_arecf")
 
+[node name="fondo2" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1904380655]
+modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
+z_index = -10
+position = Vector2(42964.5, 679.5)
+scale = Vector2(571.64996, 40.450005)
+texture = SubResource("CompressedTexture2D_3yyye")
+
 [node name="Parallax2D2" type="Parallax2D" parent="Layer" unique_id=1118976570]
 scroll_scale = Vector2(0.2, 0.2)
 follow_viewport = false
@@ -1262,9 +1272,9 @@ texture = ExtResource("32_wsraw")
 
 [node name="EstudiantyesClase" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1550179101]
 z_index = 5
-position = Vector2(9742, 1157)
-scale = Vector2(4, 4)
-texture = ExtResource("138_d27ea")
+position = Vector2(9548, 1218)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("211_3yyye")
 
 [node name="ParedEscuelaMonjas" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1088419778]
 position = Vector2(8138, 741)
@@ -1380,6 +1390,7 @@ scale = Vector2(1.05, 1.05)
 texture = ExtResource("20_kk1cl")
 
 [node name="ArbustosVentanaEscuelaMonjas" type="Sprite2D" parent="Beat6/EscuelaMonjas2" unique_id=1905961923]
+z_index = 15
 position = Vector2(12561, 1344)
 texture = ExtResource("21_vqgxu")
 
