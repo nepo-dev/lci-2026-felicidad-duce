@@ -237,19 +237,114 @@
 [ext_resource type="Texture2D" uid="uid://bijs83imcgs0w" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_B.png" id="240_xgaed"]
 [ext_resource type="Texture2D" uid="uid://d3gplb7tcg1a2" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_D.png" id="241_prx7i"]
 [ext_resource type="Texture2D" uid="uid://dbs0tfvt8c827" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumnas_taller_C.png" id="242_6p4fq"]
+[ext_resource type="Texture2D" uid="uid://bafrk1t208xgc" path="res://scenes/part1/09_GuerraCivil/Animation/final-0001.png" id="242_i5cg3"]
 [ext_resource type="Texture2D" uid="uid://dwetvccjjou6u" path="res://scenes/part1/08_EscuelaTaller/Sprites/felicity_orgullosa.png" id="243_2e072"]
+[ext_resource type="Texture2D" uid="uid://3ims7sp1fm37" path="res://scenes/part1/09_GuerraCivil/Animation/final-0002.png" id="243_wol21"]
+[ext_resource type="Texture2D" uid="uid://btxtn14g51njy" path="res://scenes/part1/09_GuerraCivil/Animation/final-0003.png" id="244_can2p"]
 [ext_resource type="Texture2D" uid="uid://c0bovr4uyhowi" path="res://scenes/part1/08_EscuelaTaller/Sprites/metodo_feli.png" id="244_f6ei5"]
+[ext_resource type="Texture2D" uid="uid://ce7ihq3hgrijw" path="res://scenes/part1/09_GuerraCivil/Animation/final-0004.png" id="245_kpixb"]
 [ext_resource type="Texture2D" uid="uid://c8h114k43il7x" path="res://scenes/part1/09_GuerraCivil/Sprites/feli_guerracivil.png" id="245_pou0v"]
+[ext_resource type="Texture2D" uid="uid://bfsvrf2lp8na0" path="res://scenes/part1/09_GuerraCivil/Animation/final-0005.png" id="246_11god"]
 [ext_resource type="Texture2D" uid="uid://dfgahwh0kde78" path="res://scenes/part1/09_GuerraCivil/Sprites/soldados.png" id="246_rbqow"]
 [ext_resource type="Texture2D" uid="uid://by2hnrst24jtu" path="res://scenes/part2/10_Siluetas_Radio/Sprites/revista_abierta.png" id="247_ab6pm"]
+[ext_resource type="Texture2D" uid="uid://c33yf1vroya75" path="res://scenes/part1/09_GuerraCivil/Animation/final-0006.png" id="247_nn748"]
+[ext_resource type="Texture2D" uid="uid://dhejq0ogydx5e" path="res://scenes/part1/09_GuerraCivil/Animation/final-0007.png" id="248_ewvbs"]
 [ext_resource type="Texture2D" uid="uid://blyidwa7wqm4a" path="res://scenes/part2/10_Siluetas_Radio/Sprites/chicas_leyendo.png" id="248_unuuu"]
 [ext_resource type="Texture2D" uid="uid://b57fyadxsjbbs" path="res://scenes/part2/10_Siluetas_Radio/Sprites/pared_radio.png" id="249_dhtr0"]
+[ext_resource type="Texture2D" uid="uid://4hfs3pgma1ed" path="res://scenes/part1/09_GuerraCivil/Animation/final-0008.png" id="249_xgnbe"]
+[ext_resource type="Texture2D" uid="uid://ct4864d03i0yo" path="res://scenes/part1/09_GuerraCivil/Animation/final-0009.png" id="250_hfrh2"]
 [ext_resource type="Texture2D" uid="uid://dc2443xmg00i1" path="res://scenes/part2/10_Siluetas_Radio/Sprites/feli_radio.png" id="250_qyxwx"]
 [ext_resource type="Texture2D" uid="uid://l4gpkwt3jhbk" path="res://scenes/part2/11_Intearccion_Radio/Sprites/radio.png" id="251_4g44h"]
+[ext_resource type="Texture2D" uid="uid://flpmv5e2ldsr" path="res://scenes/part1/09_GuerraCivil/Animation/final-0010.png" id="251_bqgis"]
 [ext_resource type="Texture2D" uid="uid://bu68omino1gj7" path="res://scenes/part2/11_Intearccion_Radio/Sprites/ondas_radio.png" id="252_3yyye"]
+[ext_resource type="Texture2D" uid="uid://dbiptd4q1ic65" path="res://scenes/part1/09_GuerraCivil/Animation/final-0011.png" id="252_kskpy"]
 [ext_resource type="Texture2D" uid="uid://qhj8efbxmrvs" path="res://scenes/part2/12_Expansion/Sprites/tren.png" id="253_3yyye"]
+[ext_resource type="Texture2D" uid="uid://cnj74vp6ughaa" path="res://scenes/part1/09_GuerraCivil/Animation/final-0012.png" id="253_d7apk"]
+[ext_resource type="Texture2D" uid="uid://b0fsgjr6iol7v" path="res://scenes/part1/09_GuerraCivil/Animation/final-0013.png" id="254_dkcld"]
 [ext_resource type="Texture2D" uid="uid://c6pnspdqag1af" path="res://scenes/part2/12_Expansion/Sprites/alumnas expansion.png" id="254_qtu2c"]
+[ext_resource type="Texture2D" uid="uid://cpnkfbpul556d" path="res://scenes/part1/09_GuerraCivil/Animation/final-0014.png" id="255_53q7i"]
 [ext_resource type="Texture2D" uid="uid://c2dd4d30liwxr" path="res://scenes/part2/12_Expansion/Sprites/edificio expansion.png" id="255_rus5j"]
+[ext_resource type="Texture2D" uid="uid://81cv2v2cowis" path="res://scenes/part1/09_GuerraCivil/Animation/final-0015.png" id="256_4wvnp"]
+[ext_resource type="Texture2D" uid="uid://r27eecnc1vqb" path="res://scenes/part1/09_GuerraCivil/Animation/final-0016.png" id="257_lqtvm"]
+[ext_resource type="Texture2D" uid="uid://dyi6vayu4e3oq" path="res://scenes/part1/09_GuerraCivil/Animation/final-0017.png" id="258_f1ww5"]
+[ext_resource type="Texture2D" uid="uid://bl1qdvsn5o58o" path="res://scenes/part1/09_GuerraCivil/Animation/final-0018.png" id="259_gpslt"]
+[ext_resource type="Texture2D" uid="uid://bck7c1o2dqdyi" path="res://scenes/part1/09_GuerraCivil/Animation/final-0019.png" id="260_dod3p"]
+[ext_resource type="Texture2D" uid="uid://dwye6vwltx78t" path="res://scenes/part1/09_GuerraCivil/Animation/final-0020.png" id="261_yyxiq"]
+[ext_resource type="Texture2D" uid="uid://bnvr255fmq3v5" path="res://scenes/part1/09_GuerraCivil/Animation/final-0021.png" id="262_tlcly"]
+[ext_resource type="Texture2D" uid="uid://ugofkv07oh2k" path="res://scenes/part1/09_GuerraCivil/Animation/final-0022.png" id="263_oxsa6"]
+[ext_resource type="Texture2D" uid="uid://riq2qn7b4nrs" path="res://scenes/part1/09_GuerraCivil/Animation/final-0023.png" id="264_l12ua"]
+[ext_resource type="Texture2D" uid="uid://bu64nff1f7vlc" path="res://scenes/part1/09_GuerraCivil/Animation/final-0024.png" id="265_842ui"]
+[ext_resource type="Texture2D" uid="uid://cqxl58nrkyy83" path="res://scenes/part1/09_GuerraCivil/Animation/final-0025.png" id="266_fggfg"]
+[ext_resource type="Texture2D" uid="uid://btk1b2jt7elbv" path="res://scenes/part1/09_GuerraCivil/Animation/final-0026.png" id="267_1ij1p"]
+[ext_resource type="Texture2D" uid="uid://bekvatt4pkcg7" path="res://scenes/part1/09_GuerraCivil/Animation/final-0027.png" id="268_foum1"]
+[ext_resource type="Texture2D" uid="uid://cuoay3mv46dqi" path="res://scenes/part1/09_GuerraCivil/Animation/final-0028.png" id="269_msj1x"]
+[ext_resource type="Texture2D" uid="uid://co0llivrcap3i" path="res://scenes/part1/09_GuerraCivil/Animation/final-0029.png" id="270_aqoev"]
+[ext_resource type="Texture2D" uid="uid://cs67xakhs3n55" path="res://scenes/part1/09_GuerraCivil/Animation/final-0030.png" id="271_3ig5r"]
+[ext_resource type="Texture2D" uid="uid://dmbfvq013qbmt" path="res://scenes/part1/09_GuerraCivil/Animation/final-0031.png" id="272_rp7t5"]
+[ext_resource type="Texture2D" uid="uid://cw6lmvcjwneak" path="res://scenes/part1/09_GuerraCivil/Animation/final-0032.png" id="273_md3w8"]
+[ext_resource type="Texture2D" uid="uid://3e82as6neo0d" path="res://scenes/part1/09_GuerraCivil/Animation/final-0033.png" id="274_lenyf"]
+[ext_resource type="Texture2D" uid="uid://b8o6kmyxnp8ir" path="res://scenes/part1/09_GuerraCivil/Animation/final-0034.png" id="275_daj85"]
+[ext_resource type="Texture2D" uid="uid://s3crql7wa2k7" path="res://scenes/part1/09_GuerraCivil/Animation/final-0035.png" id="276_cnweu"]
+[ext_resource type="Texture2D" uid="uid://ctgjyjsvti6v4" path="res://scenes/part1/09_GuerraCivil/Animation/final-0036.png" id="277_cg4f7"]
+[ext_resource type="Texture2D" uid="uid://cqk8hgcgk6gcs" path="res://scenes/part1/09_GuerraCivil/Animation/final-0037.png" id="278_m4pgt"]
+[ext_resource type="Texture2D" uid="uid://cxqvsgba58bel" path="res://scenes/part1/09_GuerraCivil/Animation/final-0038.png" id="279_gu6l0"]
+[ext_resource type="Texture2D" uid="uid://b4m230dybmsfc" path="res://scenes/part1/09_GuerraCivil/Animation/final-0039.png" id="280_5s181"]
+[ext_resource type="Texture2D" uid="uid://b410fwu7ooqf2" path="res://scenes/part1/09_GuerraCivil/Animation/final-0040.png" id="281_xmsgs"]
+[ext_resource type="Texture2D" uid="uid://xqn084xf5is6" path="res://scenes/part1/09_GuerraCivil/Animation/final-0041.png" id="282_iyn0s"]
+[ext_resource type="Texture2D" uid="uid://b3uxcr7osrqo4" path="res://scenes/part1/09_GuerraCivil/Animation/final-0042.png" id="283_y8grt"]
+[ext_resource type="Texture2D" uid="uid://dyxe7aqla2hea" path="res://scenes/part1/09_GuerraCivil/Animation/final-0043.png" id="284_jwpfv"]
+[ext_resource type="Texture2D" uid="uid://dr3hvhwli7hnw" path="res://scenes/part1/09_GuerraCivil/Animation/final-0044.png" id="285_53pvo"]
+[ext_resource type="Texture2D" uid="uid://bhlhq8bc3n1d2" path="res://scenes/part1/09_GuerraCivil/Animation/final-0045.png" id="286_qo81v"]
+[ext_resource type="Texture2D" uid="uid://c1u56nigule2e" path="res://scenes/part1/09_GuerraCivil/Animation/final-0046.png" id="287_jxuwo"]
+[ext_resource type="Texture2D" uid="uid://cpr5sx656i132" path="res://scenes/part1/09_GuerraCivil/Animation/final-0047.png" id="288_2s84k"]
+[ext_resource type="Texture2D" uid="uid://c46c2ls6m11ua" path="res://scenes/part1/09_GuerraCivil/Animation/final-0048.png" id="289_dk2ol"]
+[ext_resource type="Texture2D" uid="uid://cfmhmj1fqwmob" path="res://scenes/part1/09_GuerraCivil/Animation/final-0049.png" id="290_v4lvr"]
+[ext_resource type="Texture2D" uid="uid://nm7xratx0ae3" path="res://scenes/part1/09_GuerraCivil/Animation/final-0050.png" id="291_h6gq5"]
+[ext_resource type="Texture2D" uid="uid://0tq8l0ovu1um" path="res://scenes/part1/09_GuerraCivil/Animation/final-0051.png" id="292_xo7cl"]
+[ext_resource type="Texture2D" uid="uid://c8wlfnet4bun4" path="res://scenes/part1/09_GuerraCivil/Animation/final-0052.png" id="293_ds8bp"]
+[ext_resource type="Texture2D" uid="uid://da3ebgpq6tb7t" path="res://scenes/part1/09_GuerraCivil/Animation/final-0053.png" id="294_u7tfo"]
+[ext_resource type="Texture2D" uid="uid://bv10162hx1tpe" path="res://scenes/part1/09_GuerraCivil/Animation/final-0054.png" id="295_rjpu7"]
+[ext_resource type="Texture2D" uid="uid://bnnofcoqymtcy" path="res://scenes/part1/09_GuerraCivil/Animation/final-0055.png" id="296_h2jje"]
+[ext_resource type="Texture2D" uid="uid://rfpqc5ykc3at" path="res://scenes/part1/09_GuerraCivil/Animation/final-0056.png" id="297_uqdlg"]
+[ext_resource type="Texture2D" uid="uid://7hc4eb4rol40" path="res://scenes/part1/09_GuerraCivil/Animation/final-0057.png" id="298_7ocwr"]
+[ext_resource type="Texture2D" uid="uid://byg40dsbduqpe" path="res://scenes/part1/09_GuerraCivil/Animation/final-0058.png" id="299_g0ark"]
+[ext_resource type="Texture2D" uid="uid://b7j4p5yrsw6jj" path="res://scenes/part1/09_GuerraCivil/Animation/final-0059.png" id="300_oyyk1"]
+[ext_resource type="Texture2D" uid="uid://iobp8mohvjrb" path="res://scenes/part1/09_GuerraCivil/Animation/final-0060.png" id="301_qj10k"]
+[ext_resource type="Texture2D" uid="uid://bevdl51afckoe" path="res://scenes/part1/09_GuerraCivil/Animation/final-0061.png" id="302_qen1g"]
+[ext_resource type="Texture2D" uid="uid://x3mnpv3d0aix" path="res://scenes/part1/09_GuerraCivil/Animation/final-0062.png" id="303_t4qbj"]
+[ext_resource type="Texture2D" uid="uid://cq23qg6kwriv" path="res://scenes/part1/09_GuerraCivil/Animation/final-0063.png" id="304_phyq2"]
+[ext_resource type="Texture2D" uid="uid://bubf7b32xxsrf" path="res://scenes/part1/09_GuerraCivil/Animation/final-0064.png" id="305_hdivn"]
+[ext_resource type="Texture2D" uid="uid://eeg2hhgm2sqm" path="res://scenes/part1/09_GuerraCivil/Animation/final-0065.png" id="306_3uxpt"]
+[ext_resource type="Texture2D" uid="uid://hra4q2vvnmn1" path="res://scenes/part1/09_GuerraCivil/Animation/final-0066.png" id="307_t3rky"]
+[ext_resource type="Texture2D" uid="uid://cglhbkg06unge" path="res://scenes/part1/09_GuerraCivil/Animation/final-0067.png" id="308_pjkk1"]
+[ext_resource type="Texture2D" uid="uid://cw7u61b0s2svp" path="res://scenes/part1/09_GuerraCivil/Animation/final-0068.png" id="309_egi4t"]
+[ext_resource type="Texture2D" uid="uid://beuf8cuaael3l" path="res://scenes/part1/09_GuerraCivil/Animation/final-0069.png" id="310_tjdxd"]
+[ext_resource type="Texture2D" uid="uid://d1uxgc1321ff1" path="res://scenes/part1/09_GuerraCivil/Animation/final-0070.png" id="311_75cij"]
+[ext_resource type="Texture2D" uid="uid://v1xto2ecd02v" path="res://scenes/part1/09_GuerraCivil/Animation/final-0071.png" id="312_y7kr6"]
+[ext_resource type="Texture2D" uid="uid://tpv5uqh4ve4x" path="res://scenes/part1/09_GuerraCivil/Animation/final-0072.png" id="313_4kks8"]
+[ext_resource type="Texture2D" uid="uid://b0u8g0inaogxq" path="res://scenes/part1/09_GuerraCivil/Animation/final-0080.png" id="314_vg8mq"]
+[ext_resource type="Texture2D" uid="uid://d650xccodapt" path="res://scenes/part1/09_GuerraCivil/Animation/final-0081.png" id="315_bfbdi"]
+[ext_resource type="Texture2D" uid="uid://bqnnqolu6w3v2" path="res://scenes/part1/09_GuerraCivil/Animation/final-0082.png" id="316_8khc1"]
+[ext_resource type="Texture2D" uid="uid://cl0k8lse6rjuo" path="res://scenes/part1/09_GuerraCivil/Animation/final-0083.png" id="317_dt4hx"]
+[ext_resource type="Texture2D" uid="uid://wfhpqul1pj0b" path="res://scenes/part1/09_GuerraCivil/Animation/final-0084.png" id="318_xu35t"]
+[ext_resource type="Texture2D" uid="uid://ccygyhl0xdg56" path="res://scenes/part1/09_GuerraCivil/Animation/final-0085.png" id="319_41q08"]
+[ext_resource type="Texture2D" uid="uid://ltesqvdf3b85" path="res://scenes/part1/09_GuerraCivil/Animation/final-0086.png" id="320_etr5i"]
+[ext_resource type="Texture2D" uid="uid://chqks5t4euwxe" path="res://scenes/part1/09_GuerraCivil/Animation/final-0087.png" id="321_rmxyq"]
+[ext_resource type="Texture2D" uid="uid://lv10j4cqolc0" path="res://scenes/part1/09_GuerraCivil/Animation/final-0088.png" id="322_h08ed"]
+[ext_resource type="Texture2D" uid="uid://8h7yixll8c28" path="res://scenes/part1/09_GuerraCivil/Animation/final-0089.png" id="323_g1ly2"]
+[ext_resource type="Texture2D" uid="uid://brm425jms3dej" path="res://scenes/part1/09_GuerraCivil/Animation/final-0090.png" id="324_8pm1x"]
+[ext_resource type="Texture2D" uid="uid://hhkrsib5ombb" path="res://scenes/part1/09_GuerraCivil/Animation/final-0091.png" id="325_ahx6x"]
+[ext_resource type="Texture2D" uid="uid://c1f3f5l4k2dyl" path="res://scenes/part1/09_GuerraCivil/Animation/final-0092.png" id="326_um364"]
+[ext_resource type="Texture2D" uid="uid://tprq1rim8oqw" path="res://scenes/part1/09_GuerraCivil/Animation/final-0093.png" id="327_h75p3"]
+[ext_resource type="Texture2D" uid="uid://dbq74nkpgeedb" path="res://scenes/part1/09_GuerraCivil/Animation/final-0094.png" id="328_jbvvg"]
+[ext_resource type="Texture2D" uid="uid://drlctg75wkoay" path="res://scenes/part1/09_GuerraCivil/Animation/final-0095.png" id="329_lbcmd"]
+[ext_resource type="Texture2D" uid="uid://bq1nu6mh3dscg" path="res://scenes/part1/09_GuerraCivil/Animation/final-0096.png" id="330_axvdx"]
+[ext_resource type="Texture2D" uid="uid://bx807ww0j48q" path="res://scenes/part1/09_GuerraCivil/Animation/final-0097.png" id="331_kjvid"]
+[ext_resource type="Texture2D" uid="uid://cj7y815wxfmsl" path="res://scenes/part1/09_GuerraCivil/Animation/final-0098.png" id="332_awusb"]
+[ext_resource type="Texture2D" uid="uid://u3e4o0o0vd40" path="res://scenes/part1/09_GuerraCivil/Animation/final-0099.png" id="333_gom3r"]
+[ext_resource type="Texture2D" uid="uid://cpfopj6v6c6kq" path="res://scenes/part1/09_GuerraCivil/Animation/final-0100.png" id="334_7dcbj"]
+[ext_resource type="Texture2D" uid="uid://ciq4n7j6nhusm" path="res://scenes/part1/09_GuerraCivil/Animation/final-0101.png" id="335_ppr2w"]
+[ext_resource type="Texture2D" uid="uid://cb76n3k8ckdhu" path="res://scenes/part1/09_GuerraCivil/Animation/final-0102.png" id="336_0mntb"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3yyye"]
 load_path = "res://.godot/imported/square.svg-01d809cd0119c5927a93a2d4ee4c42ae.ctex"
@@ -1018,8 +1113,310 @@ animations = [{
 "speed": 14.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_fih1l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("242_i5cg3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("243_wol21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("244_can2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("245_kpixb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("246_11god")
+}, {
+"duration": 1.0,
+"texture": ExtResource("247_nn748")
+}, {
+"duration": 1.0,
+"texture": ExtResource("248_ewvbs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("249_xgnbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("250_hfrh2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("251_bqgis")
+}, {
+"duration": 1.0,
+"texture": ExtResource("252_kskpy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("253_d7apk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("254_dkcld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("255_53q7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("256_4wvnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("257_lqtvm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("258_f1ww5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("259_gpslt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("260_dod3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("261_yyxiq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("262_tlcly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("263_oxsa6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("264_l12ua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("265_842ui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("266_fggfg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("267_1ij1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("268_foum1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("269_msj1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("270_aqoev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("271_3ig5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("272_rp7t5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("273_md3w8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("274_lenyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("275_daj85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("276_cnweu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("277_cg4f7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("278_m4pgt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("279_gu6l0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("280_5s181")
+}, {
+"duration": 1.0,
+"texture": ExtResource("281_xmsgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("282_iyn0s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("283_y8grt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("284_jwpfv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("285_53pvo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("286_qo81v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("287_jxuwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("288_2s84k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("289_dk2ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("290_v4lvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("291_h6gq5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("292_xo7cl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("293_ds8bp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("294_u7tfo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("295_rjpu7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("296_h2jje")
+}, {
+"duration": 1.0,
+"texture": ExtResource("297_uqdlg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("298_7ocwr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("299_g0ark")
+}, {
+"duration": 1.0,
+"texture": ExtResource("300_oyyk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("301_qj10k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("302_qen1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("303_t4qbj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("304_phyq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("305_hdivn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("306_3uxpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("307_t3rky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("308_pjkk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("309_egi4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("310_tjdxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("311_75cij")
+}, {
+"duration": 1.0,
+"texture": ExtResource("312_y7kr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("313_4kks8")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 14.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ss8b2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("314_vg8mq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("315_bfbdi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("316_8khc1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("317_dt4hx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("318_xu35t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("319_41q08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("320_etr5i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("321_rmxyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("322_h08ed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("323_g1ly2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("324_8pm1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("325_ahx6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("326_um364")
+}, {
+"duration": 1.0,
+"texture": ExtResource("327_h75p3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("328_jbvvg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("329_lbcmd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("330_axvdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("331_kjvid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("332_awusb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("333_gom3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("334_7dcbj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("335_ppr2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("336_0mntb")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 14.0
+}]
+
 [node name="Part1" type="Node2D" unique_id=1402624390]
 script = ExtResource("1_3euq0")
+current_beat = 7
 metadata/_custom_type_script = "uid://dsq7ol5atjcor"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1206160363]
@@ -1516,16 +1913,39 @@ script = ExtResource("9_rrv0d")
 [node name="Timer" type="Timer" parent="Beat10" unique_id=2122364284]
 wait_time = 2.0
 one_shot = true
-autostart = true
 
-[node name="TextBox" parent="Beat10" unique_id=1636565114 instance=ExtResource("10_mk7yd")]
+[node name="Layer" type="Node2D" parent="Beat10" unique_id=1213159595]
+script = ExtResource("5_rx8lk")
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox" parent="Beat10/Layer" unique_id=1636565114 instance=ExtResource("10_mk7yd")]
 offset_left = 113.0
 offset_top = 241.0
 offset_right = 937.0
 offset_bottom = 685.0
 text = "La abrí en el 19 de la Rambla del Prat. Era pequeña, y a menudo hacía más de taller que de escuela. Pero las chicas venían a aprender a coser, a arreglarse su ropa."
 
-[node name="TextBox2" parent="Beat10" unique_id=311475692 instance=ExtResource("10_mk7yd")]
+[node name="Beat22" type="Node2D" parent="." unique_id=122034489 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(21986, 762)
+script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat22" unique_id=2103110342]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat22" unique_id=1116120399]
+wait_time = 2.0
+one_shot = true
+
+[node name="Layer" type="Node2D" parent="Beat22" unique_id=1274546009]
+script = ExtResource("5_rx8lk")
+visible_at_start = false
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox2" parent="Beat22/Layer" unique_id=1138376801 instance=ExtResource("10_mk7yd")]
 offset_left = 113.0
 offset_top = 241.0
 offset_right = 937.0
@@ -1540,25 +1960,6 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="TextBox3" parent="Beat11" unique_id=2006780864 instance=ExtResource("10_mk7yd")]
-offset_left = -853.0
-offset_top = -666.0
-offset_right = 225.0
-offset_bottom = -222.0
-text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero el patronaje les parecía cosa de otras.
-  
-"
-
-[node name="TextBox4" parent="Beat11" unique_id=2032155291 instance=ExtResource("10_mk7yd")]
-offset_left = -853.0
-offset_top = -666.0
-offset_right = 225.0
-offset_bottom = -222.0
-text = " 
-Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de “Vestidos Elegantes a Cinco Pesetas”.
- 
-"
-
 [node name="EdificiosFondo" type="Sprite2D" parent="Beat11" unique_id=1427945953]
 z_index = -5
 position = Vector2(700.99805, 156.99994)
@@ -1566,11 +1967,13 @@ scale = Vector2(1.05, 1.05)
 texture = ExtResource("231_e1hxs")
 
 [node name="MujeresConfusas" type="Sprite2D" parent="Beat11" unique_id=1241067388]
-position = Vector2(-552, 451)
+position = Vector2(-418.67578, 451.09998)
+scale = Vector2(1.05, 1.05)
 texture = ExtResource("232_jwyun")
 
 [node name="FelicityPesetas" type="Sprite2D" parent="Beat11" unique_id=1894712276]
-position = Vector2(532, 467)
+position = Vector2(551.3242, 467.09998)
+scale = Vector2(1.05, 1.05)
 texture = ExtResource("233_4eujo")
 
 [node name="CameraGuide" type="Node2D" parent="Beat11" unique_id=2047029642]
@@ -1580,6 +1983,46 @@ script = ExtResource("9_rrv0d")
 wait_time = 2.0
 one_shot = true
 autostart = true
+
+[node name="Layer" type="Node2D" parent="Beat11" unique_id=1547979355]
+script = ExtResource("5_rx8lk")
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox3" parent="Beat11/Layer" unique_id=2006780864 instance=ExtResource("10_mk7yd")]
+offset_left = -853.0
+offset_top = -666.0
+offset_right = 225.0
+offset_bottom = -222.0
+text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero el patronaje les parecía cosa de otras.
+  
+"
+
+[node name="Beat23" type="Node2D" parent="." unique_id=1190608517 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(24037, 762)
+script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat23" unique_id=1825235999]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat23" unique_id=1147924943]
+wait_time = 2.0
+one_shot = true
+
+[node name="Layer" type="Node2D" parent="Beat23" unique_id=1131143318]
+script = ExtResource("5_rx8lk")
+visible_at_start = false
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox4" parent="Beat23/Layer" unique_id=2032155291 instance=ExtResource("10_mk7yd")]
+offset_left = -881.0
+offset_top = -666.0
+offset_right = 197.0
+offset_bottom = -222.0
+text = " Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de “Vestidos Elegantes a Cinco Pesetas”.
+ 
+"
 
 [node name="Beat12" type="Node2D" parent="." unique_id=1027796466 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(27475, 762)
@@ -1685,7 +2128,7 @@ offset_left = -708.0
 offset_top = -589.0
 offset_right = 180.0
 offset_bottom = -145.0
-text = "Cada vez teníamos más trabajo y había que encontrar una manera de medir más deprisa."
+text = "Pensé en que debíamos encontrar un método para poder agiliar los procesos. Para poder poner el foco en nuestra visión."
 
 [node name="Beat15" type="Node2D" parent="." unique_id=784023403 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(33660, 762)
@@ -1698,9 +2141,9 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 [node name="TextBox3" parent="Beat15" unique_id=1909676380 instance=ExtResource("10_mk7yd")]
 offset_left = -781.0
 offset_top = -589.0
-offset_right = 107.0
+offset_right = 311.0
 offset_bottom = -145.0
-text = "Cada vez teníamos más trabajo y había que encontrar una manera de medir más deprisa."
+text = "Con siete midímetros obteníamos las medidas para los vestidos y las prendas. Después solo había que llevar aquellas medidas al patrón y dar forma para conseguir el volumen y la silueta."
 
 [node name="FelicityOrgullosa" type="Sprite2D" parent="Beat15" unique_id=1257726348]
 position = Vector2(523, 419)
@@ -1787,19 +2230,10 @@ autostart = true
 position = Vector2(56348, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
-duration = 6.0
+duration = 5.0
 zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
-
-[node name="TextBox5" parent="Beat17" unique_id=1368676445 instance=ExtResource("10_mk7yd")]
-offset_left = -804.0
-offset_top = -671.0
-offset_right = 226.0
-offset_bottom = -79.0
-text = "Era la primera vez que hacía ropa de hombre así que preparé una escala de medidas para hacer el trabajo más deprisa. 
-
-Mi hermana Mercé me ayudó mucho durante aquellos años."
 
 [node name="CameraGuide" type="Node2D" parent="Beat17" unique_id=1578067993]
 script = ExtResource("9_rrv0d")
@@ -1808,6 +2242,29 @@ script = ExtResource("9_rrv0d")
 wait_time = 2.0
 one_shot = true
 autostart = true
+
+[node name="FelicidadDuceRopa" type="AnimatedSprite2D" parent="Beat17" unique_id=1412809418]
+position = Vector2(258, -146)
+scale = Vector2(1.8, 1.8)
+sprite_frames = SubResource("SpriteFrames_fih1l")
+autoplay = "default"
+frame = 71
+frame_progress = 1.0
+
+[node name="FelicidadDuceRopa2" type="AnimatedSprite2D" parent="Beat17" unique_id=553757717]
+visible = false
+position = Vector2(258, -146)
+scale = Vector2(1.8, 1.8)
+sprite_frames = SubResource("SpriteFrames_ss8b2")
+
+[node name="TextBox5" parent="Beat17" unique_id=1368676445 instance=ExtResource("10_mk7yd")]
+offset_left = -900.0
+offset_top = -568.0
+offset_right = -409.0
+offset_bottom = 442.0
+text = "Era la primera vez que hacía ropa de hombre así que preparé una escala de medidas para hacer el trabajo más deprisa. 
+
+Mi hermana Mercé me ayudó mucho durante aquellos años."
 
 [node name="Beat18" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
@@ -1860,7 +2317,7 @@ one_shot = true
 autostart = true
 
 [node name="Beat20" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
-position = Vector2(63798, 762)
+position = Vector2(64298, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
@@ -1903,7 +2360,7 @@ scale = Vector2(1.05, 1.05)
 texture = ExtResource("253_3yyye")
 
 [node name="AlumnasExpansion" type="Sprite2D" parent="Beat21" unique_id=932595754]
-position = Vector2(20.847658, 484.40002)
+position = Vector2(125.99611, 484.40002)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("254_qtu2c")
 
@@ -1936,14 +2393,26 @@ autostart = true
 [connection signal="finished" from="Beat7/Dibujar" to="Beat7" method="stop"]
 [connection signal="timeout" from="Beat8/Timer" to="Beat8" method="stop"]
 [connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]
+[connection signal="finished" from="Beat10" to="Beat10/Layer" method="hide_layer"]
+[connection signal="finished" from="Beat10" to="Beat22/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat10/Timer" to="Beat10" method="stop"]
+[connection signal="finished" from="Beat10/Layer/TextBox" to="Beat10/Timer" method="start"]
+[connection signal="timeout" from="Beat22/Timer" to="Beat22" method="stop"]
+[connection signal="finished" from="Beat22/Layer/TextBox2" to="Beat22/Timer" method="start"]
+[connection signal="finished" from="Beat11" to="Beat11/Layer" method="hide_layer"]
+[connection signal="finished" from="Beat11" to="Beat23/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat11/Timer" to="Beat11" method="stop"]
+[connection signal="finished" from="Beat11/Layer/TextBox3" to="Beat11/Timer" method="start"]
+[connection signal="timeout" from="Beat23/Timer" to="Beat23" method="stop"]
 [connection signal="timeout" from="Beat12/Timer" to="Beat12" method="stop"]
 [connection signal="timeout" from="Beat13/Timer" to="Beat13" method="stop"]
 [connection signal="timeout" from="Beat14/Timer" to="Beat14" method="stop"]
 [connection signal="timeout" from="Beat15/Timer" to="Beat15" method="stop"]
 [connection signal="timeout" from="Beat16/Timer" to="Beat16" method="stop"]
 [connection signal="timeout" from="Beat17/Timer" to="Beat17" method="stop"]
+[connection signal="animation_finished" from="Beat17/FelicidadDuceRopa" to="Beat17/FelicidadDuceRopa" method="hide"]
+[connection signal="animation_finished" from="Beat17/FelicidadDuceRopa" to="Beat17/FelicidadDuceRopa2" method="show"]
+[connection signal="animation_finished" from="Beat17/FelicidadDuceRopa" to="Beat17/FelicidadDuceRopa2" method="play"]
 [connection signal="timeout" from="Beat18/Timer" to="Beat18" method="stop"]
 [connection signal="timeout" from="Beat19/Timer" to="Beat19" method="stop"]
 [connection signal="timeout" from="Beat20/Timer" to="Beat20" method="stop"]
