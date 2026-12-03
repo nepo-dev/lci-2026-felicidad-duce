@@ -1523,6 +1523,7 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 [node name="Layer 1" type="Node2D" parent="Beat" unique_id=481993117]
 position = Vector2(950, 636)
 script = ExtResource("5_rx8lk")
+transition_time = 0.8
 metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 
 [node name="TextTorreReloj" parent="Beat/Layer 1" unique_id=1603631282 instance=ExtResource("10_mk7yd")]
@@ -1544,9 +1545,8 @@ script = ExtResource("9_rrv0d")
 metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 
 [node name="Timer" type="Timer" parent="Beat" unique_id=1871261106]
-wait_time = 2.0
+wait_time = 0.5
 one_shot = true
-autostart = true
 
 [node name="Beat2" type="Node2D" parent="." unique_id=220442221 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
@@ -1562,6 +1562,7 @@ z_index = 1
 position = Vector2(948, 636)
 script = ExtResource("5_rx8lk")
 visible_at_start = false
+transition_time = 0.8
 metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 
 [node name="Parallax2D2" type="Parallax2D" parent="Beat2/Layer 2" unique_id=1188520024]
@@ -1598,8 +1599,8 @@ script = ExtResource("9_rrv0d")
 metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 
 [node name="Timer" type="Timer" parent="Beat2" unique_id=1930025843]
+wait_time = 0.5
 one_shot = true
-autostart = true
 
 [node name="Beat3" type="Node2D" parent="." unique_id=1576427208 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
@@ -1641,15 +1642,15 @@ script = ExtResource("9_rrv0d")
 metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 
 [node name="Timer" type="Timer" parent="Beat3" unique_id=1627254774]
-wait_time = 2.0
+wait_time = 0.5
 one_shot = true
-autostart = true
 
 [node name="Beat4" type="Node2D" parent="." unique_id=1565303454 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
 position = Vector2(6293, 0)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
@@ -1687,18 +1688,6 @@ offset_right = 7031.0
 offset_bottom = 729.0
 text = "A los 4 años fui acogida como estudiante en la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela de monjas de la Presentación.[/font][/color]"
 
-[node name="Timer" type="Timer" parent="Beat4/EscuelaMonjas" unique_id=1405375724]
-wait_time = 0.7
-one_shot = true
-
-[node name="EscuelaMonjasText2" parent="Beat4/EscuelaMonjas" unique_id=717508414 instance=ExtResource("10_mk7yd")]
-z_index = 15
-offset_left = 7630.0
-offset_top = 358.0
-offset_right = 8304.0
-offset_bottom = 701.0
-text = "Mi estadía fue marcada por la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]diferencia de beneficios[/font][/color] entre yo y las alumnas de pago."
-
 [node name="Pelota" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1233734635]
 position = Vector2(7821, 1029)
 scale = Vector2(4, 4)
@@ -1709,10 +1698,30 @@ position = Vector2(1095, 752)
 script = ExtResource("9_rrv0d")
 metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 
-[node name="Timer" type="Timer" parent="Beat4" unique_id=1245447905]
-wait_time = 2.0
+[node name="Beat24" type="Node2D" parent="." unique_id=183310743 node_paths=PackedStringArray("camera_guide")]
+z_index = 25
+position = Vector2(7389, 755)
+script = ExtResource("8_r4ud0")
+camera_guide = NodePath("CameraGuide")
+duration = 0.1
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="EscuelaMonjasText2" parent="Beat24" unique_id=717508414 instance=ExtResource("10_mk7yd")]
+z_index = 15
+offset_left = 101.0
+offset_top = -459.0
+offset_right = 775.0
+offset_bottom = -116.0
+text = "Mi estadía fue marcada por la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]diferencia de beneficios[/font][/color] entre yo y las alumnas de pago."
+
+[node name="CameraGuide" type="Node2D" parent="Beat24" unique_id=22894307]
+script = ExtResource("9_rrv0d")
+
+[node name="Timer" type="Timer" parent="Beat24" unique_id=1563296643]
+wait_time = 0.5
 one_shot = true
-autostart = true
 
 [node name="Beat5" type="Node2D" parent="." unique_id=1614294285 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
@@ -1740,9 +1749,8 @@ script = ExtResource("9_rrv0d")
 metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 
 [node name="Timer" type="Timer" parent="Beat5" unique_id=1016113326]
-wait_time = 2.0
+wait_time = 0.5
 one_shot = true
-autostart = true
 
 [node name="Beat6" type="Node2D" parent="." unique_id=1947654205 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
@@ -1754,14 +1762,6 @@ transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjas2" type="Node" parent="Beat6" unique_id=334927508]
-
-[node name="EscuelaMonjasText4" parent="Beat6/EscuelaMonjas2" unique_id=100275373 instance=ExtResource("10_mk7yd")]
-z_index = 15
-offset_left = 12039.0
-offset_top = 350.0
-offset_right = 10849.0
-offset_bottom = -650.0
-text = "Mis esfuerzos dieron frutos y las monjas consideraron que tenía un talento privilegiado. Premiaron mis esfuerzos con beneficios a los que antes no tenía acceso, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]clases de pintura.[/font][/color]"
 
 [node name="FondoAulaPintura" type="Sprite2D" parent="Beat6/EscuelaMonjas2" unique_id=257099128]
 z_index = -5
@@ -1791,13 +1791,21 @@ z_index = -2
 position = Vector2(13096, 1091)
 texture = ExtResource("22_daai0")
 
+[node name="EscuelaMonjasText4" parent="Beat6/EscuelaMonjas2" unique_id=100275373 instance=ExtResource("10_mk7yd")]
+z_index = 15
+offset_left = 12039.0
+offset_top = 350.0
+offset_right = 10849.0
+offset_bottom = -650.0
+text = "Mis esfuerzos dieron frutos y las monjas consideraron que tenía un talento privilegiado. Premiaron mis esfuerzos con beneficios a los que antes no tenía acceso, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]clases de pintura.[/font][/color]"
+
 [node name="CameraGuide" type="Node2D" parent="Beat6" unique_id=731724070]
 position = Vector2(1095, 752)
 script = ExtResource("9_rrv0d")
 metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 
 [node name="Timer" type="Timer" parent="Beat6" unique_id=1711596998]
-wait_time = 2.0
+wait_time = 0.5
 one_shot = true
 autostart = true
 
@@ -1837,7 +1845,7 @@ offset_left = 37.0
 offset_top = -210.0
 offset_right = 1223.0
 offset_bottom = 231.0
-text = "Trasladaron a mi padre al barrio de Vallcarca, a la escuela Farigola, para que trabajara de conserje."
+text = "Trasladaron a mi padre al barrio de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Vallcarca[/font][/color], a la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela Farigola[/font][/color], para que trabajara de conserje."
 
 [node name="FelicidadMaleta" type="Sprite2D" parent="Beat8/Farigola" unique_id=2086083667]
 z_index = 15
@@ -1850,11 +1858,12 @@ scale = Vector2(1.05, 1.05)
 texture = ExtResource("226_qjwcc")
 
 [node name="Timer" type="Timer" parent="Beat8" unique_id=1706897246]
-wait_time = 2.0
+wait_time = 0.5
 one_shot = true
 autostart = true
 
 [node name="CameraGuide" type="Node2D" parent="Beat8" unique_id=1330417993]
+position = Vector2(363, 0)
 script = ExtResource("9_rrv0d")
 
 [node name="Beat9" type="Node2D" parent="." unique_id=1297942467 node_paths=PackedStringArray("camera_guide")]
@@ -1893,7 +1902,7 @@ offset_left = -94.0
 offset_top = -700.0
 offset_right = 995.0
 offset_bottom = 40.0
-text = "Gracias a él, empecé a enseñar modisteria a niñas. Daba las clases en el patio, entre camelias, rosales, tulipanes y cipreses. Fue allí dónde empecé a imaginar una escuela propia."
+text = "Gracias a él, empecé a enseñar modisteria a niñas. Daba las clases en el patio, entre [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]camelias[/font][/color], [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]rosales[/font][/color], [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]tulipanes[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]cipreses.[/font][/color] Fue allí dónde empecé a imaginar una [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela propia.[/font][/color]"
 
 [node name="Beat10" type="Node2D" parent="." unique_id=460877259 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(21986, 762)
@@ -1923,7 +1932,7 @@ offset_left = 113.0
 offset_top = 241.0
 offset_right = 937.0
 offset_bottom = 685.0
-text = "La abrí en el 19 de la Rambla del Prat. Era pequeña, y a menudo hacía más de taller que de escuela. Pero las chicas venían a aprender a coser, a arreglarse su ropa."
+text = "La abrí en el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]19 de la Rambla del Prat.[/font][/color] Era pequeña, y a menudo hacía más de taller que de escuela. Pero las chicas venían a [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]aprender a coser, a arreglarse su ropa.[/font][/color]"
 
 [node name="Beat22" type="Node2D" parent="." unique_id=122034489 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(21986, 762)
@@ -1950,7 +1959,7 @@ offset_left = 113.0
 offset_top = 241.0
 offset_right = 937.0
 offset_bottom = 685.0
-text = "Cambiamos un par de veces de sitio, primero el 131 de Gran de Gracia y, al final, acabamos en el 74, un par de calles más abajo."
+text = "Cambiamos un par de veces de sitio, primero el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]131 de Gran de Gracia[/font][/color] y, al final, acabamos en el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]74, un par de calles más abajo.[/font][/color]"
 
 [node name="Beat11" type="Node2D" parent="." unique_id=1411065978 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(24037, 762)
@@ -1982,7 +1991,6 @@ script = ExtResource("9_rrv0d")
 [node name="Timer" type="Timer" parent="Beat11" unique_id=1642038743]
 wait_time = 2.0
 one_shot = true
-autostart = true
 
 [node name="Layer" type="Node2D" parent="Beat11" unique_id=1547979355]
 script = ExtResource("5_rx8lk")
@@ -1993,7 +2001,7 @@ offset_left = -853.0
 offset_top = -666.0
 offset_right = 225.0
 offset_bottom = -222.0
-text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero el patronaje les parecía cosa de otras.
+text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]el patronaje les parecía cosa de otras.[/font][/color]
   
 "
 
@@ -2020,7 +2028,7 @@ offset_left = -881.0
 offset_top = -666.0
 offset_right = 197.0
 offset_bottom = -222.0
-text = " Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de “Vestidos Elegantes a Cinco Pesetas”.
+text = " Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]“Vestidos Elegantes a Cinco Pesetas”.[/font][/color]
  
 "
 
@@ -2095,7 +2103,7 @@ offset_left = -570.0
 offset_top = -589.0
 offset_right = 318.0
 offset_bottom = -145.0
-text = "Cada vez teníamos más trabajo y había que encontrar una manera de medir más deprisa."
+text = "Cada vez teníamos más trabajo y había que encontrar una manera de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]medir más deprisa.[/font][/color]"
 
 [node name="Beat14" type="Node2D" parent="." unique_id=1995201781 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(31561, 762)
@@ -2128,7 +2136,8 @@ offset_left = -708.0
 offset_top = -589.0
 offset_right = 180.0
 offset_bottom = -145.0
-text = "Pensé en que debíamos encontrar un método para poder agiliar los procesos. Para poder poner el foco en nuestra visión."
+text = "Pensé en que debíamos encontrar un [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]método para poder agiliar los procesos.[/font][/color] 
+Para poder poner el foco en nuestra [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]visión.[/font][/color]"
 
 [node name="Beat15" type="Node2D" parent="." unique_id=784023403 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(33660, 762)
@@ -2143,7 +2152,8 @@ offset_left = -781.0
 offset_top = -589.0
 offset_right = 311.0
 offset_bottom = -145.0
-text = "Con siete midímetros obteníamos las medidas para los vestidos y las prendas. Después solo había que llevar aquellas medidas al patrón y dar forma para conseguir el volumen y la silueta."
+text = "Con[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf] siete midímetros[/font][/color] obteníamos las escalas para los vestidos.
+Después solo había que llevar aquellas medidas al patrón y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]dar forma para conseguir el volumen y la silueta.[/font][/color]"
 
 [node name="FelicityOrgullosa" type="Sprite2D" parent="Beat15" unique_id=1257726348]
 position = Vector2(523, 419)
@@ -2172,13 +2182,14 @@ transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="TextBox4" parent="Beat16" unique_id=1741854739 instance=ExtResource("10_mk7yd")]
-offset_left = -850.0
-offset_top = -526.0
-offset_right = 180.0
-offset_bottom = 66.0
+offset_left = -847.0
+offset_top = -592.0
+offset_right = -391.0
+offset_bottom = 518.0
 text = "Pero llegó la guerra.
  
 Empezamos a hacer ropa para hombres, para militares. 
+
 Nos pagaban con suministros y cartillas para las alumnas y para mí. 
 
 
@@ -2264,7 +2275,9 @@ offset_right = -409.0
 offset_bottom = 442.0
 text = "Era la primera vez que hacía ropa de hombre así que preparé una escala de medidas para hacer el trabajo más deprisa. 
 
-Mi hermana Mercé me ayudó mucho durante aquellos años."
+Al acabar la guerra, tubimos que volver a empezar. 
+
+No  quedó nada."
 
 [node name="Beat18" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
@@ -2380,17 +2393,23 @@ autostart = true
 
 [connection signal="finished" from="Beat" to="Beat/Layer 1" method="hide_layer"]
 [connection signal="finished" from="Beat" to="Beat2/Layer 2" method="show_layer"]
+[connection signal="finished" from="Beat/Layer 1/TextTorreReloj" to="Beat/Timer" method="start"]
 [connection signal="timeout" from="Beat/Timer" to="Beat" method="stop"]
 [connection signal="finished" from="Beat2" to="Beat3/Cuadro" method="play"]
+[connection signal="finished" from="Beat2/Layer 2/Parallax2D2/TextTorreReloj2" to="Beat2/Timer" method="start"]
 [connection signal="timeout" from="Beat2/Timer" to="Beat2" method="stop"]
 [connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
+[connection signal="finished" from="Beat3/ParedCuadros/ParedCuadrosText" to="Beat3/Timer" method="start"]
 [connection signal="timeout" from="Beat3/Timer" to="Beat3" method="stop"]
-[connection signal="finished" from="Beat4/EscuelaMonjas/EscuelaMonjasText" to="Beat4/EscuelaMonjas/Timer" method="start"]
-[connection signal="timeout" from="Beat4/EscuelaMonjas/Timer" to="Beat4/EscuelaMonjas/EscuelaMonjasText2" method="animate_text"]
-[connection signal="timeout" from="Beat4/Timer" to="Beat4" method="stop"]
+[connection signal="finished" from="Beat4/EscuelaMonjas/EscuelaMonjasText" to="Beat4" method="stop"]
+[connection signal="finished" from="Beat24/EscuelaMonjasText2" to="Beat24/Timer" method="start"]
+[connection signal="timeout" from="Beat24/Timer" to="Beat24" method="stop"]
+[connection signal="finished" from="Beat5/EscuelaMonjas2/EscuelaMonjasText3" to="Beat5/Timer" method="start"]
 [connection signal="timeout" from="Beat5/Timer" to="Beat5" method="stop"]
+[connection signal="finished" from="Beat6/EscuelaMonjas2/EscuelaMonjasText4" to="Beat6/Timer" method="start"]
 [connection signal="timeout" from="Beat6/Timer" to="Beat6" method="stop"]
 [connection signal="finished" from="Beat7/Dibujar" to="Beat7" method="stop"]
+[connection signal="finished" from="Beat8/Farigola/FarigolaInicio" to="Beat8/Timer" method="start"]
 [connection signal="timeout" from="Beat8/Timer" to="Beat8" method="stop"]
 [connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]
 [connection signal="finished" from="Beat10" to="Beat10/Layer" method="hide_layer"]
