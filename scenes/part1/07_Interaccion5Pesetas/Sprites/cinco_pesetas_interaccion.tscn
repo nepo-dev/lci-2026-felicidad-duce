@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://byn5kqhax3dvh"]
+
+[ext_resource type="Texture2D" uid="uid://w1gno4s2lmc2" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/patron1.png" id="1_68clf"]
+[ext_resource type="Script" uid="uid://5eca2ycvxl58" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco_pesetas_interaccion.gd" id="1_76u1r"]
+[ext_resource type="Script" uid="uid://cl8ghmc0kn0d3" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/client.gd" id="2_5p5gq"]
+[ext_resource type="Texture2D" uid="uid://cg6hvyfc3jsn2" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente1_A.png" id="2_y800u"]
+[ext_resource type="Texture2D" uid="uid://ypbecg1wkvxj" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente1_B.png" id="3_8774u"]
+[ext_resource type="PackedScene" uid="uid://bbgg4o47vbu3e" path="res://scenes/interactions/hole.tscn" id="4_8774u"]
+[ext_resource type="PackedScene" uid="uid://s28tdfn0f3i" path="res://scenes/interactions/key.tscn" id="5_76u1r"]
+[ext_resource type="Texture2D" uid="uid://yedhh4luh3cg" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente2_A.png" id="5_p46wk"]
+[ext_resource type="Texture2D" uid="uid://brbjsuiw77qod" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente2_B.png" id="6_q60rk"]
+[ext_resource type="Texture2D" uid="uid://b4mphm0vgsu1" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/patron2.png" id="7_nbml0"]
+[ext_resource type="Texture2D" uid="uid://dj6cyvsulqvns" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente3_A.png" id="7_qyayu"]
+[ext_resource type="Texture2D" uid="uid://dvhjs45k4lj7u" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente3_B.png" id="8_nbml0"]
+[ext_resource type="Texture2D" uid="uid://ba0omgit0cl83" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/patron3.png" id="10_f4wu0"]
+
+[sub_resource type="Resource" id="Resource_qan1y"]
+script = ExtResource("2_5p5gq")
+default = ExtResource("2_y800u")
+satisfied = ExtResource("3_8774u")
+patron = ExtResource("1_68clf")
+metadata/_custom_type_script = "uid://cl8ghmc0kn0d3"
+
+[sub_resource type="Resource" id="Resource_siaup"]
+script = ExtResource("2_5p5gq")
+default = ExtResource("5_p46wk")
+satisfied = ExtResource("6_q60rk")
+patron = ExtResource("7_nbml0")
+metadata/_custom_type_script = "uid://cl8ghmc0kn0d3"
+
+[sub_resource type="Resource" id="Resource_ih0vy"]
+script = ExtResource("2_5p5gq")
+default = ExtResource("7_qyayu")
+satisfied = ExtResource("8_nbml0")
+patron = ExtResource("10_f4wu0")
+metadata/_custom_type_script = "uid://cl8ghmc0kn0d3"
+
+[node name="CincoPesetasInteraccion" type="Node2D" unique_id=730137135]
+script = ExtResource("1_76u1r")
+transition_curve = 8
+client_list = Array[ExtResource("2_5p5gq")]([SubResource("Resource_qan1y"), SubResource("Resource_siaup"), SubResource("Resource_ih0vy")])
+
+[node name="Client" type="Sprite2D" parent="." unique_id=1937693759]
+z_index = -1
+position = Vector2(850.5, 888)
+texture = ExtResource("2_y800u")
+
+[node name="Client2" type="Sprite2D" parent="." unique_id=1990827134]
+z_index = -1
+position = Vector2(850.5, 888)
+texture = ExtResource("2_y800u")
+
+[node name="Hole" parent="." unique_id=1903347716 instance=ExtResource("4_8774u")]
+position = Vector2(862, 968)
+
+[node name="Key" parent="." unique_id=1810005825 instance=ExtResource("5_76u1r")]
+position = Vector2(1258, 1452)
+grab_from_all_screen = true
+
+[node name="Patron" type="Sprite2D" parent="Key" unique_id=913889918]
+position = Vector2(90, 110)
+texture = ExtResource("1_68clf")
+
+[node name="PatronOrigin" type="Marker2D" parent="." unique_id=1530993405]
+position = Vector2(1245, 2078)
+
+[connection signal="finished" from="Hole" to="." method="_on_client_satisfied"]

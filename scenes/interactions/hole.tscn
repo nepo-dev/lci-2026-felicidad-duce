@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bbgg4o47vbu3e"]
+
+[ext_resource type="Script" uid="uid://m303f4ribq6o" path="res://scenes/interactions/hole.gd" id="1_5o6ri"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ly3r"]
+radius = 200.0
+
+[node name="Hole" type="Area2D" unique_id=1903347716]
+script = ExtResource("1_5o6ri")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1343641593]
+shape = SubResource("CircleShape2D_1ly3r")

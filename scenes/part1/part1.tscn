@@ -229,9 +229,6 @@
 [ext_resource type="Texture2D" uid="uid://b76wlff6nogql" path="res://scenes/part1/06_5Pesetas/Sprite/mujeres_confusas.png" id="232_jwyun"]
 [ext_resource type="Texture2D" uid="uid://b56iahswjtc6s" path="res://scenes/part1/06_5Pesetas/Sprite/felicity_pesetas.png" id="233_4eujo"]
 [ext_resource type="Texture2D" uid="uid://cypmdveip7qxn" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/mano_fondo.png" id="234_pho7g"]
-[ext_resource type="Texture2D" uid="uid://w1gno4s2lmc2" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/patron1.png" id="235_3mlyr"]
-[ext_resource type="Texture2D" uid="uid://cg6hvyfc3jsn2" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente1_A.png" id="236_4ljeo"]
-[ext_resource type="Texture2D" uid="uid://ypbecg1wkvxj" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente1_B.png" id="237_3mlyr"]
 [ext_resource type="Texture2D" uid="uid://kj3o4tafne5u" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_A.png" id="238_ew6sr"]
 [ext_resource type="Texture2D" uid="uid://cqmq5bb6eljgf" path="res://scenes/part1/08_EscuelaTaller/Sprites/pared_aulataller.png" id="239_xgaed"]
 [ext_resource type="Texture2D" uid="uid://bijs83imcgs0w" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_B.png" id="240_xgaed"]
@@ -249,6 +246,7 @@
 [ext_resource type="Texture2D" uid="uid://by2hnrst24jtu" path="res://scenes/part2/10_Siluetas_Radio/Sprites/revista_abierta.png" id="247_ab6pm"]
 [ext_resource type="Texture2D" uid="uid://c33yf1vroya75" path="res://scenes/part1/09_GuerraCivil/Animation/final-0006.png" id="247_nn748"]
 [ext_resource type="Texture2D" uid="uid://dhejq0ogydx5e" path="res://scenes/part1/09_GuerraCivil/Animation/final-0007.png" id="248_ewvbs"]
+[ext_resource type="PackedScene" uid="uid://byn5kqhax3dvh" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco_pesetas_interaccion.tscn" id="248_ab6pm"]
 [ext_resource type="Texture2D" uid="uid://blyidwa7wqm4a" path="res://scenes/part2/10_Siluetas_Radio/Sprites/chicas_leyendo.png" id="248_unuuu"]
 [ext_resource type="Texture2D" uid="uid://b57fyadxsjbbs" path="res://scenes/part2/10_Siluetas_Radio/Sprites/pared_radio.png" id="249_dhtr0"]
 [ext_resource type="Texture2D" uid="uid://4hfs3pgma1ed" path="res://scenes/part1/09_GuerraCivil/Animation/final-0008.png" id="249_xgnbe"]
@@ -345,10 +343,6 @@
 [ext_resource type="Texture2D" uid="uid://cpfopj6v6c6kq" path="res://scenes/part1/09_GuerraCivil/Animation/final-0100.png" id="334_7dcbj"]
 [ext_resource type="Texture2D" uid="uid://ciq4n7j6nhusm" path="res://scenes/part1/09_GuerraCivil/Animation/final-0101.png" id="335_ppr2w"]
 [ext_resource type="Texture2D" uid="uid://cb76n3k8ckdhu" path="res://scenes/part1/09_GuerraCivil/Animation/final-0102.png" id="336_0mntb"]
-[ext_resource type="Texture2D" uid="uid://yedhh4luh3cg" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente2_A.png" id="346_11god"]
-[ext_resource type="Texture2D" uid="uid://brbjsuiw77qod" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente2_B.png" id="347_nn748"]
-[ext_resource type="Texture2D" uid="uid://dj6cyvsulqvns" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente3_A.png" id="348_ewvbs"]
-[ext_resource type="Texture2D" uid="uid://dvhjs45k4lj7u" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/cliente3_B.png" id="349_xgnbe"]
 [ext_resource type="Texture2D" uid="uid://07xnlihtcjkt" path="res://scenes/part2/12_Expansion/Sprites/modelo expansion.png" id="350_ewvbs"]
 [ext_resource type="Texture2D" uid="uid://4nbmlfjxwl2r" path="res://scenes/part2/12_Expansion/Sprites/publico.png" id="351_xgnbe"]
 
@@ -2005,7 +1999,7 @@ offset_top = -666.0
 offset_right = 225.0
 offset_bottom = -222.0
 text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]el patronaje les parecía cosa de otras.[/font][/color]
-  
+
 "
 
 [node name="Beat23" type="Node2D" parent="." unique_id=1190608517 node_paths=PackedStringArray("camera_guide")]
@@ -2032,58 +2026,27 @@ offset_top = -666.0
 offset_right = 197.0
 offset_bottom = -222.0
 text = " Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]“Vestidos Elegantes a Cinco Pesetas”.[/font][/color]
- 
+
 "
 
 [node name="Beat12" type="Node2D" parent="." unique_id=1027796466 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(27475, 762)
 script = ExtResource("8_r4ud0")
 camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
-
-[node name="Cliente2A" type="Sprite2D" parent="Beat12" unique_id=1234946694]
-position = Vector2(-72.5, 131)
-texture = ExtResource("346_11god")
-
-[node name="Cliente2B" type="Sprite2D" parent="Beat12" unique_id=1237478821]
-position = Vector2(-72.5, 131)
-texture = ExtResource("347_nn748")
-
-[node name="Cliente3A" type="Sprite2D" parent="Beat12" unique_id=22711929]
-position = Vector2(-68.5, 125)
-texture = ExtResource("348_ewvbs")
-
-[node name="Cliente3B" type="Sprite2D" parent="Beat12" unique_id=1348573925]
-position = Vector2(-70.5, 127)
-texture = ExtResource("349_xgnbe")
 
 [node name="ManoFondo" type="Sprite2D" parent="Beat12" unique_id=1299200619]
 position = Vector2(-484, 481)
 texture = ExtResource("234_pho7g")
 
-[node name="Patron1" type="Sprite2D" parent="Beat12" unique_id=908955579]
-position = Vector2(440, 400)
-texture = ExtResource("235_3mlyr")
-
-[node name="Cliente1A" type="Sprite2D" parent="Beat12" unique_id=130688166]
-z_index = -1
-position = Vector2(-69, 133)
-texture = ExtResource("236_4ljeo")
+[node name="CincoPesetasInteraccion" parent="Beat12" unique_id=730137135 instance=ExtResource("248_ab6pm")]
+position = Vector2(-921, -753)
 
 [node name="CameraGuide" type="Node2D" parent="Beat12" unique_id=1875704690]
 script = ExtResource("9_rrv0d")
-
-[node name="Cliente1B" type="Sprite2D" parent="Beat12" unique_id=823916719]
-z_index = -6
-position = Vector2(-70, 132)
-texture = ExtResource("237_3mlyr")
-
-[node name="Timer" type="Timer" parent="Beat12" unique_id=1251663049]
-wait_time = 2.0
-one_shot = true
-autostart = true
 
 [node name="Beat13" type="Node2D" parent="." unique_id=1865022064 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(29583, 762)
@@ -2155,7 +2118,7 @@ offset_left = -708.0
 offset_top = -589.0
 offset_right = 180.0
 offset_bottom = -145.0
-text = "Pensé en que debíamos encontrar un [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]método para poder agiliar los procesos.[/font][/color] 
+text = "Pensé en que debíamos encontrar un [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]método para poder agiliar los procesos.[/font][/color]
 Para poder poner el foco en nuestra [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]visión.[/font][/color]"
 
 [node name="Beat15" type="Node2D" parent="." unique_id=784023403 node_paths=PackedStringArray("camera_guide")]
@@ -2206,10 +2169,10 @@ offset_top = -592.0
 offset_right = -391.0
 offset_bottom = 518.0
 text = "Pero llegó la guerra.
- 
-Empezamos a hacer ropa para hombres, para militares. 
 
-Nos pagaban con suministros y cartillas para las alumnas y para mí. 
+Empezamos a hacer ropa para hombres, para militares.
+
+Nos pagaban con suministros y cartillas para las alumnas y para mí.
 
 
 "
@@ -2292,9 +2255,9 @@ offset_left = -900.0
 offset_top = -568.0
 offset_right = -409.0
 offset_bottom = 442.0
-text = "Era la primera vez que hacía ropa de hombre así que preparé una escala de medidas para hacer el trabajo más deprisa. 
+text = "Era la primera vez que hacía ropa de hombre así que preparé una escala de medidas para hacer el trabajo más deprisa.
 
-Al acabar la guerra, tubimos que volver a empezar. 
+Al acabar la guerra, tubimos que volver a empezar.
 
 No  quedó nada."
 
@@ -2464,7 +2427,7 @@ script = ExtResource("9_rrv0d")
 [connection signal="timeout" from="Beat11/Timer" to="Beat11" method="stop"]
 [connection signal="finished" from="Beat11/Layer/TextBox3" to="Beat11/Timer" method="start"]
 [connection signal="timeout" from="Beat23/Timer" to="Beat23" method="stop"]
-[connection signal="timeout" from="Beat12/Timer" to="Beat12" method="stop"]
+[connection signal="finished" from="Beat12/CincoPesetasInteraccion" to="Beat12" method="stop"]
 [connection signal="timeout" from="Beat13/Timer" to="Beat13" method="stop"]
 [connection signal="timeout" from="Beat14/Timer" to="Beat14" method="stop"]
 [connection signal="timeout" from="Beat15/Timer" to="Beat15" method="stop"]

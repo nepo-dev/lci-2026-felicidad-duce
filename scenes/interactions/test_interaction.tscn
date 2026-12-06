@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://2tyyuftrd6lu"]
+
+[ext_resource type="PackedScene" uid="uid://bbgg4o47vbu3e" path="res://scenes/interactions/hole.tscn" id="1_mg1bp"]
+[ext_resource type="PackedScene" uid="uid://s28tdfn0f3i" path="res://scenes/interactions/key.tscn" id="2_qpgrw"]
+[ext_resource type="Texture2D" uid="uid://ofamio4jldke" path="res://icon.svg" id="3_qpgrw"]
+
+[sub_resource type="GDScript" id="GDScript_bgeau"]
+script/source = "extends Node2D
+
+
+func _on_hole_finished() -> void:
+	print(\"done\")
+"
+
+[node name="TestInteraction" type="Node2D" unique_id=1582101360]
+script = SubResource("GDScript_bgeau")
+
+[node name="Hole" parent="." unique_id=928456818 instance=ExtResource("1_mg1bp")]
+position = Vector2(317, 288)
+
+[node name="Sprite2D" type="Sprite2D" parent="Hole" unique_id=105322744]
+texture = ExtResource("3_qpgrw")
+
+[node name="Key" parent="." unique_id=1810005825 instance=ExtResource("2_qpgrw")]
+position = Vector2(905, 519)
+
+[node name="Sprite2D" type="Sprite2D" parent="Key" unique_id=1935732387]
+texture = ExtResource("3_qpgrw")
+
+[node name="Label" type="Label" parent="." unique_id=1620358720]
+offset_left = 818.0
+offset_top = 58.0
+offset_right = 1057.0
+offset_bottom = 145.0
+theme_override_font_sizes/font_size = 59
+text = "Finished"
+
+[connection signal="finished" from="Hole" to="." method="_on_hole_finished"]

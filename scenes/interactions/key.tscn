@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://s28tdfn0f3i"]
+
+[ext_resource type="Script" uid="uid://beva7a5bfjktc" path="res://scenes/interactions/key.gd" id="1_bgeau"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_elck1"]
+radius = 60.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ly3r"]
+radius = 200.0
+
+[node name="Key" type="CharacterBody2D" unique_id=1810005825]
+script = ExtResource("1_bgeau")
+limits = Rect2(-400, -400, 800, 800)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1075338279]
+shape = SubResource("CircleShape2D_elck1")
+
+[node name="DragDetectionArea" type="Area2D" parent="." unique_id=19510684]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DragDetectionArea" unique_id=1937494661]
+shape = SubResource("CircleShape2D_1ly3r")
