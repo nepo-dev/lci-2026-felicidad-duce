@@ -1817,6 +1817,7 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 [node name="Dibujar" parent="Beat7" unique_id=1154869635 instance=ExtResource("219_p58pq")]
 position = Vector2(1119, 800)
 percentage = 0.5
+time_to_show_drawing = 3.0
 
 [node name="CameraGuide" type="Node2D" parent="Beat7" unique_id=477984233]
 position = Vector2(1095, 752)
