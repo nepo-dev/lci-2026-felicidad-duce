@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://q1bp3ux4fhjj"
-path="res://.godot/imported/final-0008.png-c2c5c55628c92a36068b9d5d0243d98d.ctex"
+uid="uid://dwjpt6rlrgv0n"
+path="res://.godot/imported/final-0010.png-8ff168cd4fc0ea140251bcb672d8a539.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://scenes/part2/15_interacción llave ciudad/fotogramas flash foto/final-0008.png"
-dest_files=["res://.godot/imported/final-0008.png-c2c5c55628c92a36068b9d5d0243d98d.ctex"]
+source_file="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0010.png"
+dest_files=["res://.godot/imported/final-0010.png-8ff168cd4fc0ea140251bcb672d8a539.ctex"]
 
 [params]
 
