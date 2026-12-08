@@ -2903,7 +2903,8 @@ offset_left = -871.0
 offset_top = -664.0
 offset_right = -72.0
 offset_bottom = 19.0
-text = "Volví a buscar en el papel el cambio que creía necesario, de la misma manera que lo hice con los \"Vestidos a 5 pesetas\"."
+text = "Volví a empezar, poco a poco, con ganas de devolver la ilusión y aquel aire de libertad que da hacerse la ropa una misma.
+"
 
 [node name="TextBox7" parent="Beat18" unique_id=941724697 instance=ExtResource("10_mk7yd")]
 z_index = 15
@@ -2911,7 +2912,7 @@ offset_left = 102.0
 offset_top = -413.0
 offset_right = 901.0
 offset_bottom = 279.0
-text = "Utilicé todo aquello que pude para llegar a más gente. Libros de costura, revistas, cursos por correspondecia, pero me quedava aún un espacio por conquistar."
+text = "Bajo el nombre prestado de Olga del Castillo, inspirado en el pueblo de mi padre, empecé a escribir en la revista Siluetas. Así logré entrar en los hogares de las grandes firmas y compartir con sus lectoras consejos e ideas."
 
 [node name="RevistaAbierta" type="Sprite2D" parent="Beat18" unique_id=819030136]
 position = Vector2(6, -88.5)
@@ -2957,15 +2958,13 @@ autostart = true
 
 [node name="TextBox8" parent="Beat19" unique_id=1808270843 instance=ExtResource("10_mk7yd")]
 z_index = 15
-offset_left = 49.0
-offset_top = -638.0
+offset_left = -291.0
+offset_top = -699.0
 offset_right = 848.0
-offset_bottom = 54.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
+offset_bottom = 115.0
+text = "Entendí que para enseñar había que hacer valer mi palabra, y me fui a la radio. 
 
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
+Dos veces por semana entraba en Radio Barcelona y hablaba delante del aparato, sin verles la cara. Y me pasaban consultas y más consultas: de cómo cortar un vestido, de modas de antes y de penas y apuros de dentro de casa. Yo les respondía lo que sabía, y volví a tener alumnas."
 
 [node name="Beat20" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(64298, 762)
@@ -3031,15 +3030,13 @@ autostart = true
 
 [node name="TextBox9" parent="Beat21" unique_id=1518508737 instance=ExtResource("10_mk7yd")]
 z_index = 15
-offset_left = -74.0
-offset_top = -683.0
-offset_right = 725.0
-offset_bottom = 9.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
+offset_left = -369.0
+offset_top = -735.0
+offset_right = 986.0
+offset_bottom = -43.0
+text = "Los tiempos apretaban, y yo, testaruda como siempre, quise que la escuela volviera a ser aquel proyecto al que tanto cariño le había puesto.
 
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
+Como ya me conocían, volví a juntar chicas. Las llevaba a pasarelas y las traía a residencias, de arriba abajo, y les enseñaba cómo rodaba de verdad el oficio de la moda."
 
 [node name="Beat25" type="Node2D" parent="." unique_id=1916420086]
 position = Vector2(66673, 762)
@@ -3070,14 +3067,14 @@ z_index = 20
 position = Vector2(4108, 611)
 sprite_frames = SubResource("SpriteFrames_lkluq")
 autoplay = "default"
-frame_progress = 0.065478995
+frame_progress = 0.6906229
 
 [node name="flash2" type="AnimatedSprite2D" parent="Beat25" unique_id=1436856419]
 z_index = 20
 position = Vector2(5279, 397)
 sprite_frames = SubResource("SpriteFrames_lkluq")
 autoplay = "default"
-frame_progress = 0.5077658
+frame_progress = 0.13291694
 
 [node name="TextBox10" parent="Beat25" unique_id=426499183 instance=ExtResource("10_mk7yd")]
 z_index = 15
@@ -3085,11 +3082,8 @@ offset_left = 5047.0
 offset_top = -526.0
 offset_right = 5612.0
 offset_bottom = 436.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
-
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
+text = "Conseguimos pasarelas y muestras de las alumnas.
+Por fin teníamos algo nuestro para enseñar con condiciones. "
 
 [node name="Beat26" type="Node2D" parent="." unique_id=1055196657]
 z_index = 20
@@ -3103,25 +3097,11 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 z_index = 15
 offset_left = -724.0
 offset_top = -678.0
-offset_right = -159.0
+offset_right = 734.0
 offset_bottom = 284.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
+text = "Y volví al papel, a enseñar por correspondencia. Con libros de historia, y explicando el método que habíamos sacado adelante, y con cartas a las chicas que querían aprender, y dando charlas en otras capitales de Europa.
 
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
-
-[node name="TextBox12" parent="Beat26" unique_id=922513018 instance=ExtResource("10_mk7yd")]
-z_index = 15
-offset_left = 418.0
-offset_top = -718.0
-offset_right = 983.0
-offset_bottom = 244.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
-
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
+Poco a poco, volvimos a encontrar nuestro sitio."
 
 [node name="FeliEscribiendo" type="Sprite2D" parent="Beat26" unique_id=2144044374]
 position = Vector2(757, 357.5)
@@ -3155,11 +3135,9 @@ offset_left = -621.0
 offset_top = -704.0
 offset_right = 799.0
 offset_bottom = -38.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
+text = "Muchos años me acompañó Pedro Rodríguez Cervera, que fue profesor en la escuela y uno de los grandes de la moda.
 
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
+Y me dieron la llave de la ciudad, el honor más grande de esta Barcelona que me vio crecer y por la que di tanto."
 
 [node name="CameraGuide" type="Node2D" parent="Beat27" unique_id=2096122376]
 z_index = 100
@@ -3214,18 +3192,6 @@ script = ExtResource("8_r4ud0")
 zoom_out = 1.0
 transition_type = 3
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
-
-[node name="TextBox14" parent="Beat29" unique_id=2019476390 instance=ExtResource("10_mk7yd")]
-z_index = 15
-offset_left = -961.38574
-offset_top = -685.1485
-offset_right = -356.44043
-offset_bottom = 202.8515
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
-
-Al acabar la guerra, tuvimos que volver a empezar.
-
-No  quedó nada."
 
 [node name="PublicoFondo" type="Sprite2D" parent="Beat29" unique_id=174355465]
 position = Vector2(83.66692, 455.29715)
@@ -3332,15 +3298,15 @@ frame = 10
 
 [node name="TextBox15" parent="Beat30" unique_id=1735974956 instance=ExtResource("10_mk7yd")]
 z_index = 15
-offset_left = 528.7164
-offset_top = -718.8119
-offset_right = 1926.7319
-offset_bottom = -176.23761
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
+offset_left = -276.2407
+offset_top = -922.7723
+offset_right = 1799.0015
+offset_bottom = -256.77228
+text = "Desde aquí arriba, después de todo, la ciudad queda lejos, como si por fin hubiera llegado hasta aquí.
 
-Al acabar la guerra, tuvimos que volver a empezar.
+Y una, sin darse cuenta, ha ido cambiando con los años. Vestidos, uniformes, radio, cartas. 
 
-No  quedó nada."
+Por Gràcia, quedan patrones en cajones y tizas y tijeras por pisos que ya no veré. Todo lo que enseñé, repartido por las calles, andando solo."
 
 [connection signal="finished" from="Beat" to="Beat/Layer 1" method="hide_layer"]
 [connection signal="finished" from="Beat" to="Beat2/Layer 2" method="show_layer"]
