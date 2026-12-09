@@ -23,10 +23,15 @@ func _ready() -> void:
 
 func advance_to_next_beat() -> void:
 	current_beat += 1
+	if current_beat-3 >= 0:
+		delete_beat(current_beat-3)
 	if current_beat < beat_list.size():
 		beat_list[current_beat].start()
 	else:
 		finished.emit()
+
+func delete_beat(beat_idx: int) -> void:
+	beat_list[beat_idx].queue_free()
 
 func _get_configuration_warnings() -> PackedStringArray:
 	for child in get_children():
