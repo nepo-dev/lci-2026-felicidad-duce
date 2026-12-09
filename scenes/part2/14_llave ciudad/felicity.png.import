@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1msxd8ete88p"
-path.s3tc="res://.godot/imported/felicity.png-4d426226cd12e182ed38729f355b21d3.s3tc.ctex"
-path.etc2="res://.godot/imported/felicity.png-4d426226cd12e182ed38729f355b21d3.etc2.ctex"
+path="res://.godot/imported/felicity.png-4d426226cd12e182ed38729f355b21d3.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part2/14_llave ciudad/felicity.png"
-dest_files=["res://.godot/imported/felicity.png-4d426226cd12e182ed38729f355b21d3.s3tc.ctex", "res://.godot/imported/felicity.png-4d426226cd12e182ed38729f355b21d3.etc2.ctex"]
+dest_files=["res://.godot/imported/felicity.png-4d426226cd12e182ed38729f355b21d3.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

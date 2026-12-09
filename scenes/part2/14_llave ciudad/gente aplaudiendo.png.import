@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cbtomgjywp8y1"
-path.s3tc="res://.godot/imported/gente aplaudiendo.png-ca8a03e09a1062e01d10aede9c19d19f.s3tc.ctex"
-path.etc2="res://.godot/imported/gente aplaudiendo.png-ca8a03e09a1062e01d10aede9c19d19f.etc2.ctex"
+path="res://.godot/imported/gente aplaudiendo.png-ca8a03e09a1062e01d10aede9c19d19f.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part2/14_llave ciudad/gente aplaudiendo.png"
-dest_files=["res://.godot/imported/gente aplaudiendo.png-ca8a03e09a1062e01d10aede9c19d19f.s3tc.ctex", "res://.godot/imported/gente aplaudiendo.png-ca8a03e09a1062e01d10aede9c19d19f.etc2.ctex"]
+dest_files=["res://.godot/imported/gente aplaudiendo.png-ca8a03e09a1062e01d10aede9c19d19f.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

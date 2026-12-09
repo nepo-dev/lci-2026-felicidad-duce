@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://18hcc12f8nbl"
-path.s3tc="res://.godot/imported/libros.png-df8053e8d3e29bd5a7eaf6a0b5a87461.s3tc.ctex"
-path.etc2="res://.godot/imported/libros.png-df8053e8d3e29bd5a7eaf6a0b5a87461.etc2.ctex"
+path="res://.godot/imported/libros.png-df8053e8d3e29bd5a7eaf6a0b5a87461.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part2/13_libros feli/libros.png"
-dest_files=["res://.godot/imported/libros.png-df8053e8d3e29bd5a7eaf6a0b5a87461.s3tc.ctex", "res://.godot/imported/libros.png-df8053e8d3e29bd5a7eaf6a0b5a87461.etc2.ctex"]
+dest_files=["res://.godot/imported/libros.png-df8053e8d3e29bd5a7eaf6a0b5a87461.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

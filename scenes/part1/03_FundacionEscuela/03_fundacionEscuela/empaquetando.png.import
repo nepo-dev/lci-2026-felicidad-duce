@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dyqyudt31dab8"
-path.s3tc="res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384ba5e.s3tc.ctex"
-path.etc2="res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384ba5e.etc2.ctex"
+path="res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384ba5e.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/03_FundacionEscuela/03_fundacionEscuela/empaquetando.png"
-dest_files=["res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384ba5e.s3tc.ctex", "res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384ba5e.etc2.ctex"]
+dest_files=["res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384ba5e.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

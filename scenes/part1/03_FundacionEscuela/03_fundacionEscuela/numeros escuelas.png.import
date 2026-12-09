@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0ylcaldxws7f"
-path.s3tc="res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc61984962b3c74ac.s3tc.ctex"
-path.etc2="res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc61984962b3c74ac.etc2.ctex"
+path="res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc61984962b3c74ac.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/03_FundacionEscuela/03_fundacionEscuela/numeros escuelas.png"
-dest_files=["res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc61984962b3c74ac.s3tc.ctex", "res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc61984962b3c74ac.etc2.ctex"]
+dest_files=["res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc61984962b3c74ac.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

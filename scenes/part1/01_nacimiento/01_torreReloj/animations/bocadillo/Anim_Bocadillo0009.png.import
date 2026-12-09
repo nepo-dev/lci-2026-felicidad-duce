@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7oi41vic3q46"
-path.s3tc="res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e6cf747a41c.s3tc.ctex"
-path.etc2="res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e6cf747a41c.etc2.ctex"
+path="res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e6cf747a41c.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0009.png"
-dest_files=["res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e6cf747a41c.s3tc.ctex", "res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e6cf747a41c.etc2.ctex"]
+dest_files=["res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e6cf747a41c.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

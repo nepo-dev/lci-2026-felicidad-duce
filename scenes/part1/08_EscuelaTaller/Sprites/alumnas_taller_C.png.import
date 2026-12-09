@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbs0tfvt8c827"
-path.s3tc="res://.godot/imported/alumnas_taller_C.png-a249266867c4b474476c024a9ceb425b.s3tc.ctex"
-path.etc2="res://.godot/imported/alumnas_taller_C.png-a249266867c4b474476c024a9ceb425b.etc2.ctex"
+path="res://.godot/imported/alumnas_taller_C.png-a249266867c4b474476c024a9ceb425b.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/08_EscuelaTaller/Sprites/alumnas_taller_C.png"
-dest_files=["res://.godot/imported/alumnas_taller_C.png-a249266867c4b474476c024a9ceb425b.s3tc.ctex", "res://.godot/imported/alumnas_taller_C.png-a249266867c4b474476c024a9ceb425b.etc2.ctex"]
+dest_files=["res://.godot/imported/alumnas_taller_C.png-a249266867c4b474476c024a9ceb425b.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

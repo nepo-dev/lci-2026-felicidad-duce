@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b52s1xckc2ujv"
-path.s3tc="res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.s3tc.ctex"
-path.etc2="res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.etc2.ctex"
+path="res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/placeholders/ciudad.png"
-dest_files=["res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.s3tc.ctex", "res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.etc2.ctex"]
+dest_files=["res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1m72q0o5oo7m"
-path.s3tc="res://.godot/imported/retratos.png-7c30e326d319f6f6b9e7e4f83dc590a7.s3tc.ctex"
-path.etc2="res://.godot/imported/retratos.png-7c30e326d319f6f6b9e7e4f83dc590a7.etc2.ctex"
+path="res://.godot/imported/retratos.png-7c30e326d319f6f6b9e7e4f83dc590a7.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/placeholders/retratos.png"
-dest_files=["res://.godot/imported/retratos.png-7c30e326d319f6f6b9e7e4f83dc590a7.s3tc.ctex", "res://.godot/imported/retratos.png-7c30e326d319f6f6b9e7e4f83dc590a7.etc2.ctex"]
+dest_files=["res://.godot/imported/retratos.png-7c30e326d319f6f6b9e7e4f83dc590a7.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

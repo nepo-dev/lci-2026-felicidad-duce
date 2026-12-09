@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fit2ahv17sob"
-path.s3tc="res://.godot/imported/jardin.png-0842c0f27616cc85110f01c817acf79c.s3tc.ctex"
-path.etc2="res://.godot/imported/jardin.png-0842c0f27616cc85110f01c817acf79c.etc2.ctex"
+path="res://.godot/imported/jardin.png-0842c0f27616cc85110f01c817acf79c.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/02_trabajoCasaMonjas/placeholders/jardin.png"
-dest_files=["res://.godot/imported/jardin.png-0842c0f27616cc85110f01c817acf79c.s3tc.ctex", "res://.godot/imported/jardin.png-0842c0f27616cc85110f01c817acf79c.etc2.ctex"]
+dest_files=["res://.godot/imported/jardin.png-0842c0f27616cc85110f01c817acf79c.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

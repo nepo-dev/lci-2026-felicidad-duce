@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blyidwa7wqm4a"
-path.s3tc="res://.godot/imported/chicas_leyendo.png-bff767d6db163c02d3a9d90fa9b87617.s3tc.ctex"
-path.etc2="res://.godot/imported/chicas_leyendo.png-bff767d6db163c02d3a9d90fa9b87617.etc2.ctex"
+path="res://.godot/imported/chicas_leyendo.png-bff767d6db163c02d3a9d90fa9b87617.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part2/10_Siluetas_Radio/Sprites/chicas_leyendo.png"
-dest_files=["res://.godot/imported/chicas_leyendo.png-bff767d6db163c02d3a9d90fa9b87617.s3tc.ctex", "res://.godot/imported/chicas_leyendo.png-bff767d6db163c02d3a9d90fa9b87617.etc2.ctex"]
+dest_files=["res://.godot/imported/chicas_leyendo.png-bff767d6db163c02d3a9d90fa9b87617.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

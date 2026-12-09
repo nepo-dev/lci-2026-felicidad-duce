@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dmo4tf7id0onn"
-path.s3tc="res://.godot/imported/cuadradoBlanco.png-7425caddedd102d66b01f29c3bf2a3fc.s3tc.ctex"
-path.etc2="res://.godot/imported/cuadradoBlanco.png-7425caddedd102d66b01f29c3bf2a3fc.etc2.ctex"
+path="res://.godot/imported/cuadradoBlanco.png-7425caddedd102d66b01f29c3bf2a3fc.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/cuadradoBlanco.png"
-dest_files=["res://.godot/imported/cuadradoBlanco.png-7425caddedd102d66b01f29c3bf2a3fc.s3tc.ctex", "res://.godot/imported/cuadradoBlanco.png-7425caddedd102d66b01f29c3bf2a3fc.etc2.ctex"]
+dest_files=["res://.godot/imported/cuadradoBlanco.png-7425caddedd102d66b01f29c3bf2a3fc.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

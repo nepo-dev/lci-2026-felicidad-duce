@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://de7l3pkt0tlpc"
-path.s3tc="res://.godot/imported/Anim_Arbusto0001.png-a6171fc6205eca13e45856de835c9d0d.s3tc.ctex"
-path.etc2="res://.godot/imported/Anim_Arbusto0001.png-a6171fc6205eca13e45856de835c9d0d.etc2.ctex"
+path="res://.godot/imported/Anim_Arbusto0001.png-a6171fc6205eca13e45856de835c9d0d.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0001.png"
-dest_files=["res://.godot/imported/Anim_Arbusto0001.png-a6171fc6205eca13e45856de835c9d0d.s3tc.ctex", "res://.godot/imported/Anim_Arbusto0001.png-a6171fc6205eca13e45856de835c9d0d.etc2.ctex"]
+dest_files=["res://.godot/imported/Anim_Arbusto0001.png-a6171fc6205eca13e45856de835c9d0d.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

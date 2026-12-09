@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cfdgj0s2qc0tb"
-path.s3tc="res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.s3tc.ctex"
-path.etc2="res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.etc2.ctex"
+path="res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/nube_B.png"
-dest_files=["res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.s3tc.ctex", "res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.etc2.ctex"]
+dest_files=["res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

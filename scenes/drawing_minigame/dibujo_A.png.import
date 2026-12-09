@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdwiukhv3n1gc"
-path.s3tc="res://.godot/imported/dibujo_A.png-47b3f646d7da6be21935e113a9f879db.s3tc.ctex"
-path.etc2="res://.godot/imported/dibujo_A.png-47b3f646d7da6be21935e113a9f879db.etc2.ctex"
+path="res://.godot/imported/dibujo_A.png-47b3f646d7da6be21935e113a9f879db.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/drawing_minigame/dibujo_A.png"
-dest_files=["res://.godot/imported/dibujo_A.png-47b3f646d7da6be21935e113a9f879db.s3tc.ctex", "res://.godot/imported/dibujo_A.png-47b3f646d7da6be21935e113a9f879db.etc2.ctex"]
+dest_files=["res://.godot/imported/dibujo_A.png-47b3f646d7da6be21935e113a9f879db.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

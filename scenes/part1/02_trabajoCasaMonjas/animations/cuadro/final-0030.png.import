@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://x6r82we41kxf"
-path.s3tc="res://.godot/imported/final-0030.png-ed9e3151b6077bd8a8630617fb8f7a1b.s3tc.ctex"
-path.etc2="res://.godot/imported/final-0030.png-ed9e3151b6077bd8a8630617fb8f7a1b.etc2.ctex"
+path="res://.godot/imported/final-0030.png-ed9e3151b6077bd8a8630617fb8f7a1b.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0030.png"
-dest_files=["res://.godot/imported/final-0030.png-ed9e3151b6077bd8a8630617fb8f7a1b.s3tc.ctex", "res://.godot/imported/final-0030.png-ed9e3151b6077bd8a8630617fb8f7a1b.etc2.ctex"]
+dest_files=["res://.godot/imported/final-0030.png-ed9e3151b6077bd8a8630617fb8f7a1b.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

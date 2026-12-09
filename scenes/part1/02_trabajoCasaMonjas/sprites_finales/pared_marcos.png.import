@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chhxs3f6isei7"
-path.s3tc="res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5adc3e.s3tc.ctex"
-path.etc2="res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5adc3e.etc2.ctex"
+path="res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5adc3e.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/pared_marcos.png"
-dest_files=["res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5adc3e.s3tc.ctex", "res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5adc3e.etc2.ctex"]
+dest_files=["res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5adc3e.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cw6lmvcjwneak"
-path.s3tc="res://.godot/imported/final-0032.png-0db9c5d8ae3521dd63b92d348c262284.s3tc.ctex"
-path.etc2="res://.godot/imported/final-0032.png-0db9c5d8ae3521dd63b92d348c262284.etc2.ctex"
+path="res://.godot/imported/final-0032.png-0db9c5d8ae3521dd63b92d348c262284.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part1/09_GuerraCivil/Animation/final-0032.png"
-dest_files=["res://.godot/imported/final-0032.png-0db9c5d8ae3521dd63b92d348c262284.s3tc.ctex", "res://.godot/imported/final-0032.png-0db9c5d8ae3521dd63b92d348c262284.etc2.ctex"]
+dest_files=["res://.godot/imported/final-0032.png-0db9c5d8ae3521dd63b92d348c262284.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,21 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qhj8efbxmrvs"
-path.s3tc="res://.godot/imported/tren.png-5bf6302cc378a608e9f4f43690030705.s3tc.ctex"
-path.etc2="res://.godot/imported/tren.png-5bf6302cc378a608e9f4f43690030705.etc2.ctex"
+path="res://.godot/imported/tren.png-5bf6302cc378a608e9f4f43690030705.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://scenes/part2/12_Expansion/Sprites/tren.png"
-dest_files=["res://.godot/imported/tren.png-5bf6302cc378a608e9f4f43690030705.s3tc.ctex", "res://.godot/imported/tren.png-5bf6302cc378a608e9f4f43690030705.etc2.ctex"]
+dest_files=["res://.godot/imported/tren.png-5bf6302cc378a608e9f4f43690030705.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
