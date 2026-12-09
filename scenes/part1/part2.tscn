@@ -6,6 +6,8 @@
 [ext_resource type="Script" uid="uid://ch0m0yimte0qe" path="res://components/framework/beat/beat.gd" id="36_utvvj"]
 [ext_resource type="PackedScene" uid="uid://gfrxcsbjyhwf" path="res://components/text_box/text_box.tscn" id="37_crtjq"]
 [ext_resource type="Script" uid="uid://vujrcsq3ycfk" path="res://components/framework/camera_guide/camera_guide.gd" id="52_tak1r"]
+[ext_resource type="PackedScene" uid="uid://cvtlhtxyxcvob" path="res://scenes/part2/11_Intearccion_Radio/radio_interaction.tscn" id="106_7b8xx"]
+[ext_resource type="PackedScene" uid="uid://cdd17aar0edsx" path="res://scenes/part2/15_interacción llave ciudad/city_key_interaction.tscn" id="127_bfy7w"]
 [ext_resource type="Texture2D" uid="uid://bafrk1t208xgc" path="res://scenes/part1/09_GuerraCivil/Animation/final-0001.png" id="240_gbmyy"]
 [ext_resource type="Texture2D" uid="uid://3ims7sp1fm37" path="res://scenes/part1/09_GuerraCivil/Animation/final-0002.png" id="241_nkrrb"]
 [ext_resource type="Texture2D" uid="uid://btxtn14g51njy" path="res://scenes/part1/09_GuerraCivil/Animation/final-0003.png" id="242_wgl4w"]
@@ -105,8 +107,6 @@
 [ext_resource type="Texture2D" uid="uid://blyidwa7wqm4a" path="res://scenes/part2/10_Siluetas_Radio/Sprites/chicas_leyendo.png" id="336_aro5g"]
 [ext_resource type="Texture2D" uid="uid://b57fyadxsjbbs" path="res://scenes/part2/10_Siluetas_Radio/Sprites/pared_radio.png" id="337_7dqq2"]
 [ext_resource type="Texture2D" uid="uid://dc2443xmg00i1" path="res://scenes/part2/10_Siluetas_Radio/Sprites/feli_radio.png" id="338_b7km3"]
-[ext_resource type="Texture2D" uid="uid://l4gpkwt3jhbk" path="res://scenes/part2/11_Intearccion_Radio/Sprites/radio.png" id="339_g7gs1"]
-[ext_resource type="Texture2D" uid="uid://bu68omino1gj7" path="res://scenes/part2/11_Intearccion_Radio/Sprites/ondas_radio.png" id="340_4m4eg"]
 [ext_resource type="Texture2D" uid="uid://qhj8efbxmrvs" path="res://scenes/part2/12_Expansion/Sprites/tren.png" id="341_1xdu5"]
 [ext_resource type="Texture2D" uid="uid://c6pnspdqag1af" path="res://scenes/part2/12_Expansion/Sprites/alumnas expansion.png" id="342_ehk4x"]
 [ext_resource type="Texture2D" uid="uid://c2dd4d30liwxr" path="res://scenes/part2/12_Expansion/Sprites/edificio expansion.png" id="343_be6qn"]
@@ -126,8 +126,6 @@
 [ext_resource type="Texture2D" uid="uid://1msxd8ete88p" path="res://scenes/part2/14_llave ciudad/felicity.png" id="357_kuujg"]
 [ext_resource type="Texture2D" uid="uid://cbtomgjywp8y1" path="res://scenes/part2/14_llave ciudad/gente aplaudiendo.png" id="358_abult"]
 [ext_resource type="Texture2D" uid="uid://d5dip13sr0vt" path="res://scenes/part2/14_llave ciudad/pedro_rodriguez.png" id="359_ckbpi"]
-[ext_resource type="Texture2D" uid="uid://b7t7t1crvs4os" path="res://scenes/part2/15_interacción llave ciudad/llav.png" id="360_0rbi5"]
-[ext_resource type="Texture2D" uid="uid://cfv6e54ohseny" path="res://scenes/part2/15_interacción llave ciudad/brazo feli.png" id="361_fn5sb"]
 [ext_resource type="Texture2D" uid="uid://7pnavmrlkkng" path="res://scenes/part2/16_llaveDespuesç/publico fondo.png" id="362_u4q5l"]
 [ext_resource type="Texture2D" uid="uid://c3xnkueu3wft8" path="res://scenes/part2/16_llaveDespuesç/feli_recibiendollave.png" id="363_wxsnl"]
 [ext_resource type="Texture2D" uid="uid://jdl6whb4ftai" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0001.png" id="364_td5t7"]
@@ -749,7 +747,7 @@ tracks/4/keys = {
 "times": PackedFloat32Array(0.58, 0.6, 0.98, 1.6899999, 1.71, 2.0900002, 3.59, 3.6100001, 3.99, 4.01, 4.3900003, 5.18, 5.2, 5.58, 6.68, 6.7, 7.08, 8.09, 8.110001, 8.49),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_2xk2m"]
@@ -1374,30 +1372,20 @@ Dos veces por semana entraba en Radio Barcelona y hablaba delante del aparato, s
 position = Vector2(64298, 762)
 script = ExtResource("36_utvvj")
 camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="Radio" type="Sprite2D" parent="Beat23" unique_id=553574516]
-position = Vector2(-19, 288)
-texture = ExtResource("339_g7gs1")
-
-[node name="OndasRadio" type="Sprite2D" parent="Beat23" unique_id=917625288]
-position = Vector2(-871, -327)
-texture = ExtResource("340_4m4eg")
-
-[node name="OndasRadio2" type="Sprite2D" parent="Beat23" unique_id=1151060339]
-position = Vector2(872, -336)
-scale = Vector2(-1, 1)
-texture = ExtResource("340_4m4eg")
+[node name="RadioInteraction" parent="Beat23" unique_id=1546639483 instance=ExtResource("106_7b8xx")]
+position = Vector2(0, 0)
+scale = Vector2(0.85, 0.85)
 
 [node name="CameraGuide" type="Node2D" parent="Beat23" unique_id=1414279606]
 script = ExtResource("52_tak1r")
 
 [node name="Timer" type="Timer" parent="Beat23" unique_id=1155966860]
-wait_time = 2.0
 one_shot = true
-autostart = true
 
 [node name="Beat24" type="Node2D" parent="." unique_id=1415551585 node_paths=PackedStringArray("camera_guide")]
 z_index = 5
@@ -1597,6 +1585,7 @@ z_index = 100
 position = Vector2(80531, 766)
 scale = Vector2(1.01, 1.01)
 script = ExtResource("36_utvvj")
+wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 3
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
@@ -1604,18 +1593,11 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 [node name="CameraGuide" type="Node2D" parent="Beat28" unique_id=163780413]
 script = ExtResource("52_tak1r")
 
-[node name="Llav" type="Sprite2D" parent="Beat28" unique_id=1282888615]
-position = Vector2(-19.804688, -433.66336)
-texture = ExtResource("360_0rbi5")
-
-[node name="BrazoFeli" type="Sprite2D" parent="Beat28" unique_id=1277798481]
-position = Vector2(-88.11749, 755.4455)
-texture = ExtResource("361_fn5sb")
+[node name="CityKeyInteraction" parent="Beat28" unique_id=548243599 instance=ExtResource("127_bfy7w")]
+position = Vector2(0, 100)
 
 [node name="Timer" type="Timer" parent="Beat28" unique_id=1644008114]
-wait_time = 2.0
 one_shot = true
-autostart = true
 
 [node name="Beat29" type="Node2D" parent="." unique_id=1840885048]
 z_index = 100
@@ -1760,11 +1742,13 @@ autostart = true
 [connection signal="finished" from="Beat21/TextBox7" to="Beat21/Timer" method="start"]
 [connection signal="timeout" from="Beat21/Timer" to="Beat21" method="stop"]
 [connection signal="timeout" from="Beat22/Timer" to="Beat22" method="stop"]
+[connection signal="finished" from="Beat23/RadioInteraction" to="Beat23/Timer" method="start"]
 [connection signal="timeout" from="Beat23/Timer" to="Beat23" method="stop"]
 [connection signal="timeout" from="Beat24/Timer" to="Beat24" method="stop"]
 [connection signal="timeout" from="Beat25/Timer" to="Beat25" method="stop"]
 [connection signal="timeout" from="Beat26/Timer" to="Beat26" method="stop"]
 [connection signal="timeout" from="Beat27/Timer" to="Beat27" method="stop"]
+[connection signal="finished" from="Beat28/CityKeyInteraction" to="Beat28/Timer" method="start"]
 [connection signal="timeout" from="Beat28/Timer" to="Beat28" method="stop"]
 [connection signal="timeout" from="Beat29/Timer" to="Beat29" method="stop"]
 [connection signal="timeout" from="Beat30/Timer" to="Beat30" method="stop"]

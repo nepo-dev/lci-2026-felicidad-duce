@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://cvtlhtxyxcvob"]
+
+[ext_resource type="Script" uid="uid://cjpj4x4f2o4ug" path="res://scenes/part2/11_Intearccion_Radio/radio_interaction.gd" id="1_de658"]
+[ext_resource type="Texture2D" uid="uid://l4gpkwt3jhbk" path="res://scenes/part2/11_Intearccion_Radio/Sprites/radio.png" id="1_o6mak"]
+[ext_resource type="PackedScene" uid="uid://bbgg4o47vbu3e" path="res://scenes/interactions/hole.tscn" id="2_8bagm"]
+[ext_resource type="Texture2D" uid="uid://bu68omino1gj7" path="res://scenes/part2/11_Intearccion_Radio/Sprites/ondas_radio.png" id="2_b5nfa"]
+[ext_resource type="Texture2D" uid="uid://dmo4tf7id0onn" path="res://scenes/part1/cuadradoBlanco.png" id="3_b5nfa"]
+[ext_resource type="PackedScene" uid="uid://s28tdfn0f3i" path="res://scenes/interactions/key.tscn" id="4_de658"]
+
+[sub_resource type="Animation" id="Animation_o6mak"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Ondas/OndasRadio2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(872, -336)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Ondas/OndasRadio:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-871, -327)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Ondas/OndasRadio2:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [3.1415927]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Ondas/OndasRadio:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_b5nfa"]
+resource_name = "radio_waves"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Ondas/OndasRadio2:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(722, -456), Vector2(742, -446)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Ondas/OndasRadio:position")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-741, -447), Vector2(-741, -456)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Ondas/OndasRadio2:rotation")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [3.1415927, 2.989749]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Ondas/OndasRadio:rotation")
+tracks/3/interp = 0
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.10297442]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jioao"]
+_data = {
+&"RESET": SubResource("Animation_o6mak"),
+&"radio_waves": SubResource("Animation_b5nfa")
+}
+
+[node name="RadioInteraction" type="Node2D" unique_id=1546639483]
+position = Vector2(1015, 615)
+script = ExtResource("1_de658")
+
+[node name="Radio" type="Sprite2D" parent="." unique_id=750527983]
+position = Vector2(-19, 288)
+texture = ExtResource("1_o6mak")
+
+[node name="Hole" parent="." unique_id=1903347716 instance=ExtResource("2_8bagm")]
+position = Vector2(505, 522)
+radius = 100.0
+
+[node name="Ondas" type="Node2D" parent="." unique_id=1683799704]
+visible = false
+position = Vector2(0, 198)
+
+[node name="OndasRadio" type="Sprite2D" parent="Ondas" unique_id=2137105535]
+position = Vector2(-871, -327)
+texture = ExtResource("2_b5nfa")
+offset = Vector2(-138, -94)
+
+[node name="OndasRadio2" type="Sprite2D" parent="Ondas" unique_id=1544299758]
+position = Vector2(872, -336)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+texture = ExtResource("2_b5nfa")
+offset = Vector2(-136.69067, -94.97308)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=448150705]
+libraries/ = SubResource("AnimationLibrary_jioao")
+autoplay = &"radio_waves"
+
+[node name="Key" parent="." unique_id=1810005825 instance=ExtResource("4_de658")]
+position = Vector2(-444.99997, 521)
+lock_y = true
+limits = Rect2(0, 0, 950, 0)
+
+[node name="Dial" type="Sprite2D" parent="Key" unique_id=311469909]
+modulate = Color(0, 0, 0, 1)
+scale = Vector2(0.12, 0.45)
+texture = ExtResource("3_b5nfa")
+
+[connection signal="finished" from="Hole" to="." method="_on_hole_finished"]

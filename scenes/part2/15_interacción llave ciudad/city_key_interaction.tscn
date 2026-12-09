@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cdd17aar0edsx"]
+
+[ext_resource type="PackedScene" uid="uid://s28tdfn0f3i" path="res://scenes/interactions/key.tscn" id="1_3vrhk"]
+[ext_resource type="Texture2D" uid="uid://b7t7t1crvs4os" path="res://scenes/part2/15_interacción llave ciudad/llav.png" id="1_hhg24"]
+[ext_resource type="Script" uid="uid://cmg1kqnprwpug" path="res://scenes/part2/15_interacción llave ciudad/city_key_interaction.gd" id="1_mgck7"]
+[ext_resource type="Texture2D" uid="uid://cfv6e54ohseny" path="res://scenes/part2/15_interacción llave ciudad/brazo feli.png" id="2_uqtnw"]
+[ext_resource type="PackedScene" uid="uid://bbgg4o47vbu3e" path="res://scenes/interactions/hole.tscn" id="3_mgck7"]
+
+[node name="CityKeyInteraction" type="Node2D" unique_id=548243599]
+position = Vector2(1048, 882)
+script = ExtResource("1_mgck7")
+
+[node name="Hole" parent="." unique_id=1903347716 instance=ExtResource("3_mgck7")]
+position = Vector2(-19.804688, -433.66336)
+
+[node name="Llav" type="Sprite2D" parent="Hole" unique_id=1547460564]
+texture = ExtResource("1_hhg24")
+
+[node name="Key" parent="." unique_id=1810005825 instance=ExtResource("1_3vrhk")]
+position = Vector2(-20, 427)
+lock_x = true
+limits = Rect2(0, -690, 0, 800)
+
+[node name="BrazoFeli" type="Sprite2D" parent="Key" unique_id=264753180]
+position = Vector2(-68.11719, 328.44556)
+texture = ExtResource("2_uqtnw")
+
+[connection signal="finished" from="Hole" to="." method="_on_hole_finished"]

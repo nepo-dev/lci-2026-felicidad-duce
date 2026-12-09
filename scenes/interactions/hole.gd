@@ -5,6 +5,8 @@ signal finished
 
 @export var radius: float = 200:
 	set(value):
+		if not is_node_ready():
+			await ready
 		shape.radius = value
 		radius = value
 
