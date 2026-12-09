@@ -5,6 +5,7 @@ extends FrameworkNode
 
 signal finished
 signal user_clicked
+signal close_to_finish
 
 @export
 var current_beat: int = 0
@@ -18,13 +19,19 @@ func _ready() -> void:
 		if child is Beat:
 			beat_list.append(child)
 			child.finished.connect(advance_to_next_beat)
-	await get_tree().process_frame
+	if can_process():
+		await get_tree().process_frame
+		start()
+
+func start():
 	beat_list[current_beat].call_deferred("start")
 
 func advance_to_next_beat() -> void:
 	current_beat += 1
 	if current_beat-3 >= 0:
 		delete_beat(current_beat-3)
+	if current_beat + 2 >= beat_list.size():
+		close_to_finish.emit()
 	if current_beat < beat_list.size():
 		beat_list[current_beat].start()
 	else:
