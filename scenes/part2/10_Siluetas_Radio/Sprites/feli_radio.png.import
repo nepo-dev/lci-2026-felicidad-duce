@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dc2443xmg00i1"
-path="res://.godot/imported/feli_radio.png-109efb3c209666d76eb91903ee74f8ef.ctex"
+path.s3tc="res://.godot/imported/feli_radio.png-109efb3c209666d76eb91903ee74f8ef.s3tc.ctex"
+path.etc2="res://.godot/imported/feli_radio.png-109efb3c209666d76eb91903ee74f8ef.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/10_Siluetas_Radio/Sprites/feli_radio.png"
-dest_files=["res://.godot/imported/feli_radio.png-109efb3c209666d76eb91903ee74f8ef.ctex"]
+dest_files=["res://.godot/imported/feli_radio.png-109efb3c209666d76eb91903ee74f8ef.s3tc.ctex", "res://.godot/imported/feli_radio.png-109efb3c209666d76eb91903ee74f8ef.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

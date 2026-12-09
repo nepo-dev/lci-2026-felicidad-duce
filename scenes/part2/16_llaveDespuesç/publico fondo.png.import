@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://7pnavmrlkkng"
-path="res://.godot/imported/publico fondo.png-d875db0b39560cdbf74ac362721f0976.ctex"
+path.s3tc="res://.godot/imported/publico fondo.png-d875db0b39560cdbf74ac362721f0976.s3tc.ctex"
+path.etc2="res://.godot/imported/publico fondo.png-d875db0b39560cdbf74ac362721f0976.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/16_llaveDespuesç/publico fondo.png"
-dest_files=["res://.godot/imported/publico fondo.png-d875db0b39560cdbf74ac362721f0976.ctex"]
+dest_files=["res://.godot/imported/publico fondo.png-d875db0b39560cdbf74ac362721f0976.s3tc.ctex", "res://.godot/imported/publico fondo.png-d875db0b39560cdbf74ac362721f0976.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

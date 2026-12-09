@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cc6trl57iwpya"
-path="res://.godot/imported/torre_reloj.png-85f404e3c0f10040046284d74669feda.ctex"
+path.s3tc="res://.godot/imported/torre_reloj.png-85f404e3c0f10040046284d74669feda.s3tc.ctex"
+path.etc2="res://.godot/imported/torre_reloj.png-85f404e3c0f10040046284d74669feda.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/torre_reloj.png"
-dest_files=["res://.godot/imported/torre_reloj.png-85f404e3c0f10040046284d74669feda.ctex"]
+dest_files=["res://.godot/imported/torre_reloj.png-85f404e3c0f10040046284d74669feda.s3tc.ctex", "res://.godot/imported/torre_reloj.png-85f404e3c0f10040046284d74669feda.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

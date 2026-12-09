@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0bovr4uyhowi"
-path="res://.godot/imported/metodo_feli.png-ec1fa123590d8028eacbaf396277a356.ctex"
+path.s3tc="res://.godot/imported/metodo_feli.png-ec1fa123590d8028eacbaf396277a356.s3tc.ctex"
+path.etc2="res://.godot/imported/metodo_feli.png-ec1fa123590d8028eacbaf396277a356.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/08_EscuelaTaller/Sprites/metodo_feli.png"
-dest_files=["res://.godot/imported/metodo_feli.png-ec1fa123590d8028eacbaf396277a356.ctex"]
+dest_files=["res://.godot/imported/metodo_feli.png-ec1fa123590d8028eacbaf396277a356.s3tc.ctex", "res://.godot/imported/metodo_feli.png-ec1fa123590d8028eacbaf396277a356.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

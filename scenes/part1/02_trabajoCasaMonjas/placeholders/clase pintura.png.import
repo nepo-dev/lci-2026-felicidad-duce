@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxfsnw7uu6eh7"
-path="res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db81ee22.ctex"
+path.s3tc="res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db81ee22.s3tc.ctex"
+path.etc2="res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db81ee22.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/02_trabajoCasaMonjas/placeholders/clase pintura.png"
-dest_files=["res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db81ee22.ctex"]
+dest_files=["res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db81ee22.s3tc.ctex", "res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db81ee22.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

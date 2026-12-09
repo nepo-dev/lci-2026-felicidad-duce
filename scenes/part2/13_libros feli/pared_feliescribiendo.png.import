@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bolxbl7kma38a"
-path="res://.godot/imported/pared_feliescribiendo.png-1d0267b93196bb79d653709199fe5ec6.ctex"
+path.s3tc="res://.godot/imported/pared_feliescribiendo.png-1d0267b93196bb79d653709199fe5ec6.s3tc.ctex"
+path.etc2="res://.godot/imported/pared_feliescribiendo.png-1d0267b93196bb79d653709199fe5ec6.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/13_libros feli/pared_feliescribiendo.png"
-dest_files=["res://.godot/imported/pared_feliescribiendo.png-1d0267b93196bb79d653709199fe5ec6.ctex"]
+dest_files=["res://.godot/imported/pared_feliescribiendo.png-1d0267b93196bb79d653709199fe5ec6.s3tc.ctex", "res://.godot/imported/pared_feliescribiendo.png-1d0267b93196bb79d653709199fe5ec6.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

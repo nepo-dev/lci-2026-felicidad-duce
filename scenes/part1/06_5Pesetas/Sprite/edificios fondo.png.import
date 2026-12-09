@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c40eylcfvn3ti"
-path="res://.godot/imported/edificios fondo.png-ef463e1cf9c6aaec6ed0fbd266034b0c.ctex"
+path.s3tc="res://.godot/imported/edificios fondo.png-ef463e1cf9c6aaec6ed0fbd266034b0c.s3tc.ctex"
+path.etc2="res://.godot/imported/edificios fondo.png-ef463e1cf9c6aaec6ed0fbd266034b0c.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/06_5Pesetas/Sprite/edificios fondo.png"
-dest_files=["res://.godot/imported/edificios fondo.png-ef463e1cf9c6aaec6ed0fbd266034b0c.ctex"]
+dest_files=["res://.godot/imported/edificios fondo.png-ef463e1cf9c6aaec6ed0fbd266034b0c.s3tc.ctex", "res://.godot/imported/edificios fondo.png-ef463e1cf9c6aaec6ed0fbd266034b0c.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

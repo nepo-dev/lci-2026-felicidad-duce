@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8h114k43il7x"
-path="res://.godot/imported/feli_guerracivil.png-6ed595622ed49b47c72de905063bbdd5.ctex"
+path.s3tc="res://.godot/imported/feli_guerracivil.png-6ed595622ed49b47c72de905063bbdd5.s3tc.ctex"
+path.etc2="res://.godot/imported/feli_guerracivil.png-6ed595622ed49b47c72de905063bbdd5.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/09_GuerraCivil/Sprites/feli_guerracivil.png"
-dest_files=["res://.godot/imported/feli_guerracivil.png-6ed595622ed49b47c72de905063bbdd5.ctex"]
+dest_files=["res://.godot/imported/feli_guerracivil.png-6ed595622ed49b47c72de905063bbdd5.s3tc.ctex", "res://.godot/imported/feli_guerracivil.png-6ed595622ed49b47c72de905063bbdd5.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://deqnbemc8lb56"
-path="res://.godot/imported/fondo_aula_pintura.png-7f81878d2420193ef93dd8221a8ee568.ctex"
+path.s3tc="res://.godot/imported/fondo_aula_pintura.png-7f81878d2420193ef93dd8221a8ee568.s3tc.ctex"
+path.etc2="res://.godot/imported/fondo_aula_pintura.png-7f81878d2420193ef93dd8221a8ee568.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/fondo_aula_pintura.png"
-dest_files=["res://.godot/imported/fondo_aula_pintura.png-7f81878d2420193ef93dd8221a8ee568.ctex"]
+dest_files=["res://.godot/imported/fondo_aula_pintura.png-7f81878d2420193ef93dd8221a8ee568.s3tc.ctex", "res://.godot/imported/fondo_aula_pintura.png-7f81878d2420193ef93dd8221a8ee568.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

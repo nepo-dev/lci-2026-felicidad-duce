@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bb0esg7ykftpj"
-path="res://.godot/imported/pelota.png-7c896ff58f9aec0ae58023c3c842c8e2.ctex"
+path.s3tc="res://.godot/imported/pelota.png-7c896ff58f9aec0ae58023c3c842c8e2.s3tc.ctex"
+path.etc2="res://.godot/imported/pelota.png-7c896ff58f9aec0ae58023c3c842c8e2.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/02_trabajoCasaMonjas/placeholders/pelota.png"
-dest_files=["res://.godot/imported/pelota.png-7c896ff58f9aec0ae58023c3c842c8e2.ctex"]
+dest_files=["res://.godot/imported/pelota.png-7c896ff58f9aec0ae58023c3c842c8e2.s3tc.ctex", "res://.godot/imported/pelota.png-7c896ff58f9aec0ae58023c3c842c8e2.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

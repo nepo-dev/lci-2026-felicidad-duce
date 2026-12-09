@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6rtge61ha58c"
-path="res://.godot/imported/Anim_Retrato_Padre0021.png-25215e0783af0ff94b203fe57fc7c53c.ctex"
+path.s3tc="res://.godot/imported/Anim_Retrato_Padre0021.png-25215e0783af0ff94b203fe57fc7c53c.s3tc.ctex"
+path.etc2="res://.godot/imported/Anim_Retrato_Padre0021.png-25215e0783af0ff94b203fe57fc7c53c.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0021.png"
-dest_files=["res://.godot/imported/Anim_Retrato_Padre0021.png-25215e0783af0ff94b203fe57fc7c53c.ctex"]
+dest_files=["res://.godot/imported/Anim_Retrato_Padre0021.png-25215e0783af0ff94b203fe57fc7c53c.s3tc.ctex", "res://.godot/imported/Anim_Retrato_Padre0021.png-25215e0783af0ff94b203fe57fc7c53c.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://di7af25hj8vs8"
-path="res://.godot/imported/final-0004.png-31982afdb8ddcb1884e6a1d6b9a7f814.ctex"
+path.s3tc="res://.godot/imported/final-0004.png-31982afdb8ddcb1884e6a1d6b9a7f814.s3tc.ctex"
+path.etc2="res://.godot/imported/final-0004.png-31982afdb8ddcb1884e6a1d6b9a7f814.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/animacionesReutilizables/fotogramas arbol/final-0004.png"
-dest_files=["res://.godot/imported/final-0004.png-31982afdb8ddcb1884e6a1d6b9a7f814.ctex"]
+dest_files=["res://.godot/imported/final-0004.png-31982afdb8ddcb1884e6a1d6b9a7f814.s3tc.ctex", "res://.godot/imported/final-0004.png-31982afdb8ddcb1884e6a1d6b9a7f814.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

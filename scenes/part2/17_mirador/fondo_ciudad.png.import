@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dge1wy8266y3p"
-path="res://.godot/imported/fondo_ciudad.png-38ec84bf78f93c51a66121d75bcdff9b.ctex"
+path.s3tc="res://.godot/imported/fondo_ciudad.png-38ec84bf78f93c51a66121d75bcdff9b.s3tc.ctex"
+path.etc2="res://.godot/imported/fondo_ciudad.png-38ec84bf78f93c51a66121d75bcdff9b.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/17_mirador/fondo_ciudad.png"
-dest_files=["res://.godot/imported/fondo_ciudad.png-38ec84bf78f93c51a66121d75bcdff9b.ctex"]
+dest_files=["res://.godot/imported/fondo_ciudad.png-38ec84bf78f93c51a66121d75bcdff9b.s3tc.ctex", "res://.godot/imported/fondo_ciudad.png-38ec84bf78f93c51a66121d75bcdff9b.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cf23gjbgy2w62"
-path="res://.godot/imported/final-0019.png-57df72ea5f77a3b22bf5a00d7efdf39b.ctex"
+path.s3tc="res://.godot/imported/final-0019.png-57df72ea5f77a3b22bf5a00d7efdf39b.s3tc.ctex"
+path.etc2="res://.godot/imported/final-0019.png-57df72ea5f77a3b22bf5a00d7efdf39b.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0019.png"
-dest_files=["res://.godot/imported/final-0019.png-57df72ea5f77a3b22bf5a00d7efdf39b.ctex"]
+dest_files=["res://.godot/imported/final-0019.png-57df72ea5f77a3b22bf5a00d7efdf39b.s3tc.ctex", "res://.godot/imported/final-0019.png-57df72ea5f77a3b22bf5a00d7efdf39b.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

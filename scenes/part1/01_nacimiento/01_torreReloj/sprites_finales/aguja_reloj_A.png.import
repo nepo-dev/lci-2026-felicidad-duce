@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dupobbqykakjq"
-path="res://.godot/imported/aguja_reloj_A.png-f4d9bf38f891c9e0169edd8449f3381c.ctex"
+path.s3tc="res://.godot/imported/aguja_reloj_A.png-f4d9bf38f891c9e0169edd8449f3381c.s3tc.ctex"
+path.etc2="res://.godot/imported/aguja_reloj_A.png-f4d9bf38f891c9e0169edd8449f3381c.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/aguja_reloj_A.png"
-dest_files=["res://.godot/imported/aguja_reloj_A.png-f4d9bf38f891c9e0169edd8449f3381c.ctex"]
+dest_files=["res://.godot/imported/aguja_reloj_A.png-f4d9bf38f891c9e0169edd8449f3381c.s3tc.ctex", "res://.godot/imported/aguja_reloj_A.png-f4d9bf38f891c9e0169edd8449f3381c.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

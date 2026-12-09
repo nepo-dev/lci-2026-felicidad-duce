@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d2h7470r0lv8x"
-path="res://.godot/imported/final-0055.png-f19df1d00d3e431caca4063a3d8c1d69.ctex"
+path.s3tc="res://.godot/imported/final-0055.png-f19df1d00d3e431caca4063a3d8c1d69.s3tc.ctex"
+path.etc2="res://.godot/imported/final-0055.png-f19df1d00d3e431caca4063a3d8c1d69.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0055.png"
-dest_files=["res://.godot/imported/final-0055.png-f19df1d00d3e431caca4063a3d8c1d69.ctex"]
+dest_files=["res://.godot/imported/final-0055.png-f19df1d00d3e431caca4063a3d8c1d69.s3tc.ctex", "res://.godot/imported/final-0055.png-f19df1d00d3e431caca4063a3d8c1d69.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

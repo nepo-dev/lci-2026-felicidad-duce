@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://oj4r5u2fyse"
-path="res://.godot/imported/Anim_Retrato_Madre0023.png-0dca04196bcf87dc7b29231f46ed1ba6.ctex"
+path.s3tc="res://.godot/imported/Anim_Retrato_Madre0023.png-0dca04196bcf87dc7b29231f46ed1ba6.s3tc.ctex"
+path.etc2="res://.godot/imported/Anim_Retrato_Madre0023.png-0dca04196bcf87dc7b29231f46ed1ba6.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0023.png"
-dest_files=["res://.godot/imported/Anim_Retrato_Madre0023.png-0dca04196bcf87dc7b29231f46ed1ba6.ctex"]
+dest_files=["res://.godot/imported/Anim_Retrato_Madre0023.png-0dca04196bcf87dc7b29231f46ed1ba6.s3tc.ctex", "res://.godot/imported/Anim_Retrato_Madre0023.png-0dca04196bcf87dc7b29231f46ed1ba6.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

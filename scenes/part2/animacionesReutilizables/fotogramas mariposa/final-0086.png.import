@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://iq2a3g67pchg"
-path="res://.godot/imported/final-0086.png-f9b50abacff118a41a8f0f16e9a22f07.ctex"
+path.s3tc="res://.godot/imported/final-0086.png-f9b50abacff118a41a8f0f16e9a22f07.s3tc.ctex"
+path.etc2="res://.godot/imported/final-0086.png-f9b50abacff118a41a8f0f16e9a22f07.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part2/animacionesReutilizables/fotogramas mariposa/final-0086.png"
-dest_files=["res://.godot/imported/final-0086.png-f9b50abacff118a41a8f0f16e9a22f07.ctex"]
+dest_files=["res://.godot/imported/final-0086.png-f9b50abacff118a41a8f0f16e9a22f07.s3tc.ctex", "res://.godot/imported/final-0086.png-f9b50abacff118a41a8f0f16e9a22f07.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

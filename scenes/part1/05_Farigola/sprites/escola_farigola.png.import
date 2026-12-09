@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://df2xwdsqmei4u"
-path="res://.godot/imported/escola_farigola.png-5eef246b913dc007f21ee1cca2122f8e.ctex"
+path.s3tc="res://.godot/imported/escola_farigola.png-5eef246b913dc007f21ee1cca2122f8e.s3tc.ctex"
+path.etc2="res://.godot/imported/escola_farigola.png-5eef246b913dc007f21ee1cca2122f8e.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://scenes/part1/05_Farigola/sprites/escola_farigola.png"
-dest_files=["res://.godot/imported/escola_farigola.png-5eef246b913dc007f21ee1cca2122f8e.ctex"]
+dest_files=["res://.godot/imported/escola_farigola.png-5eef246b913dc007f21ee1cca2122f8e.s3tc.ctex", "res://.godot/imported/escola_farigola.png-5eef246b913dc007f21ee1cca2122f8e.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
