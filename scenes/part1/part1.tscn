@@ -2214,6 +2214,12 @@ position = Vector2(1127.0078, 564)
 scale = Vector2(16.141787, 8.25556)
 texture = ExtResource("3_11god")
 
+[node name="ParedEscuelaMonjas" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1088419778]
+z_index = 15
+position = Vector2(8138, 741)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("33_wlwgk")
+
 [node name="Parallax2D2" type="Parallax2D" parent="Layer" unique_id=1118976570]
 scroll_scale = Vector2(0.2, 0.2)
 follow_viewport = false
@@ -2434,11 +2440,6 @@ z_index = 5
 position = Vector2(9548, 1218)
 scale = Vector2(0.9, 0.9)
 texture = ExtResource("211_3yyye")
-
-[node name="ParedEscuelaMonjas" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1088419778]
-position = Vector2(8138, 741)
-scale = Vector2(1.05, 1.05)
-texture = ExtResource("33_wlwgk")
 
 [node name="JardinProhibido" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=859389563]
 z_index = -1
@@ -2743,7 +2744,7 @@ transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EdificiosFondo" type="Sprite2D" parent="Beat13" unique_id=1427945953]
-z_index = -5
+z_index = -3
 position = Vector2(700.99805, 156.99994)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("231_e1hxs")
@@ -2841,7 +2842,7 @@ scale = Vector2(1.05, 1.05)
 texture = ExtResource("238_ew6sr")
 
 [node name="ParedAulataller" type="Sprite2D" parent="Beat16" unique_id=1785326466]
-z_index = -5
+z_index = -3
 position = Vector2(2310, 24)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("239_xgaed")
@@ -3545,8 +3546,8 @@ autostart = true
 [connection signal="timeout" from="Beat19/Timer" to="Beat19" method="stop"]
 [connection signal="timeout" from="Beat20/Timer" to="Beat20" method="stop"]
 [connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa" method="hide"]
-[connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="show"]
 [connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="play"]
+[connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="show"]
 [connection signal="finished" from="Beat21/TextBox6" to="Beat21/TextTimer" method="start"]
 [connection signal="timeout" from="Beat21/TextTimer" to="Beat21/TextBox7" method="animate_text"]
 [connection signal="finished" from="Beat21/TextBox7" to="Beat21/Timer" method="start"]
