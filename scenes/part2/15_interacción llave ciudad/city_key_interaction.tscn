@@ -12,8 +12,10 @@ script = ExtResource("1_mgck7")
 
 [node name="Hole" parent="." unique_id=1903347716 instance=ExtResource("3_mgck7")]
 position = Vector2(-19.804688, -433.66336)
+radius = 250.0
 
 [node name="Llav" type="Sprite2D" parent="Hole" unique_id=1547460564]
+z_index = -2
 texture = ExtResource("1_hhg24")
 
 [node name="Key" parent="." unique_id=1810005825 instance=ExtResource("1_3vrhk")]

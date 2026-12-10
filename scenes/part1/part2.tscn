@@ -1293,6 +1293,7 @@ follow_viewport = false
 position = Vector2(59194, 762)
 script = ExtResource("36_utvvj")
 camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
@@ -1303,32 +1304,40 @@ offset_left = -871.0
 offset_top = -664.0
 offset_right = -72.0
 offset_bottom = 19.0
-text = "Volví a empezar, poco a poco, con ganas de devolver la ilusión y aquel aire de libertad que da hacerse la ropa una misma.
+text = "Volví a empezar, poco a poco, con ganas de devolver la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]ilusión[/font][/color] y aquel aire de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]libertad[/font][/color] que da hacerse la ropa una misma.
 "
 
-[node name="TextTimer" type="Timer" parent="Beat21" unique_id=1208859006]
-one_shot = true
+[node name="CameraGuide" type="Node2D" parent="Beat21" unique_id=1505083535]
+script = ExtResource("52_tak1r")
 
-[node name="TextBox7" parent="Beat21" unique_id=941724697 instance=ExtResource("37_crtjq")]
+[node name="Beat31" type="Node2D" parent="." unique_id=776209267 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(59194, 762)
+script = ExtResource("36_utvvj")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="TextBox7" parent="Beat31" unique_id=1603631282 instance=ExtResource("37_crtjq")]
 z_index = 15
 offset_left = 102.0
 offset_top = -413.0
 offset_right = 901.0
 offset_bottom = 279.0
-text = "Bajo el nombre prestado de Olga del Castillo, inspirado en el pueblo de mi padre, empecé a escribir en la revista Siluetas. Así logré entrar en los hogares de las grandes firmas y compartir con sus lectoras consejos e ideas."
+text = "Bajo el nombre prestado de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Olga del Castillo[/font][/color], inspirado en el pueblo de mi padre, empecé a escribir en la revista [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Siluetas[/font][/color]. Así logré entrar en los hogares de las [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]grandes firmas[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]compartir con sus lectoras[/font][/color] consejos e ideas."
 
-[node name="RevistaAbierta" type="Sprite2D" parent="Beat21" unique_id=819030136]
+[node name="RevistaAbierta" type="Sprite2D" parent="Beat31" unique_id=1200031955]
 position = Vector2(6, -88.5)
 texture = ExtResource("335_j0p8l")
 
-[node name="ChicasLeyendo" type="Sprite2D" parent="Beat21" unique_id=1917302263]
+[node name="ChicasLeyendo" type="Sprite2D" parent="Beat31" unique_id=1328140701]
 position = Vector2(-13, 557.5)
 texture = ExtResource("336_aro5g")
 
-[node name="CameraGuide" type="Node2D" parent="Beat21" unique_id=1505083535]
+[node name="CameraGuide" type="Node2D" parent="Beat31" unique_id=761551874]
 script = ExtResource("52_tak1r")
 
-[node name="Timer" type="Timer" parent="Beat21" unique_id=1210573739]
+[node name="Timer" type="Timer" parent="Beat31" unique_id=714112008]
 wait_time = 0.6
 one_shot = true
 
@@ -1356,7 +1365,6 @@ script = ExtResource("52_tak1r")
 [node name="Timer" type="Timer" parent="Beat22" unique_id=939781981]
 wait_time = 2.0
 one_shot = true
-autostart = true
 
 [node name="TextBox8" parent="Beat22" unique_id=1808270843 instance=ExtResource("37_crtjq")]
 z_index = 15
@@ -1530,7 +1538,6 @@ script = ExtResource("52_tak1r")
 [node name="Timer" type="Timer" parent="Beat26" unique_id=1585517727]
 wait_time = 2.0
 one_shot = true
-autostart = true
 
 [node name="Beat27" type="Node2D" parent="." unique_id=1287887323]
 z_index = 50
@@ -1735,17 +1742,18 @@ autostart = true
 
 [connection signal="timeout" from="Beat20/Timer" to="Beat20" method="stop"]
 [connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa" method="hide"]
-[connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="show"]
 [connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="play"]
-[connection signal="finished" from="Beat21/TextBox6" to="Beat21/TextTimer" method="start"]
-[connection signal="timeout" from="Beat21/TextTimer" to="Beat21/TextBox7" method="animate_text"]
-[connection signal="finished" from="Beat21/TextBox7" to="Beat21/Timer" method="start"]
-[connection signal="timeout" from="Beat21/Timer" to="Beat21" method="stop"]
+[connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="show"]
+[connection signal="finished" from="Beat21/TextBox6" to="Beat21" method="stop"]
+[connection signal="finished" from="Beat31/TextBox7" to="Beat31/Timer" method="start"]
+[connection signal="timeout" from="Beat31/Timer" to="Beat31" method="stop"]
 [connection signal="timeout" from="Beat22/Timer" to="Beat22" method="stop"]
+[connection signal="finished" from="Beat22/TextBox8" to="Beat22/Timer" method="start"]
 [connection signal="finished" from="Beat23/RadioInteraction" to="Beat23/Timer" method="start"]
 [connection signal="timeout" from="Beat23/Timer" to="Beat23" method="stop"]
 [connection signal="timeout" from="Beat24/Timer" to="Beat24" method="stop"]
 [connection signal="timeout" from="Beat25/Timer" to="Beat25" method="stop"]
+[connection signal="finished" from="Beat26/TextBox11" to="Beat26/Timer" method="start"]
 [connection signal="timeout" from="Beat26/Timer" to="Beat26" method="stop"]
 [connection signal="timeout" from="Beat27/Timer" to="Beat27" method="stop"]
 [connection signal="finished" from="Beat28/CityKeyInteraction" to="Beat28/Timer" method="start"]
