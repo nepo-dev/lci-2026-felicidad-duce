@@ -1114,7 +1114,8 @@ metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 
 [node name="TituloFd" type="Sprite2D" parent="Beat10/Layer 1" unique_id=1438999600]
 z_index = 11
-position = Vector2(251, 145)
+position = Vector2(329, -168.00002)
+scale = Vector2(0.7817746, 0.7817746)
 texture = ExtResource("38_126l3")
 
 [node name="CameraGuide" type="Node2D" parent="Beat10" unique_id=264360634]
