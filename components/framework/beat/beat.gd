@@ -3,6 +3,7 @@
 class_name Beat
 extends FrameworkNode
 
+signal started
 signal finished
 signal user_clicked
 
@@ -81,6 +82,7 @@ func has_transition_finished() -> bool:
 ## its components
 func start() -> void:
 	center_camera()
+	started.emit()
 
 ## Call this method when the scene finishes. It will move on to the next scene
 ## and disable its components
