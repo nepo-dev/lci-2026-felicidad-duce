@@ -213,9 +213,10 @@
 [ext_resource type="Script" uid="uid://c4itkq77nxtn0" path="res://scenes/part1/cuadro.gd" id="210_rhjyd"]
 [ext_resource type="Texture2D" uid="uid://chhxs3f6isei7" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/pared_marcos.png" id="211_ywavp"]
 [ext_resource type="Texture2D" uid="uid://cajg4uf5dk30c" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/personajes_escuela_monjas.png" id="212_lu2hc"]
-[ext_resource type="Texture2D" uid="uid://hop62tmcoia2" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/jardin_prohibido.png" id="214_55g1v"]
 [ext_resource type="Texture2D" uid="uid://c2oruy0jkj257" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/alumnas_monjas.png" id="215_lyg45"]
 [ext_resource type="Texture2D" uid="uid://deqnbemc8lb56" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/fondo_aula_pintura.png" id="216_duixs"]
+[ext_resource type="Texture2D" uid="uid://bj110pj30mwa0" path="res://scenes/jardin_prohibido_1.png" id="216_kh4tt"]
+[ext_resource type="Texture2D" uid="uid://pr0piuv4axk7" path="res://scenes/jardin_prohibido_2.png" id="217_48sqg"]
 [ext_resource type="Texture2D" uid="uid://cm0d14r80t3kl" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/ventana_escuela_monjas.png" id="217_kd6kb"]
 [ext_resource type="Texture2D" uid="uid://nx84cpgpx62o" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/arbustos_ventana_escuela_monjas.png" id="218_wxax5"]
 [ext_resource type="Texture2D" uid="uid://co5mj1qih8nvx" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/personajes_pintando.png" id="219_njo3d"]
@@ -1332,11 +1333,18 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="JardinProhibido" type="Sprite2D" parent="Beat6" unique_id=859389563]
+[node name="JardinProhibido" type="Node2D" parent="Beat6" unique_id=1982460724]
 z_index = -1
 position = Vector2(379, 764)
 scale = Vector2(1.05, 1.05)
-texture = ExtResource("214_55g1v")
+
+[node name="JardinProhibido1" type="Sprite2D" parent="Beat6/JardinProhibido" unique_id=766687700]
+texture = ExtResource("216_kh4tt")
+offset = Vector2(-972, 0)
+
+[node name="JardinProhibido2" type="Sprite2D" parent="Beat6/JardinProhibido" unique_id=1361694141]
+texture = ExtResource("217_48sqg")
+offset = Vector2(972, 0)
 
 [node name="EstudiantyesClase" type="Sprite2D" parent="Beat6" unique_id=1550179101]
 z_index = 5
