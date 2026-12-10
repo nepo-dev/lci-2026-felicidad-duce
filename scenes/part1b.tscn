@@ -44,11 +44,6 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="ClaseFarigola" type="Node2D" parent="Beat10" unique_id=474258194]
 
-[node name="ArbustosFarigola" type="Sprite2D" parent="Beat10/ClaseFarigola" unique_id=1652784689]
-z_index = 15
-position = Vector2(479, 650)
-texture = ExtResource("3_b0kvf")
-
 [node name="FeliMaestraFarigola" type="Sprite2D" parent="Beat10/ClaseFarigola" unique_id=203387365]
 position = Vector2(591, 345)
 texture = ExtResource("4_nqw5u")
@@ -111,6 +106,11 @@ camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ArbustosFarigola" type="Sprite2D" parent="Beat12" unique_id=1652784689]
+z_index = 15
+position = Vector2(-1567, 650)
+texture = ExtResource("3_b0kvf")
 
 [node name="CameraGuide" type="Node2D" parent="Beat12" unique_id=413811694]
 script = ExtResource("6_3ytmh")

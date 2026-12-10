@@ -32,7 +32,9 @@
 [ext_resource type="Texture2D" uid="uid://d5dip13sr0vt" path="res://scenes/part2/14_llave ciudad/pedro_rodriguez.png" id="126_kmdmi"]
 [ext_resource type="PackedScene" uid="uid://cdd17aar0edsx" path="res://scenes/part2/15_interacción llave ciudad/city_key_interaction.tscn" id="127_ca7eu"]
 [ext_resource type="Texture2D" uid="uid://7pnavmrlkkng" path="res://scenes/part2/16_llaveDespuesç/publico fondo.png" id="128_6yclw"]
+[ext_resource type="Texture2D" uid="uid://cfdgj0s2qc0tb" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/nube_B.png" id="129_eiwid"]
 [ext_resource type="Texture2D" uid="uid://c3xnkueu3wft8" path="res://scenes/part2/16_llaveDespuesç/feli_recibiendollave.png" id="129_wb7wy"]
+[ext_resource type="Texture2D" uid="uid://c3tdcfbe6agu7" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/nube_A.png" id="130_s4685"]
 [ext_resource type="Texture2D" uid="uid://jdl6whb4ftai" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0001.png" id="130_xlf43"]
 [ext_resource type="Texture2D" uid="uid://c7hb5w0wuydpu" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0002.png" id="131_q3doj"]
 [ext_resource type="Texture2D" uid="uid://718fgopapcqo" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0003.png" id="132_w1y76"]
@@ -595,15 +597,165 @@ animations = [{
 
 [sub_resource type="Animation" id="Animation_c37kj"]
 length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NubeB:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-651.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("NubeB:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-850, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("NubeA:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(220.059, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("NubeA:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-712.459, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:position:x")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(86674, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".:position:y")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1432, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
 
 [sub_resource type="Animation" id="Animation_d27ea"]
+resource_name = "nubes"
+length = 200.0
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NubeA:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(220.059, -0.25, 0, 0.25, 0, 1567.0591, -16.666668, -224.50003, 0, 0),
+"times": PackedFloat32Array(0, 192.26666)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("NubeA:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(-712.459, -0.25, 0, 0.25, 0, -646.459, -16.666668, -11.000001, 0, 0),
+"times": PackedFloat32Array(0, 192.26666)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("NubeB:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(-651.5, -0.25, 0, 0.25, 0, 695.5, -16.666668, -224.50002, 0, 0),
+"times": PackedFloat32Array(0, 192.26666)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("NubeB:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(-850, -0.25, 0, 0.25, 0, -784, -16.666668, -11.000001, 0, 0),
+"times": PackedFloat32Array(0, 192.26666)
+}
+
+[sub_resource type="Animation" id="Animation_eiwid"]
+resource_name = "nubes2"
+length = 300.0
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
+"points": PackedFloat32Array(86674, -0.25, 0, 0.25, 0, 87167, -9.227778, -82.825386, 18.161114, 163.00795, 88149, -27.388891, -256.6339, 22.61111, 211.8661, 89086, -15.472224, -152.36531, 7.1388855, 70.30137, 89485, -50, -468.5, 0, 0),
+"times": PackedFloat32Array(0, 55.36667, 164.33334, 257.1667, 300)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
+"points": PackedFloat32Array(1432, -0.25, 0, 0.25, 0, 1483, -9.227778, -14.150507, 18.161114, 27.849495, 1684, -27.388891, -31.314632, 22.61111, 25.852036, 1775, -15.472224, -10.378176, 7.1388855, 4.788491, 1775, -50, -57.166664, 0, 0),
+"times": PackedFloat32Array(0, 55.36667, 164.33334, 257.1667, 300)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hdto8"]
+_data = {
+&"RESET": SubResource("Animation_c37kj"),
+&"nubes": SubResource("Animation_d27ea"),
+&"nubes2": SubResource("Animation_eiwid")
+}
+
+[sub_resource type="Animation" id="Animation_qm330"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_dsixi"]
 resource_name = "nubes"
 length = 154.73334
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_hsqry"]
 _data = {
-&"RESET": SubResource("Animation_c37kj"),
-&"nubes": SubResource("Animation_d27ea")
+&"RESET": SubResource("Animation_qm330"),
+&"nubes": SubResource("Animation_dsixi")
 }
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lkluq"]
@@ -779,7 +931,6 @@ _data = {
 
 [node name="Part2b" type="Node2D" unique_id=1402624390]
 script = ExtResource("1_38yce")
-current_beat = 9
 metadata/_custom_type_script = "uid://dsq7ol5atjcor"
 
 [node name="Layer" type="Node2D" parent="." unique_id=601783291]
@@ -861,6 +1012,7 @@ position = Vector2(86419.99, 824)
 scale = Vector2(1.01, 1.01)
 
 [node name="Humo" type="AnimatedSprite2D" parent="Layer/Parallax2D/humos" unique_id=1428056847]
+modulate = Color(1, 1, 1, 0.7764706)
 z_index = -20
 position = Vector2(1489.109, 372.27722)
 scale = Vector2(0.4, 0.4)
@@ -869,8 +1021,27 @@ autoplay = "default"
 frame = 5
 
 [node name="Humo2" type="AnimatedSprite2D" parent="Layer/Parallax2D/humos" unique_id=272491242]
+modulate = Color(1, 1, 1, 0.7764706)
 z_index = -20
-position = Vector2(1447.5248, 385.14853)
+position = Vector2(1069.3147, 431.68317)
+scale = Vector2(0.44, 0.44)
+sprite_frames = SubResource("SpriteFrames_sqt0q")
+autoplay = "default"
+frame = 10
+
+[node name="Humo3" type="AnimatedSprite2D" parent="Layer/Parallax2D/humos" unique_id=1162937751]
+modulate = Color(1, 1, 1, 0.7764706)
+z_index = -20
+position = Vector2(26.740479, 357.42575)
+scale = Vector2(0.44, 0.44)
+sprite_frames = SubResource("SpriteFrames_sqt0q")
+autoplay = "default"
+frame = 10
+
+[node name="Humo4" type="AnimatedSprite2D" parent="Layer/Parallax2D/humos" unique_id=642127119]
+modulate = Color(1, 1, 1, 0.7764706)
+z_index = -20
+position = Vector2(251.49295, 407.9208)
 scale = Vector2(0.44, 0.44)
 sprite_frames = SubResource("SpriteFrames_sqt0q")
 autoplay = "default"
@@ -906,9 +1077,24 @@ texture = ExtResource("102_nxvhu")
 [node name="Fondo3" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1086995357]
 modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
 z_index = -3
-position = Vector2(78317, 916.89355)
+position = Vector2(78216, 897)
 scale = Vector2(106.19241, 8.25556)
 texture = ExtResource("102_nxvhu")
+
+[node name="nubes" type="Node2D" parent="Layer/Parallax2D" unique_id=808105828]
+position = Vector2(86674, 1432)
+
+[node name="NubeB" type="Sprite2D" parent="Layer/Parallax2D/nubes" unique_id=1605261770]
+z_index = -1
+position = Vector2(-651.5, -850)
+texture = ExtResource("129_eiwid")
+
+[node name="NubeA" type="Sprite2D" parent="Layer/Parallax2D/nubes" unique_id=1012893161]
+position = Vector2(220.059, -712.459)
+texture = ExtResource("130_s4685")
+
+[node name="animNubes" type="AnimationPlayer" parent="Layer/Parallax2D/nubes" unique_id=1386955823]
+libraries/ = SubResource("AnimationLibrary_hdto8")
 
 [node name="Parallax2D2" type="Parallax2D" parent="Layer" unique_id=1118976570]
 scroll_scale = Vector2(0.2, 0.2)
@@ -1311,9 +1497,8 @@ transition_type = 3
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Timer" type="Timer" parent="Beat30" unique_id=1583563532]
-wait_time = 2.0
+wait_time = 3.0
 one_shot = true
-autostart = true
 
 [node name="Layer" type="Node2D" parent="Beat30" unique_id=1621454208]
 script = ExtResource("101_4kao1")
@@ -1353,7 +1538,7 @@ script = ExtResource("4_b7jmc")
 zoom = 0.85
 
 [node name="Timer" type="Timer" parent="Beat32" unique_id=1019249990]
-wait_time = 2.0
+wait_time = 3.0
 one_shot = true
 autostart = true
 
@@ -1397,7 +1582,7 @@ script = ExtResource("4_b7jmc")
 zoom = 0.85
 
 [node name="Timer" type="Timer" parent="Beat33" unique_id=101957971]
-wait_time = 2.0
+wait_time = 3.0
 one_shot = true
 autostart = true
 
@@ -1442,7 +1627,7 @@ script = ExtResource("4_b7jmc")
 zoom = 0.85
 
 [node name="Timer" type="Timer" parent="Beat34" unique_id=1422041814]
-wait_time = 2.0
+wait_time = 3.0
 one_shot = true
 autostart = true
 
@@ -1486,7 +1671,7 @@ script = ExtResource("4_b7jmc")
 zoom = 0.85
 
 [node name="Timer" type="Timer" parent="Beat35" unique_id=892673372]
-wait_time = 2.0
+wait_time = 3.0
 one_shot = true
 autostart = true
 
@@ -1530,7 +1715,7 @@ script = ExtResource("4_b7jmc")
 zoom = 0.85
 
 [node name="Timer" type="Timer" parent="Beat36" unique_id=1426988094]
-wait_time = 2.0
+wait_time = 300.0
 one_shot = true
 autostart = true
 
@@ -1570,10 +1755,12 @@ horizontal_alignment = 1
 [connection signal="timeout" from="Beat29/Timer" to="Beat29" method="stop"]
 [connection signal="finished" from="Beat30" to="Beat30/Layer" method="hide_layer"]
 [connection signal="started" from="Beat30" to="Layer/Parallax2D/Pájaro/AnimationPlayer" method="play" binds= ["pajaroVolando"]]
+[connection signal="started" from="Beat30" to="Layer/Parallax2D/nubes/animNubes" method="play" binds= ["nubes2"]]
 [connection signal="timeout" from="Beat30/Timer" to="Beat30" method="stop"]
+[connection signal="finished" from="Beat30/Layer/TextBox15" to="Beat30/Timer" method="start"]
 [connection signal="finished" from="Beat32" to="Beat32/Layer" method="hide_layer"]
-[connection signal="started" from="Beat32" to="Beat32/Layer" method="show_layer"]
 [connection signal="started" from="Beat32" to="Layer/Parallax2D/LayerCreditos" method="show_layer"]
+[connection signal="started" from="Beat32" to="Beat32/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat32/Timer" to="Beat32" method="stop"]
 [connection signal="finished" from="Beat33" to="Beat33/Layer" method="hide_layer"]
 [connection signal="started" from="Beat33" to="Beat33/Layer" method="show_layer"]
@@ -1581,8 +1768,8 @@ horizontal_alignment = 1
 [connection signal="finished" from="Beat34" to="Beat34/Layer" method="hide_layer"]
 [connection signal="started" from="Beat34" to="Beat34/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat34/Timer" to="Beat34" method="stop"]
-[connection signal="finished" from="Beat35" to="Beat35/Layer" method="hide_layer"]
 [connection signal="finished" from="Beat35" to="Layer/Parallax2D/LayerCreditos" method="hide_layer"]
+[connection signal="finished" from="Beat35" to="Beat35/Layer" method="hide_layer"]
 [connection signal="started" from="Beat35" to="Beat35/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat35/Timer" to="Beat35" method="stop"]
 [connection signal="started" from="Beat36" to="Beat36/GRACIASPORJUGARLAYER" method="show_layer"]

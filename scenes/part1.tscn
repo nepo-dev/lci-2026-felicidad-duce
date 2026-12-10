@@ -272,7 +272,7 @@ tracks/3/keys = {
 
 [sub_resource type="Animation" id="Animation_d27ea"]
 resource_name = "nubes"
-length = 154.73334
+length = 200.0
 tracks/0/type = "bezier"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -282,7 +282,7 @@ tracks/0/loop_wrap = true
 tracks/0/keys = {
 "handle_modes": PackedInt32Array(2, 0),
 "points": PackedFloat32Array(220.059, -0.25, 0, 0.25, 0, 1567.0591, -16.666668, -224.50003, 0, 0),
-"times": PackedFloat32Array(0, 153.63333)
+"times": PackedFloat32Array(0, 192.26666)
 }
 tracks/1/type = "bezier"
 tracks/1/imported = false
@@ -293,7 +293,7 @@ tracks/1/loop_wrap = true
 tracks/1/keys = {
 "handle_modes": PackedInt32Array(2, 0),
 "points": PackedFloat32Array(-712.459, -0.25, 0, 0.25, 0, -646.459, -16.666668, -11.000001, 0, 0),
-"times": PackedFloat32Array(0, 153.63333)
+"times": PackedFloat32Array(0, 192.26666)
 }
 tracks/2/type = "bezier"
 tracks/2/imported = false
@@ -304,7 +304,7 @@ tracks/2/loop_wrap = true
 tracks/2/keys = {
 "handle_modes": PackedInt32Array(2, 0),
 "points": PackedFloat32Array(-651.5, -0.25, 0, 0.25, 0, 695.5, -16.666668, -224.50002, 0, 0),
-"times": PackedFloat32Array(0, 153.63333)
+"times": PackedFloat32Array(0, 192.26666)
 }
 tracks/3/type = "bezier"
 tracks/3/imported = false
@@ -315,7 +315,7 @@ tracks/3/loop_wrap = true
 tracks/3/keys = {
 "handle_modes": PackedInt32Array(2, 0),
 "points": PackedFloat32Array(-850, -0.25, 0, 0.25, 0, -784, -16.666668, -11.000001, 0, 0),
-"times": PackedFloat32Array(0, 153.63333)
+"times": PackedFloat32Array(0, 192.26666)
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_hsqry"]
