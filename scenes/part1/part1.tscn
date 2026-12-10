@@ -231,7 +231,7 @@
 [ext_resource type="Texture2D" uid="uid://cypmdveip7qxn" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/mano_fondo.png" id="234_pho7g"]
 [ext_resource type="Texture2D" uid="uid://kj3o4tafne5u" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_A.png" id="238_ew6sr"]
 [ext_resource type="Texture2D" uid="uid://cqmq5bb6eljgf" path="res://scenes/part1/08_EscuelaTaller/Sprites/pared_aulataller.png" id="239_xgaed"]
-[ext_resource type="Script" uid="uid://b64sti4ucw6wo" path="res://scenes/part1/load_next_scene.gd" id="240_71q5n"]
+[ext_resource type="Script" uid="uid://b64sti4ucw6wo" path="res://components/framework/load_next_scene.gd" id="240_71q5n"]
 [ext_resource type="Texture2D" uid="uid://bijs83imcgs0w" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_B.png" id="240_xgaed"]
 [ext_resource type="Texture2D" uid="uid://d3gplb7tcg1a2" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_D.png" id="241_prx7i"]
 [ext_resource type="Texture2D" uid="uid://dbs0tfvt8c827" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumnas_taller_C.png" id="242_6p4fq"]
@@ -240,25 +240,6 @@
 [ext_resource type="Texture2D" uid="uid://c8h114k43il7x" path="res://scenes/part1/09_GuerraCivil/Sprites/feli_guerracivil.png" id="245_pou0v"]
 [ext_resource type="Texture2D" uid="uid://dfgahwh0kde78" path="res://scenes/part1/09_GuerraCivil/Sprites/soldados.png" id="246_rbqow"]
 [ext_resource type="PackedScene" uid="uid://byn5kqhax3dvh" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco_pesetas_interaccion.tscn" id="248_ab6pm"]
-
-[sub_resource type="GDScript" id="GDScript_1ly3r"]
-script/source = "@tool
-extends Node
-
-var counter := 1
-
-@export_tool_button(\"rename\")
-var rename := _rename
-
-func _rename() -> void:
-	if not Engine.is_editor_hint():
-		return
-	counter = 1
-	for item in get_parent().get_children():
-		if item is Beat:
-			item.name = \"Beat%d\" % counter
-			counter += 1
-"
 
 [sub_resource type="Animation" id="Animation_c37kj"]
 length = 0.001
@@ -1028,8 +1009,11 @@ animations = [{
 script = ExtResource("1_3euq0")
 metadata/_custom_type_script = "uid://dsq7ol5atjcor"
 
-[node name="Node" type="Node" parent="." unique_id=804594687]
-script = SubResource("GDScript_1ly3r")
+[node name="BeatRenamer" type="Node" parent="." unique_id=804594687]
+
+[node name="LoadNextScene" type="Node2D" parent="." unique_id=1426267058]
+script = ExtResource("240_71q5n")
+next_scene = "uid://clp3rfegrx01"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1206160363]
 position = Vector2(1145, 739)
@@ -1852,11 +1836,8 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="LoadNextScene" type="Node" parent="." unique_id=106989619]
-script = ExtResource("240_71q5n")
-
-[connection signal="close_to_finish" from="." to="LoadNextScene" method="_on_part_1_close_to_finish"]
-[connection signal="finished" from="." to="LoadNextScene" method="_on_part_1_finished"]
+[connection signal="close_to_finish" from="." to="LoadNextScene" method="load_scene"]
+[connection signal="finished" from="." to="LoadNextScene" method="start"]
 [connection signal="finished" from="Beat1" to="Beat1/Layer 1" method="hide_layer"]
 [connection signal="finished" from="Beat1" to="Beat2/Layer 2" method="show_layer"]
 [connection signal="finished" from="Beat1/Layer 1/TextTorreReloj" to="Beat1/Timer" method="start"]
@@ -1879,13 +1860,11 @@ script = ExtResource("240_71q5n")
 [connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]
 [connection signal="timeout" from="Beat10/Timer" to="Beat10" method="stop"]
 [connection signal="finished" from="Beat11" to="Beat11/Layer" method="hide_layer"]
-[connection signal="finished" from="Beat11" to="Beat12/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat11/Timer" to="Beat11" method="stop"]
 [connection signal="finished" from="Beat11/Layer/TextBox" to="Beat11/Timer" method="start"]
 [connection signal="timeout" from="Beat12/Timer" to="Beat12" method="stop"]
 [connection signal="finished" from="Beat12/Layer/TextBox2" to="Beat12/Timer" method="start"]
 [connection signal="finished" from="Beat13" to="Beat13/Layer" method="hide_layer"]
-[connection signal="finished" from="Beat13" to="Beat14/Layer" method="show_layer"]
 [connection signal="timeout" from="Beat13/Timer" to="Beat13" method="stop"]
 [connection signal="finished" from="Beat13/Layer/TextBox3" to="Beat13/Timer" method="start"]
 [connection signal="timeout" from="Beat14/Timer" to="Beat14" method="stop"]
