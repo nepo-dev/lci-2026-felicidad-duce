@@ -13,11 +13,12 @@ signal idle
 @export var brush_texture: Texture2D
 @export var brush_size: int = 35
 
+@export var tutorial_timer: Timer
+
 @export_range(0,10) var time_to_go_idle: float = 4
 
 @onready var _original_color: Color = color
 
-@onready var _last_time_without_input: float = Time.get_ticks_msec()
 
 var _scratch_texture: DrawableTexture2D
 var _brush_material: ShaderMaterial
@@ -30,7 +31,6 @@ var _erased_map: BitMap
 var _last_position := Vector2.ZERO
 
 var _is_active: bool = true
-var _is_idle: bool = false
 
 
 func _ready():
@@ -38,6 +38,8 @@ func _ready():
 
 	_brush_material = ShaderMaterial.new()
 	_brush_material.shader = preload("res://scenes/drawing_minigame/brush.gdshader")
+
+	tutorial_timer.start()
 
 func reset():
 	_is_active = true
@@ -60,12 +62,14 @@ func reset():
 func _input(event):
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT:
+			var was_scratching := _is_scratching
 			_is_scratching = event.pressed
-			if _is_scratching:
-				if _is_idle:
-					_is_idle = false
-					received_input.emit()
-				_last_time_without_input = Time.get_ticks_msec()
+			if not was_scratching and _is_scratching:
+				tutorial_timer.stop()
+				received_input.emit()
+			elif was_scratching and not _is_scratching:
+				tutorial_timer.start()
+
 
 			if _is_scratching:
 				_last_position = get_local_mouse_position()
@@ -127,10 +131,6 @@ func _update_completion(pos: Vector2):
 func _process(_delta: float) -> void:
 	if _is_active:
 		_check_completion()
-		var time_since_input: float = Time.get_ticks_msec() - _last_time_without_input
-		if not _is_idle and time_since_input >= time_to_go_idle * 1000:
-			idle.emit()
-			_is_idle = true
 
 func _check_completion():
 	var current_percentage = float(_erased_map.get_true_bit_count()) / _total_pixels

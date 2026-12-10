@@ -126,7 +126,7 @@ texture = ExtResource("3_10lr7")
 position = Vector2(9, 1)
 texture = ExtResource("4_84nnd")
 
-[node name="DrawingBoard" type="ColorRect" parent="." unique_id=1123352757]
+[node name="DrawingBoard" type="ColorRect" parent="." unique_id=1123352757 node_paths=PackedStringArray("tutorial_timer")]
 material = SubResource("ShaderMaterial_nye1r")
 offset_left = -471.0
 offset_top = -518.0
@@ -136,6 +136,7 @@ color = Color(0.9607843, 0.95686275, 0.92941177, 1)
 script = ExtResource("6_m7gij")
 percentage = 0.6
 brush_texture = ExtResource("7_fstge")
+tutorial_timer = NodePath("../Layer/TutorialTimer")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1581239833]
 
@@ -158,6 +159,10 @@ texture = ExtResource("9_84nnd")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Layer" unique_id=533426587]
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_m7gij")
+
+[node name="TutorialTimer" type="Timer" parent="Layer" unique_id=648026022]
+wait_time = 4.0
+one_shot = true
 
 [connection signal="finished" from="DrawingBoard" to="." method="_on_drawing_finished"]
 [connection signal="idle" from="DrawingBoard" to="." method="_on_drawing_board_idle"]
