@@ -10,11 +10,11 @@ const CHARACTERS_PER_SECOND: float = 50
 @export_multiline() var text: String = "Placeholder":
 	set(value):
 		text = value
+		text_label.text = value
 		if Engine.is_editor_hint():
 			return
 		if not is_node_ready():
 			await ready
-		text_label.text = value
 		_animate_text()
 
 func animate_text() -> void:
