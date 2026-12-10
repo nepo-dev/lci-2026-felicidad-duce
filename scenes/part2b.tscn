@@ -828,10 +828,10 @@ follow_viewport = false
 [node name="Beat21" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
 script = ExtResource("3_8e4dl")
-camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="TextBox6" parent="Beat21" unique_id=1086103240 instance=ExtResource("100_5mo1b")]
@@ -849,9 +849,9 @@ script = ExtResource("4_b7jmc")
 [node name="Beat31" type="Node2D" parent="." unique_id=776209267 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
 script = ExtResource("3_8e4dl")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="TextBox7" parent="Beat31" unique_id=1603631282 instance=ExtResource("100_5mo1b")]
@@ -880,9 +880,9 @@ one_shot = true
 [node name="Beat22" type="Node2D" parent="." unique_id=1380089806 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(61365, 762)
 script = ExtResource("3_8e4dl")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="ParedRadio" type="Sprite2D" parent="Beat22" unique_id=957822000]
@@ -915,10 +915,10 @@ Dos veces por semana entraba en Radio Barcelona y hablaba delante del aparato, s
 [node name="Beat23" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(64298, 762)
 script = ExtResource("3_8e4dl")
-camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="RadioInteraction" parent="Beat23" unique_id=1546639483 instance=ExtResource("107_00dy8")]
@@ -935,9 +935,9 @@ one_shot = true
 z_index = 5
 position = Vector2(66673, 762)
 script = ExtResource("3_8e4dl")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Tren" type="Sprite2D" parent="Beat24" unique_id=1407910644]

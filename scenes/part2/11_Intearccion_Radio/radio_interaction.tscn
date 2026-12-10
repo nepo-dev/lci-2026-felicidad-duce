@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://l4gpkwt3jhbk" path="res://scenes/part2/11_Intearccion_Radio/Sprites/radio.png" id="1_o6mak"]
 [ext_resource type="PackedScene" uid="uid://bbgg4o47vbu3e" path="res://scenes/interactions/hole.tscn" id="2_8bagm"]
 [ext_resource type="Texture2D" uid="uid://bu68omino1gj7" path="res://scenes/part2/11_Intearccion_Radio/Sprites/ondas_radio.png" id="2_b5nfa"]
-[ext_resource type="Texture2D" uid="uid://dmo4tf7id0onn" path="res://scenes/part1/cuadradoBlanco.png" id="3_b5nfa"]
 [ext_resource type="PackedScene" uid="uid://s28tdfn0f3i" path="res://scenes/interactions/key.tscn" id="4_de658"]
+[ext_resource type="Texture2D" uid="uid://vidqbn1artd4" path="res://scenes/part2/11_Intearccion_Radio/Sprites/triangulo interacción.png" id="6_de658"]
 
 [sub_resource type="Animation" id="Animation_o6mak"]
 length = 0.001
@@ -155,8 +155,9 @@ lock_y = true
 limits = Rect2(0, 0, 950, 0)
 
 [node name="Dial" type="Sprite2D" parent="Key" unique_id=311469909]
-modulate = Color(0, 0, 0, 1)
-scale = Vector2(0.12, 0.45)
-texture = ExtResource("3_b5nfa")
+position = Vector2(6.999981, 53.000015)
+rotation = -1.5707964
+scale = Vector2(1.5760134, 1.7648525)
+texture = ExtResource("6_de658")
 
 [connection signal="finished" from="Hole" to="." method="_on_hole_finished"]

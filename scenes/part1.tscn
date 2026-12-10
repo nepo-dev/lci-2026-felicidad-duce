@@ -212,7 +212,6 @@
 [ext_resource type="Script" uid="uid://c4itkq77nxtn0" path="res://scenes/part1/cuadro.gd" id="210_rhjyd"]
 [ext_resource type="Texture2D" uid="uid://chhxs3f6isei7" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/pared_marcos.png" id="211_ywavp"]
 [ext_resource type="Texture2D" uid="uid://cajg4uf5dk30c" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/personajes_escuela_monjas.png" id="212_lu2hc"]
-[ext_resource type="Texture2D" uid="uid://bb0esg7ykftpj" path="res://scenes/part1/02_trabajoCasaMonjas/placeholders/pelota.png" id="213_s1rov"]
 [ext_resource type="Texture2D" uid="uid://hop62tmcoia2" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/jardin_prohibido.png" id="214_55g1v"]
 [ext_resource type="Texture2D" uid="uid://c2oruy0jkj257" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/alumnas_monjas.png" id="215_lyg45"]
 [ext_resource type="Texture2D" uid="uid://deqnbemc8lb56" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/fondo_aula_pintura.png" id="216_duixs"]
@@ -1096,9 +1095,9 @@ autoplay = "arbusto"
 z_index = 15
 position = Vector2(105, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 duration = 0.0
 zoom_out = 1.0
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Layer 1" type="Node2D" parent="Beat1" unique_id=481993117]
@@ -1134,9 +1133,9 @@ one_shot = true
 z_index = 15
 position = Vector2(107, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 duration = 1.0
 zoom_out = 1.0
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Layer 2" type="Node2D" parent="Beat2" unique_id=1264145354]
@@ -1189,9 +1188,9 @@ one_shot = true
 z_index = 15
 position = Vector2(3261, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Cuadro" type="AnimatedSprite2D" parent="Beat3" unique_id=616681379]
@@ -1233,10 +1232,10 @@ one_shot = true
 z_index = 15
 position = Vector2(6293, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjas" type="Node2D" parent="Beat4" unique_id=1505098089]
@@ -1256,11 +1255,6 @@ offset_bottom = 729.0
 text = "A los 4 años fui acogida como estudiante en la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela de monjas de la Presentación.[/font][/color]"
 metadata/_edit_use_anchors_ = true
 
-[node name="Pelota" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1233734635]
-position = Vector2(7821, 1029)
-scale = Vector2(4, 4)
-texture = ExtResource("213_s1rov")
-
 [node name="CameraGuide" type="Node2D" parent="Beat4" unique_id=188433583]
 position = Vector2(1095, 752)
 script = ExtResource("53_7l036")
@@ -1270,10 +1264,10 @@ metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 z_index = 25
 position = Vector2(7389, 755)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 duration = 0.1
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjasText2" parent="Beat5" unique_id=717508414 instance=ExtResource("38_ef2xy")]
@@ -1296,9 +1290,9 @@ one_shot = true
 z_index = 15
 position = Vector2(8639, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="JardinProhibido" type="Sprite2D" parent="Beat6" unique_id=859389563]
@@ -1338,9 +1332,9 @@ one_shot = true
 z_index = 15
 position = Vector2(11738, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjas2" type="Node" parent="Beat7" unique_id=334927508]
@@ -1395,10 +1389,10 @@ one_shot = true
 z_index = 15
 position = Vector2(14105, 0)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Dibujar" parent="Beat8" unique_id=1154869635 instance=ExtResource("220_c0yke")]
@@ -1414,9 +1408,9 @@ metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 [node name="Beat9" type="Node2D" parent="." unique_id=1137420932 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(17321, 762)
 script = ExtResource("37_7ldtj")
-camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
+camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Farigola" type="Node2D" parent="Beat9" unique_id=230822056]
@@ -1454,10 +1448,8 @@ script = ExtResource("53_7l036")
 [connection signal="finished" from="Beat1" to="Beat1/Layer 1" method="hide_layer"]
 [connection signal="finished" from="Beat1/Layer 1/TextTorreReloj" to="Beat1/Timer" method="start"]
 [connection signal="timeout" from="Beat1/Timer" to="Beat1" method="stop"]
-[connection signal="started" from="Beat2" to="Beat2/Layer 2" method="show_layer"]
 [connection signal="finished" from="Beat2/Layer 2/Parallax2D2/TextTorreReloj2" to="Beat2/Timer" method="start"]
 [connection signal="timeout" from="Beat2/Timer" to="Beat2" method="stop"]
-[connection signal="started" from="Beat3" to="Beat3/Cuadro" method="play"]
 [connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
 [connection signal="finished" from="Beat3/ParedCuadros/ParedCuadrosText" to="Beat3/Timer" method="start"]
 [connection signal="timeout" from="Beat3/Timer" to="Beat3" method="stop"]
