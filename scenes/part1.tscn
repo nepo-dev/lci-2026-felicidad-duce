@@ -37,6 +37,7 @@
 [ext_resource type="Texture2D" uid="uid://cx6hlrmetvk1v" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0023.png" id="35_pprrb"]
 [ext_resource type="Texture2D" uid="uid://dli0q7fhgi880" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0024.png" id="36_0fqox"]
 [ext_resource type="Script" uid="uid://ch0m0yimte0qe" path="res://components/framework/beat/beat.gd" id="37_7ldtj"]
+[ext_resource type="Texture2D" uid="uid://dyi5ile241a8m" path="res://titulo FD.png" id="38_126l3"]
 [ext_resource type="PackedScene" uid="uid://gfrxcsbjyhwf" path="res://components/text_box/text_box.tscn" id="38_ef2xy"]
 [ext_resource type="Texture2D" uid="uid://b1dgagb5rrq10" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0001.png" id="39_slilr"]
 [ext_resource type="Texture2D" uid="uid://bc4gmypd8jax0" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0002.png" id="40_8mmmn"]
@@ -1091,18 +1092,48 @@ sprite_frames = SubResource("SpriteFrames_ccrme")
 animation = &"arbusto"
 autoplay = "arbusto"
 
+[node name="Beat10" type="Node2D" parent="." unique_id=1837733611 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(105, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+duration = 0.0
+zoom_out = 1.0
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Layer 1" type="Node2D" parent="Beat10" unique_id=1417729387]
+position = Vector2(950, 636)
+script = ExtResource("3_kh4tt")
+transition_time = 0.8
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TituloFd" type="Sprite2D" parent="Beat10/Layer 1" unique_id=1438999600]
+z_index = 11
+position = Vector2(251, 145)
+texture = ExtResource("38_126l3")
+
+[node name="CameraGuide" type="Node2D" parent="Beat10" unique_id=264360634]
+position = Vector2(1037, 735)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Timer" type="Timer" parent="Beat10" unique_id=85197985]
+one_shot = true
+autostart = true
+
 [node name="Beat1" type="Node2D" parent="." unique_id=1458654632 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
 position = Vector2(105, 0)
 script = ExtResource("37_7ldtj")
-duration = 0.0
-zoom_out = 1.0
 camera_guide = NodePath("CameraGuide")
+duration = 0.5
+zoom_out = 1.0
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Layer 1" type="Node2D" parent="Beat1" unique_id=481993117]
 position = Vector2(950, 636)
 script = ExtResource("3_kh4tt")
+visible_at_start = false
 transition_time = 0.8
 metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 
@@ -1133,9 +1164,9 @@ one_shot = true
 z_index = 15
 position = Vector2(107, 0)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 duration = 1.0
 zoom_out = 1.0
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Layer 2" type="Node2D" parent="Beat2" unique_id=1264145354]
@@ -1188,9 +1219,9 @@ one_shot = true
 z_index = 15
 position = Vector2(3261, 0)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Cuadro" type="AnimatedSprite2D" parent="Beat3" unique_id=616681379]
@@ -1232,10 +1263,10 @@ one_shot = true
 z_index = 15
 position = Vector2(6293, 0)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjas" type="Node2D" parent="Beat4" unique_id=1505098089]
@@ -1264,10 +1295,10 @@ metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 z_index = 25
 position = Vector2(7389, 755)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 duration = 0.1
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjasText2" parent="Beat5" unique_id=717508414 instance=ExtResource("38_ef2xy")]
@@ -1290,9 +1321,9 @@ one_shot = true
 z_index = 15
 position = Vector2(8639, 0)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="JardinProhibido" type="Sprite2D" parent="Beat6" unique_id=859389563]
@@ -1332,9 +1363,9 @@ one_shot = true
 z_index = 15
 position = Vector2(11738, 0)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="EscuelaMonjas2" type="Node" parent="Beat7" unique_id=334927508]
@@ -1389,10 +1420,10 @@ one_shot = true
 z_index = 15
 position = Vector2(14105, 0)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Dibujar" parent="Beat8" unique_id=1154869635 instance=ExtResource("220_c0yke")]
@@ -1408,9 +1439,9 @@ metadata/_custom_type_script = "uid://vujrcsq3ycfk"
 [node name="Beat9" type="Node2D" parent="." unique_id=1137420932 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(17321, 762)
 script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Farigola" type="Node2D" parent="Beat9" unique_id=230822056]
@@ -1445,9 +1476,13 @@ script = ExtResource("53_7l036")
 
 [connection signal="close_to_finish" from="." to="LoadNextScene" method="load_scene"]
 [connection signal="finished" from="." to="LoadNextScene" method="start"]
+[connection signal="finished" from="Beat10" to="Beat10/Layer 1" method="hide_layer"]
+[connection signal="timeout" from="Beat10/Timer" to="Beat10" method="stop"]
 [connection signal="finished" from="Beat1" to="Beat1/Layer 1" method="hide_layer"]
+[connection signal="started" from="Beat1" to="Beat1/Layer 1" method="show_layer"]
 [connection signal="finished" from="Beat1/Layer 1/TextTorreReloj" to="Beat1/Timer" method="start"]
 [connection signal="timeout" from="Beat1/Timer" to="Beat1" method="stop"]
+[connection signal="started" from="Beat2" to="Beat2/Layer 2" method="show_layer"]
 [connection signal="finished" from="Beat2/Layer 2/Parallax2D2/TextTorreReloj2" to="Beat2/Timer" method="start"]
 [connection signal="timeout" from="Beat2/Timer" to="Beat2" method="stop"]
 [connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
