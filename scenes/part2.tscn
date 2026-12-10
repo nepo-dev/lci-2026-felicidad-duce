@@ -460,14 +460,16 @@ sprite_frames = SubResource("SpriteFrames_ss8b2")
 [node name="TextBox5" parent="Beat20" unique_id=1368676445 instance=ExtResource("37_crtjq")]
 offset_left = -900.0
 offset_top = -568.0
-offset_right = -409.0
+offset_right = -346.0
 offset_bottom = 442.0
-text = "Era la primera vez que hacía ropa de hombre. Preparé una escala de medidas para hacer el trabajo más deprisa.
+text = "Era la primera vez que hacía ropa
+de hombre.
+
+Preparé una escala de medidas para hacer el trabajo más deprisa.
 
 Al acabar la guerra, tuvimos que volver a empezar.
 
 No  quedó nada."
-metadata/_edit_use_anchors_ = true
 
 [node name="Layer" type="Node2D" parent="." unique_id=601783291]
 script = ExtResource("2_wagys")
@@ -520,5 +522,5 @@ follow_viewport = false
 [connection signal="ready" from="." to="LoadNextScene" method="load_scene"]
 [connection signal="timeout" from="Beat20/Timer" to="Beat20" method="stop"]
 [connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa" method="hide"]
-[connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="show"]
 [connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="play"]
+[connection signal="animation_finished" from="Beat20/FelicidadDuceRopa" to="Beat20/FelicidadDuceRopa2" method="show"]
