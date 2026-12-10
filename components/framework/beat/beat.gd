@@ -48,12 +48,13 @@ func _get_camera_guide_or_null():
 	return null
 
 func center_camera() -> void:
-	var cam := get_viewport().get_camera_2d()
+	var cam := Camera
 	if cam == null:
 		push_error("Tried to center camera when on camera is visible. Are you trying to center the camera on the first frame?")
 		return
 
 	if is_equal_approx(duration, 0):
+		cam.global_position = camera_guide.global_position
 		_on_transition_finished()
 		return
 

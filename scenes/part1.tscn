@@ -1,0 +1,1473 @@
+[gd_scene format=3 uid="uid://med1uxn6fwdw"]
+
+[ext_resource type="Script" uid="uid://dsq7ol5atjcor" path="res://components/framework/sequence/sequence.gd" id="1_126l3"]
+[ext_resource type="Script" uid="uid://b64sti4ucw6wo" path="res://components/framework/load_next_scene.gd" id="2_xdro0"]
+[ext_resource type="Script" uid="uid://b5yui4s13ipdq" path="res://components/framework/layer/layer.gd" id="3_kh4tt"]
+[ext_resource type="Texture2D" uid="uid://dmo4tf7id0onn" path="res://scenes/part1/cuadradoBlanco.png" id="4_48sqg"]
+[ext_resource type="Texture2D" uid="uid://b6pcylnue25u5" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/pared_escuela_monjas.png" id="5_n0q5t"]
+[ext_resource type="Texture2D" uid="uid://cfdgj0s2qc0tb" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/nube_B.png" id="6_716pc"]
+[ext_resource type="Texture2D" uid="uid://c3tdcfbe6agu7" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/nube_A.png" id="7_pxuqp"]
+[ext_resource type="Texture2D" uid="uid://bd6ak488v6ebo" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/casas fondo.png" id="8_wmqkm"]
+[ext_resource type="Texture2D" uid="uid://b4kqiq4np5ej3" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/casa_principal.png" id="9_0gsgf"]
+[ext_resource type="Texture2D" uid="uid://cc6trl57iwpya" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/torre_reloj.png" id="10_coulh"]
+[ext_resource type="Texture2D" uid="uid://dupobbqykakjq" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/aguja_reloj_A.png" id="11_eoc40"]
+[ext_resource type="Texture2D" uid="uid://xfjd2s3k277k" path="res://scenes/part1/01_nacimiento/01_torreReloj/sprites_finales/aguja_reloj_B.png" id="12_ixl54"]
+[ext_resource type="Texture2D" uid="uid://de7l3pkt0tlpc" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0001.png" id="13_f5mtx"]
+[ext_resource type="Texture2D" uid="uid://cnl6ippnhay5a" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0002.png" id="14_eschj"]
+[ext_resource type="Texture2D" uid="uid://dof54e030iqfk" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0003.png" id="15_toinf"]
+[ext_resource type="Texture2D" uid="uid://blftdrx4g6kc8" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0004.png" id="16_a3kac"]
+[ext_resource type="Texture2D" uid="uid://bj1c4n5k1riij" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0005.png" id="17_6suqc"]
+[ext_resource type="Texture2D" uid="uid://bhsv70xrxuirm" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0006.png" id="18_lyk54"]
+[ext_resource type="Texture2D" uid="uid://c36bjc355w82k" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0007.png" id="19_vxshc"]
+[ext_resource type="Texture2D" uid="uid://c8eaq4qt5m0wg" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0008.png" id="20_41did"]
+[ext_resource type="Texture2D" uid="uid://b2gu2t2oa8hqr" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0009.png" id="21_kyqpy"]
+[ext_resource type="Texture2D" uid="uid://b1okfdh07f04x" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0010.png" id="22_xs7ir"]
+[ext_resource type="Texture2D" uid="uid://5lx5ee7l57vx" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0011.png" id="23_o17n5"]
+[ext_resource type="Texture2D" uid="uid://dkl7j2ekqtn3y" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0012.png" id="24_so554"]
+[ext_resource type="Texture2D" uid="uid://djxi0l6fgnuop" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0013.png" id="25_j70fn"]
+[ext_resource type="Texture2D" uid="uid://ojgx01nnu24o" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0014.png" id="26_trvys"]
+[ext_resource type="Texture2D" uid="uid://b04t1mb6ruxvu" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0015.png" id="27_t82h8"]
+[ext_resource type="Texture2D" uid="uid://cxs4jcad8b5rb" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0016.png" id="28_ctagp"]
+[ext_resource type="Texture2D" uid="uid://4lkreguamkh7" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0017.png" id="29_5ta5e"]
+[ext_resource type="Texture2D" uid="uid://dkrtr6nuobtx2" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0018.png" id="30_3oh8s"]
+[ext_resource type="Texture2D" uid="uid://hjph2ka1jdp4" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0019.png" id="31_f8nbd"]
+[ext_resource type="Texture2D" uid="uid://cdgva31uro5ov" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0020.png" id="32_wbixl"]
+[ext_resource type="Texture2D" uid="uid://c7li3nm3e3sgg" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0021.png" id="33_qmshb"]
+[ext_resource type="Texture2D" uid="uid://crkhx7byxwtej" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0022.png" id="34_uvfnh"]
+[ext_resource type="Texture2D" uid="uid://cx6hlrmetvk1v" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0023.png" id="35_pprrb"]
+[ext_resource type="Texture2D" uid="uid://dli0q7fhgi880" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/arbusto/Anim_Arbusto0024.png" id="36_0fqox"]
+[ext_resource type="Script" uid="uid://ch0m0yimte0qe" path="res://components/framework/beat/beat.gd" id="37_7ldtj"]
+[ext_resource type="PackedScene" uid="uid://gfrxcsbjyhwf" path="res://components/text_box/text_box.tscn" id="38_ef2xy"]
+[ext_resource type="Texture2D" uid="uid://b1dgagb5rrq10" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0001.png" id="39_slilr"]
+[ext_resource type="Texture2D" uid="uid://bc4gmypd8jax0" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0002.png" id="40_8mmmn"]
+[ext_resource type="Texture2D" uid="uid://diw011rl88y13" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0003.png" id="41_5lnaj"]
+[ext_resource type="Texture2D" uid="uid://dv8q7f2fmnel3" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0004.png" id="42_tvnv5"]
+[ext_resource type="Texture2D" uid="uid://ibxyiidav481" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0005.png" id="43_m7lmc"]
+[ext_resource type="Texture2D" uid="uid://cbj25iptk4rta" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0006.png" id="44_0xjal"]
+[ext_resource type="Texture2D" uid="uid://baariba45g4h2" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0007.png" id="45_0a4xm"]
+[ext_resource type="Texture2D" uid="uid://cibuoya1iy2bh" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0008.png" id="46_fg484"]
+[ext_resource type="Texture2D" uid="uid://b7oi41vic3q46" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0009.png" id="47_o2f7h"]
+[ext_resource type="Texture2D" uid="uid://c0e868tvqjknu" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0010.png" id="48_4htud"]
+[ext_resource type="Texture2D" uid="uid://catoe2d6uhff6" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0011.png" id="49_g72kt"]
+[ext_resource type="Texture2D" uid="uid://brripsoutdboq" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0012.png" id="50_yn1jh"]
+[ext_resource type="Texture2D" uid="uid://bhy3w1a8uo077" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0013.png" id="51_gxb3w"]
+[ext_resource type="Texture2D" uid="uid://0kt8fttbhmi" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/bocadillo/Anim_Bocadillo0014.png" id="52_e884m"]
+[ext_resource type="Script" uid="uid://vujrcsq3ycfk" path="res://components/framework/camera_guide/camera_guide.gd" id="53_7l036"]
+[ext_resource type="Texture2D" uid="uid://cg6iqi6bjyjy5" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0001.png" id="54_syg4t"]
+[ext_resource type="Texture2D" uid="uid://c4xljga8wh3u5" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0002.png" id="55_m7bu0"]
+[ext_resource type="Texture2D" uid="uid://brymo4jjit31q" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0003.png" id="56_2vko0"]
+[ext_resource type="Texture2D" uid="uid://bbv3477bkuqv4" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0004.png" id="57_cyfxi"]
+[ext_resource type="Texture2D" uid="uid://d2rujbglbrgip" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0005.png" id="58_h00uv"]
+[ext_resource type="Texture2D" uid="uid://cuo1jyvgqp24r" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0006.png" id="59_m0tv1"]
+[ext_resource type="Texture2D" uid="uid://dbhul5x2ukye8" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0007.png" id="60_k3mvs"]
+[ext_resource type="Texture2D" uid="uid://djjnttj2rlltm" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0008.png" id="61_wftig"]
+[ext_resource type="Texture2D" uid="uid://c72s4osce2hvg" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0009.png" id="62_mvkie"]
+[ext_resource type="Texture2D" uid="uid://cersyxtl63d62" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0010.png" id="63_671dw"]
+[ext_resource type="Texture2D" uid="uid://citiq7ruhoxbl" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0011.png" id="64_jify8"]
+[ext_resource type="Texture2D" uid="uid://cmon0l5edrqiy" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0012.png" id="65_qlkrn"]
+[ext_resource type="Texture2D" uid="uid://cy582vf6w8nk" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0013.png" id="66_h6vx1"]
+[ext_resource type="Texture2D" uid="uid://cnnfis6v0kpcf" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0014.png" id="67_uqeeg"]
+[ext_resource type="Texture2D" uid="uid://bhdr23pc0lapq" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0015.png" id="68_2nvvr"]
+[ext_resource type="Texture2D" uid="uid://dewth3kfqjv81" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0016.png" id="69_sp0vl"]
+[ext_resource type="Texture2D" uid="uid://ck8xya1v5hni1" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0017.png" id="70_ba6ht"]
+[ext_resource type="Texture2D" uid="uid://c2y6pfavosl05" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0018.png" id="71_5olis"]
+[ext_resource type="Texture2D" uid="uid://cdn4wr51tq0d1" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0019.png" id="72_wmcpe"]
+[ext_resource type="Texture2D" uid="uid://b2adgregrg18o" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0020.png" id="73_cpcxj"]
+[ext_resource type="Texture2D" uid="uid://b4ryeng2ggei5" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0021.png" id="74_yip33"]
+[ext_resource type="Texture2D" uid="uid://cq1j10t2112b" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0022.png" id="75_i64af"]
+[ext_resource type="Texture2D" uid="uid://oj4r5u2fyse" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0023.png" id="76_xxwuw"]
+[ext_resource type="Texture2D" uid="uid://bnp0c5oq3uyjm" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0024.png" id="77_84ejw"]
+[ext_resource type="Texture2D" uid="uid://dujm5nnal5an7" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0025.png" id="78_xrrty"]
+[ext_resource type="Texture2D" uid="uid://cxnk7m2k06a3y" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0026.png" id="79_wvp2e"]
+[ext_resource type="Texture2D" uid="uid://nvlgdnufocvk" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0027.png" id="80_55hnc"]
+[ext_resource type="Texture2D" uid="uid://bx7ke5tpxmidi" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0028.png" id="81_8f5w7"]
+[ext_resource type="Texture2D" uid="uid://bjvkl58f6wkcr" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0029.png" id="82_fu4o1"]
+[ext_resource type="Texture2D" uid="uid://b18b7pv70a6gj" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0030.png" id="83_4jdux"]
+[ext_resource type="Texture2D" uid="uid://manac23ctor4" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0031.png" id="84_hmyly"]
+[ext_resource type="Texture2D" uid="uid://by8ud4rugrhky" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0032.png" id="85_1nut7"]
+[ext_resource type="Texture2D" uid="uid://dnegkng15cf0n" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0033.png" id="86_fb6ng"]
+[ext_resource type="Texture2D" uid="uid://buuw1b2j8c24n" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0034.png" id="87_8phih"]
+[ext_resource type="Texture2D" uid="uid://ctl7dkpchbycd" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0035.png" id="88_l2ftd"]
+[ext_resource type="Texture2D" uid="uid://cxslgirh4cwlr" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0036.png" id="89_3m53g"]
+[ext_resource type="Texture2D" uid="uid://5dfr4a5clh11" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0037.png" id="90_nw246"]
+[ext_resource type="Texture2D" uid="uid://cupb8bpjrfxbj" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0038.png" id="91_8nupo"]
+[ext_resource type="Texture2D" uid="uid://dbyqo1boi2i6u" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0039.png" id="92_bdwrc"]
+[ext_resource type="Texture2D" uid="uid://dvtypwiqusxyt" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0040.png" id="93_8tpeu"]
+[ext_resource type="Texture2D" uid="uid://d0r2lc2ddvg25" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0041.png" id="94_hdxp7"]
+[ext_resource type="Texture2D" uid="uid://uo7glitfq56a" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/madre/Anim_Retrato_Madre0042.png" id="95_gdale"]
+[ext_resource type="Texture2D" uid="uid://cpy8gajfvta0s" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0001.png" id="96_j3fmh"]
+[ext_resource type="Texture2D" uid="uid://cu36p3nodpc6x" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0002.png" id="97_21svt"]
+[ext_resource type="Texture2D" uid="uid://bryumcw6oyf0i" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0003.png" id="98_vclm5"]
+[ext_resource type="Texture2D" uid="uid://b0i2ntm16d54s" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0004.png" id="99_mri7h"]
+[ext_resource type="Texture2D" uid="uid://jkx2hmal3lnv" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0005.png" id="100_27s20"]
+[ext_resource type="Texture2D" uid="uid://3bkwycpoyd13" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0006.png" id="101_avbdn"]
+[ext_resource type="Texture2D" uid="uid://bpmdi52r2mrsd" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0007.png" id="102_66cr1"]
+[ext_resource type="Texture2D" uid="uid://x5bvl41pti66" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0008.png" id="103_gfi53"]
+[ext_resource type="Texture2D" uid="uid://dcq0n0g3xkm3o" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0009.png" id="104_bxajx"]
+[ext_resource type="Texture2D" uid="uid://csbhuqkd76l5k" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0010.png" id="105_kba6v"]
+[ext_resource type="Texture2D" uid="uid://cigvhvigkx6r2" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0011.png" id="106_5w88k"]
+[ext_resource type="Texture2D" uid="uid://dn2e1tpj8ansy" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0012.png" id="107_66n0n"]
+[ext_resource type="Texture2D" uid="uid://bxdm2k8l4n33r" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0013.png" id="108_5dfkn"]
+[ext_resource type="Texture2D" uid="uid://dvndv5q6gjcae" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0014.png" id="109_l0boi"]
+[ext_resource type="Texture2D" uid="uid://cj2c5owsa7jxo" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0015.png" id="110_yxmyu"]
+[ext_resource type="Texture2D" uid="uid://qp8u421kigmb" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0016.png" id="111_tivp0"]
+[ext_resource type="Texture2D" uid="uid://y17fon2d8jjg" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0017.png" id="112_aojxq"]
+[ext_resource type="Texture2D" uid="uid://c31k5ena38loj" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0018.png" id="113_nabqg"]
+[ext_resource type="Texture2D" uid="uid://bj4yxi4mb2a68" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0019.png" id="114_noyjn"]
+[ext_resource type="Texture2D" uid="uid://dqu36er4iwjdc" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0020.png" id="115_h6atg"]
+[ext_resource type="Texture2D" uid="uid://b6rtge61ha58c" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0021.png" id="116_fmbii"]
+[ext_resource type="Texture2D" uid="uid://yqf6u72w4qja" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0022.png" id="117_3jc2n"]
+[ext_resource type="Texture2D" uid="uid://dt51840cgcyyw" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0023.png" id="118_r14pp"]
+[ext_resource type="Texture2D" uid="uid://bpjfo6lic2y4s" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0024.png" id="119_selca"]
+[ext_resource type="Texture2D" uid="uid://dkjm54irrn3vj" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0025.png" id="120_7mnf5"]
+[ext_resource type="Texture2D" uid="uid://cgtvhgf2k8v6l" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0026.png" id="121_oe07w"]
+[ext_resource type="Texture2D" uid="uid://b257ivta4x85n" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0027.png" id="122_edf15"]
+[ext_resource type="Texture2D" uid="uid://cgqm3v3egtj2p" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0028.png" id="123_st3ch"]
+[ext_resource type="Texture2D" uid="uid://2jmqrucp7wra" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0029.png" id="124_5p2lc"]
+[ext_resource type="Texture2D" uid="uid://bstmab2g54vh4" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0030.png" id="125_q347u"]
+[ext_resource type="Texture2D" uid="uid://411aenb0hn6g" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0031.png" id="126_swm44"]
+[ext_resource type="Texture2D" uid="uid://dwwtwmkjkux4x" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0032.png" id="127_ykooe"]
+[ext_resource type="Texture2D" uid="uid://claq2enmpu6pi" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0033.png" id="128_7jqiw"]
+[ext_resource type="Texture2D" uid="uid://dnt0cedbnkmqu" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0034.png" id="129_phtow"]
+[ext_resource type="Texture2D" uid="uid://xebljh046a4t" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0035.png" id="130_poc82"]
+[ext_resource type="Texture2D" uid="uid://bfohhcip36aye" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0036.png" id="131_pmt0y"]
+[ext_resource type="Texture2D" uid="uid://xq1caqi45rob" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0037.png" id="132_ck0a6"]
+[ext_resource type="Texture2D" uid="uid://dsddgxri5tic6" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0038.png" id="133_f237u"]
+[ext_resource type="Texture2D" uid="uid://ct5fttkxemw77" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0039.png" id="134_k1r0h"]
+[ext_resource type="Texture2D" uid="uid://xa37b2qdjtjp" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0040.png" id="135_alik3"]
+[ext_resource type="Texture2D" uid="uid://c1m3ie6gmicph" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0041.png" id="136_ddcmp"]
+[ext_resource type="Texture2D" uid="uid://duhbmdh5l0b2f" path="res://scenes/part1/01_nacimiento/01_torreReloj/animations/retratos/padre/Anim_Retrato_Padre0042.png" id="137_t0p8k"]
+[ext_resource type="Texture2D" uid="uid://dbushpthxu7jj" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0001.png" id="138_va8v2"]
+[ext_resource type="Texture2D" uid="uid://dutvjlimcnn2" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0002.png" id="139_u25dp"]
+[ext_resource type="Texture2D" uid="uid://crh3fcyv0bdcj" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0003.png" id="140_07u67"]
+[ext_resource type="Texture2D" uid="uid://bkio0mrl4thh8" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0004.png" id="141_ibqup"]
+[ext_resource type="Texture2D" uid="uid://ehjt482d6iid" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0005.png" id="142_eyn73"]
+[ext_resource type="Texture2D" uid="uid://drxkcc3spmagq" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0006.png" id="143_cibxp"]
+[ext_resource type="Texture2D" uid="uid://buso2y25ua2vp" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0007.png" id="144_i5aap"]
+[ext_resource type="Texture2D" uid="uid://br8dtt8h0dwu5" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0008.png" id="145_sotd2"]
+[ext_resource type="Texture2D" uid="uid://b0h3yk6iuuyfm" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0009.png" id="146_p6xu7"]
+[ext_resource type="Texture2D" uid="uid://d2h412vi24s30" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0010.png" id="147_oll8g"]
+[ext_resource type="Texture2D" uid="uid://c5xnjvy5rl60d" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0011.png" id="148_yyxbh"]
+[ext_resource type="Texture2D" uid="uid://cxi55dk42nf3y" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0012.png" id="149_0vnr7"]
+[ext_resource type="Texture2D" uid="uid://d1xpj5nwnq8ab" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0013.png" id="150_401fd"]
+[ext_resource type="Texture2D" uid="uid://duo3jslth7fjp" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0014.png" id="151_sqnol"]
+[ext_resource type="Texture2D" uid="uid://drayxokppcdsl" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0015.png" id="152_gjvfn"]
+[ext_resource type="Texture2D" uid="uid://c6bbf42moyq14" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0016.png" id="153_4u7nh"]
+[ext_resource type="Texture2D" uid="uid://d3w083sfq3prn" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0017.png" id="154_q1pb2"]
+[ext_resource type="Texture2D" uid="uid://bnyj5y61xwkut" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0018.png" id="155_m68ow"]
+[ext_resource type="Texture2D" uid="uid://cowkpmxig5qhh" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0019.png" id="156_u1h41"]
+[ext_resource type="Texture2D" uid="uid://bcfh4r6j06t51" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0020.png" id="157_053py"]
+[ext_resource type="Texture2D" uid="uid://ccfn5kq53lt4w" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0021.png" id="158_1sosr"]
+[ext_resource type="Texture2D" uid="uid://dqwutvdle7l1q" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0022.png" id="159_gp3fm"]
+[ext_resource type="Texture2D" uid="uid://dksb63lgbxwj4" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0023.png" id="160_2hbri"]
+[ext_resource type="Texture2D" uid="uid://b2wsh6cthh8os" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0024.png" id="161_mipyf"]
+[ext_resource type="Texture2D" uid="uid://t5vgunqi7l4o" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0025.png" id="162_4pxit"]
+[ext_resource type="Texture2D" uid="uid://buir4ua0meoyn" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0026.png" id="163_fp0se"]
+[ext_resource type="Texture2D" uid="uid://byujclawq0jg6" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0027.png" id="164_eeq48"]
+[ext_resource type="Texture2D" uid="uid://rq5dimv5itm5" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0028.png" id="165_ejm4i"]
+[ext_resource type="Texture2D" uid="uid://wvn2q5p3avcc" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0029.png" id="166_lwcsx"]
+[ext_resource type="Texture2D" uid="uid://x6r82we41kxf" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0030.png" id="167_k6fj4"]
+[ext_resource type="Texture2D" uid="uid://c6j66q8jccyun" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0031.png" id="168_g8na2"]
+[ext_resource type="Texture2D" uid="uid://dtxw0tsaceitg" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0032.png" id="169_pqrf4"]
+[ext_resource type="Texture2D" uid="uid://llsd5w3lfmjb" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0033.png" id="170_nfnab"]
+[ext_resource type="Texture2D" uid="uid://khjgn7736gyr" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0034.png" id="171_ydfo2"]
+[ext_resource type="Texture2D" uid="uid://bctv8prmpgfrw" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0035.png" id="172_gr8v0"]
+[ext_resource type="Texture2D" uid="uid://chi5iq1f3u4pe" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0036.png" id="173_nd2vi"]
+[ext_resource type="Texture2D" uid="uid://u8yt0wqt4c3p" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0037.png" id="174_n0p6l"]
+[ext_resource type="Texture2D" uid="uid://c6nuc6e7sw50t" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0038.png" id="175_pm4y1"]
+[ext_resource type="Texture2D" uid="uid://1f7sk682ogab" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0039.png" id="176_610w3"]
+[ext_resource type="Texture2D" uid="uid://c0ewt8p2ld0st" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0040.png" id="177_krm8h"]
+[ext_resource type="Texture2D" uid="uid://c8cosgn5vgdyv" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0041.png" id="178_iye4v"]
+[ext_resource type="Texture2D" uid="uid://eqis54uy6cvy" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0042.png" id="179_12ie5"]
+[ext_resource type="Texture2D" uid="uid://dhjf6k7d7t1g3" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0043.png" id="180_v17w6"]
+[ext_resource type="Texture2D" uid="uid://rw3pgqpj1sk6" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0044.png" id="181_r588y"]
+[ext_resource type="Texture2D" uid="uid://diwlt6punldmq" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0045.png" id="182_3jdnu"]
+[ext_resource type="Texture2D" uid="uid://yn46g8yu08ef" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0046.png" id="183_5xdxs"]
+[ext_resource type="Texture2D" uid="uid://c5yfr2tuouqqg" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0047.png" id="184_8dq4n"]
+[ext_resource type="Texture2D" uid="uid://cfcwhah332vhe" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0048.png" id="185_dpvc4"]
+[ext_resource type="Texture2D" uid="uid://dvc1g6gxgklgp" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0049.png" id="186_gqr1c"]
+[ext_resource type="Texture2D" uid="uid://c5hgwyycq1df1" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0050.png" id="187_2wnwl"]
+[ext_resource type="Texture2D" uid="uid://djcnhi72paxhr" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0051.png" id="188_b1x5s"]
+[ext_resource type="Texture2D" uid="uid://4oud0ddu7g5p" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0052.png" id="189_ip2gv"]
+[ext_resource type="Texture2D" uid="uid://bpibdjsjpc0lp" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0053.png" id="190_shv1i"]
+[ext_resource type="Texture2D" uid="uid://b7wsxqghnvt0l" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0054.png" id="191_26csg"]
+[ext_resource type="Texture2D" uid="uid://cjauoj2h1uctu" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0055.png" id="192_ai65l"]
+[ext_resource type="Texture2D" uid="uid://bssn5mw78hlr1" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0056.png" id="193_gqcco"]
+[ext_resource type="Texture2D" uid="uid://ct6h8acql8vjc" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0057.png" id="194_j1dds"]
+[ext_resource type="Texture2D" uid="uid://dwndno814t1xa" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0058.png" id="195_edr3l"]
+[ext_resource type="Texture2D" uid="uid://bru0biovbu8l3" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0059.png" id="196_w426k"]
+[ext_resource type="Texture2D" uid="uid://6it3rmxfftva" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0060.png" id="197_yxa8g"]
+[ext_resource type="Texture2D" uid="uid://bnl0i226fkwgj" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0061.png" id="198_75op4"]
+[ext_resource type="Texture2D" uid="uid://bovapljd4la0w" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0062.png" id="199_f44cr"]
+[ext_resource type="Texture2D" uid="uid://dmcaux7vqva5g" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0063.png" id="200_gx23s"]
+[ext_resource type="Texture2D" uid="uid://croil2o4jyt4p" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0064.png" id="201_ypafy"]
+[ext_resource type="Texture2D" uid="uid://cxs8fjkqvrdy8" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0065.png" id="202_054t8"]
+[ext_resource type="Texture2D" uid="uid://b0jm0aavs1cw1" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0066.png" id="203_usf5e"]
+[ext_resource type="Texture2D" uid="uid://dpmj1sput4cgw" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0067.png" id="204_1cf4k"]
+[ext_resource type="Texture2D" uid="uid://oay3yy2l4mbe" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0068.png" id="205_fp03c"]
+[ext_resource type="Texture2D" uid="uid://d1tt1c60qx0il" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0069.png" id="206_vbmn3"]
+[ext_resource type="Texture2D" uid="uid://igohaq5fet1m" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0070.png" id="207_k7rx1"]
+[ext_resource type="Texture2D" uid="uid://ccx0ymv71jbjo" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0071.png" id="208_1nx1f"]
+[ext_resource type="Texture2D" uid="uid://bbmf8hdvmm7e3" path="res://scenes/part1/02_trabajoCasaMonjas/animations/cuadro/final-0072.png" id="209_lubgu"]
+[ext_resource type="Script" uid="uid://c4itkq77nxtn0" path="res://scenes/part1/cuadro.gd" id="210_rhjyd"]
+[ext_resource type="Texture2D" uid="uid://chhxs3f6isei7" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/pared_marcos.png" id="211_ywavp"]
+[ext_resource type="Texture2D" uid="uid://cajg4uf5dk30c" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/personajes_escuela_monjas.png" id="212_lu2hc"]
+[ext_resource type="Texture2D" uid="uid://bb0esg7ykftpj" path="res://scenes/part1/02_trabajoCasaMonjas/placeholders/pelota.png" id="213_s1rov"]
+[ext_resource type="Texture2D" uid="uid://hop62tmcoia2" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/jardin_prohibido.png" id="214_55g1v"]
+[ext_resource type="Texture2D" uid="uid://c2oruy0jkj257" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/alumnas_monjas.png" id="215_lyg45"]
+[ext_resource type="Texture2D" uid="uid://deqnbemc8lb56" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/fondo_aula_pintura.png" id="216_duixs"]
+[ext_resource type="Texture2D" uid="uid://cm0d14r80t3kl" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/ventana_escuela_monjas.png" id="217_kd6kb"]
+[ext_resource type="Texture2D" uid="uid://nx84cpgpx62o" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/arbustos_ventana_escuela_monjas.png" id="218_wxax5"]
+[ext_resource type="Texture2D" uid="uid://co5mj1qih8nvx" path="res://scenes/part1/02_trabajoCasaMonjas/sprites_finales/personajes_pintando.png" id="219_njo3d"]
+[ext_resource type="PackedScene" uid="uid://xfx1w2l23vse" path="res://scenes/drawing_minigame/dibujar.tscn" id="220_c0yke"]
+[ext_resource type="Texture2D" uid="uid://cj8n2bvkdw4qh" path="res://scenes/part1/05_Farigola/sprites/felicidad_maleta.png" id="221_onvwc"]
+[ext_resource type="Texture2D" uid="uid://df2xwdsqmei4u" path="res://scenes/part1/05_Farigola/sprites/escola_farigola.png" id="222_4estv"]
+
+[sub_resource type="Animation" id="Animation_c37kj"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NubeB:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-651.5, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("NubeB:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-850, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("NubeA:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(220.059, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("NubeA:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-712.459, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_d27ea"]
+resource_name = "nubes"
+length = 154.73334
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NubeA:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(220.059, -0.25, 0, 0.25, 0, 1567.0591, -16.666668, -224.50003, 0, 0),
+"times": PackedFloat32Array(0, 153.63333)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("NubeA:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(-712.459, -0.25, 0, 0.25, 0, -646.459, -16.666668, -11.000001, 0, 0),
+"times": PackedFloat32Array(0, 153.63333)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("NubeB:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(-651.5, -0.25, 0, 0.25, 0, 695.5, -16.666668, -224.50002, 0, 0),
+"times": PackedFloat32Array(0, 153.63333)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("NubeB:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(2, 0),
+"points": PackedFloat32Array(-850, -0.25, 0, 0.25, 0, -784, -16.666668, -11.000001, 0, 0),
+"times": PackedFloat32Array(0, 153.63333)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hsqry"]
+_data = {
+&"RESET": SubResource("Animation_c37kj"),
+&"nubes": SubResource("Animation_d27ea")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ccrme"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_f5mtx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_eschj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_toinf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_a3kac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6suqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_lyk54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_vxshc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_41did")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_kyqpy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_xs7ir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_o17n5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_so554")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_j70fn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_trvys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_t82h8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ctagp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_5ta5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_3oh8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_f8nbd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_wbixl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_qmshb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_uvfnh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_pprrb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_0fqox")
+}],
+"loop": 1,
+"name": &"arbusto",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6snss"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_slilr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_8mmmn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_5lnaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_tvnv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_m7lmc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_0xjal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_0a4xm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_fg484")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_o2f7h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_4htud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_g72kt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_yn1jh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_gxb3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_e884m")
+}],
+"loop": 1,
+"name": &"bocadillo",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c0tch"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("54_syg4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_m7bu0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_2vko0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_cyfxi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_h00uv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_m0tv1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_k3mvs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_wftig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_mvkie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_671dw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_jify8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_qlkrn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_h6vx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_uqeeg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_2nvvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_sp0vl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_ba6ht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_5olis")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_wmcpe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_cpcxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_yip33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_i64af")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_xxwuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_84ejw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_xrrty")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_wvp2e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_55hnc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_8f5w7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_fu4o1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_4jdux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_hmyly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_1nut7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_fb6ng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_8phih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_l2ftd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_3m53g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_nw246")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_8nupo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_bdwrc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_8tpeu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_hdxp7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_gdale")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8hknf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("96_j3fmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_21svt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_vclm5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_mri7h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_27s20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_avbdn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_66cr1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_gfi53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_bxajx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_kba6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_5w88k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_66n0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_5dfkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_l0boi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_yxmyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_tivp0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_aojxq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_nabqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_noyjn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_h6atg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_fmbii")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_3jc2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_r14pp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_selca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_7mnf5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_oe07w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_edf15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_st3ch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_5p2lc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_q347u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_swm44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_ykooe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_7jqiw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_phtow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_poc82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_pmt0y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_ck0a6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_f237u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_k1r0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_alik3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_ddcmp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_t0p8k")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dwrc3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("138_va8v2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_u25dp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_07u67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_ibqup")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_eyn73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_cibxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_i5aap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_sotd2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_p6xu7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_oll8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_yyxbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_0vnr7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_401fd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_sqnol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_gjvfn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_4u7nh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_q1pb2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_m68ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_u1h41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_053py")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_1sosr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_gp3fm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_2hbri")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_mipyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_4pxit")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163_fp0se")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164_eeq48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_ejm4i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_lwcsx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_k6fj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_g8na2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_pqrf4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_nfnab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_ydfo2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_gr8v0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_nd2vi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_n0p6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_pm4y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_610w3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_krm8h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_iye4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_12ie5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_v17w6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_r588y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_3jdnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_5xdxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_8dq4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_dpvc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_gqr1c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187_2wnwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_b1x5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_ip2gv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_shv1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_26csg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_ai65l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_gqcco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_j1dds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_edr3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_w426k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_yxa8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_75op4")
+}],
+"loop": 0,
+"name": &"giro",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("187_2wnwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_b1x5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_ip2gv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_shv1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_26csg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_ai65l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_gqcco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_j1dds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_edr3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_w426k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_yxa8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_75op4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_f44cr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_gx23s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_ypafy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("202_054t8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("203_usf5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204_1cf4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205_fp03c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_vbmn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_k7rx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_1nx1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_lubgu")
+}],
+"loop": 1,
+"name": &"idle_pestañeo",
+"speed": 14.0
+}]
+
+[node name="Part1" type="Node2D" unique_id=1402624390]
+script = ExtResource("1_126l3")
+metadata/_custom_type_script = "uid://dsq7ol5atjcor"
+
+[node name="BeatRenamer" type="Node" parent="." unique_id=804594687]
+
+[node name="LoadNextScene" type="Node2D" parent="." unique_id=1426267058]
+script = ExtResource("2_xdro0")
+next_scene = "uid://clp3rfegrx01"
+
+[node name="Layer" type="Node2D" parent="." unique_id=601783291]
+script = ExtResource("3_kh4tt")
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="Parallax2D" type="Parallax2D" parent="Layer" unique_id=1839457231]
+scroll_scale = Vector2(0, 0)
+follow_viewport = false
+
+[node name="Fondo" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1904380655]
+modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
+z_index = -5
+position = Vector2(35987, 916.89355)
+scale = Vector2(109.51898, 8.25556)
+texture = ExtResource("4_48sqg")
+
+[node name="Fondo3" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1086995357]
+modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
+z_index = -3
+position = Vector2(78317, 916.89355)
+scale = Vector2(106.19241, 8.25556)
+texture = ExtResource("4_48sqg")
+
+[node name="Fondo2" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1430111763]
+modulate = Color(0.98450464, 0.98296434, 0.9720358, 1)
+z_index = -3
+position = Vector2(1127.0078, 564)
+scale = Vector2(16.141787, 8.25556)
+texture = ExtResource("4_48sqg")
+
+[node name="ParedEscuelaMonjas" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1088419778]
+z_index = 15
+position = Vector2(8138, 741)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("5_n0q5t")
+
+[node name="Parallax2D2" type="Parallax2D" parent="Layer" unique_id=1118976570]
+scroll_scale = Vector2(0.2, 0.2)
+follow_viewport = false
+
+[node name="nubes" type="Node2D" parent="Layer/Parallax2D2" unique_id=1049864347]
+position = Vector2(1146, 1241)
+
+[node name="NubeB" type="Sprite2D" parent="Layer/Parallax2D2/nubes" unique_id=1646706112]
+z_index = -1
+position = Vector2(-651.5, -850)
+texture = ExtResource("6_716pc")
+
+[node name="NubeA" type="Sprite2D" parent="Layer/Parallax2D2/nubes" unique_id=1559904134]
+position = Vector2(220.059, -712.459)
+texture = ExtResource("7_pxuqp")
+
+[node name="animNubes" type="AnimationPlayer" parent="Layer/Parallax2D2/nubes" unique_id=187521485]
+libraries/ = SubResource("AnimationLibrary_hsqry")
+autoplay = &"nubes"
+
+[node name="Parallax2D3" type="Parallax2D" parent="Layer" unique_id=564961397]
+scroll_scale = Vector2(0, 0)
+follow_viewport = false
+
+[node name="CasasFondo" type="Sprite2D" parent="Layer/Parallax2D3" unique_id=403277430]
+position = Vector2(1146, 1241)
+texture = ExtResource("8_wmqkm")
+
+[node name="CasaPrincipal" type="Sprite2D" parent="Layer/Parallax2D3" unique_id=59333274]
+position = Vector2(1376, 1372)
+texture = ExtResource("9_0gsgf")
+
+[node name="Parallax2D4" type="Parallax2D" parent="Layer" unique_id=1196285133]
+scroll_scale = Vector2(0.4, 0.4)
+follow_viewport = false
+
+[node name="TorreReloj" type="Node2D" parent="Layer/Parallax2D4" unique_id=1917424411]
+position = Vector2(1146, 1241)
+
+[node name="TorreReloj" type="Sprite2D" parent="Layer/Parallax2D4/TorreReloj" unique_id=463137640]
+position = Vector2(-714, -323)
+texture = ExtResource("10_coulh")
+
+[node name="AgujaRelojA" type="Sprite2D" parent="Layer/Parallax2D4/TorreReloj" unique_id=984019287]
+position = Vector2(-711, -697)
+texture = ExtResource("11_eoc40")
+
+[node name="AgujaRelojB" type="Sprite2D" parent="Layer/Parallax2D4/TorreReloj" unique_id=1562832696]
+position = Vector2(-710, -684)
+texture = ExtResource("12_ixl54")
+
+[node name="Parallax2D5" type="Parallax2D" parent="Layer" unique_id=2114070428]
+follow_viewport = false
+
+[node name="arbusto" type="AnimatedSprite2D" parent="Layer/Parallax2D5" unique_id=1358396441]
+position = Vector2(990, 998)
+sprite_frames = SubResource("SpriteFrames_ccrme")
+animation = &"arbusto"
+autoplay = "arbusto"
+
+[node name="Beat1" type="Node2D" parent="." unique_id=1458654632 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(105, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+duration = 0.0
+zoom_out = 1.0
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Layer 1" type="Node2D" parent="Beat1" unique_id=481993117]
+position = Vector2(950, 636)
+script = ExtResource("3_kh4tt")
+transition_time = 0.8
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextTorreReloj" parent="Beat1/Layer 1" unique_id=1603631282 instance=ExtResource("38_ef2xy")]
+offset_left = 74.0
+offset_top = -477.0
+offset_right = 886.0
+offset_bottom = -143.0
+text = "Mi nombre es [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Felicidad Duce Ripollés[/font][/color], llegué al mundo en el 7 marzo de 1907."
+metadata/_edit_use_anchors_ = true
+
+[node name="Bocadillo" type="AnimatedSprite2D" parent="Beat1/Layer 1" unique_id=1818837936]
+position = Vector2(154, 382)
+sprite_frames = SubResource("SpriteFrames_6snss")
+animation = &"bocadillo"
+autoplay = "bocadillo"
+
+[node name="CameraGuide" type="Node2D" parent="Beat1" unique_id=1126715186]
+position = Vector2(1037, 735)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Timer" type="Timer" parent="Beat1" unique_id=1871261106]
+wait_time = 0.5
+one_shot = true
+
+[node name="Beat2" type="Node2D" parent="." unique_id=220442221 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(107, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+duration = 1.0
+zoom_out = 1.0
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Layer 2" type="Node2D" parent="Beat2" unique_id=1264145354]
+z_index = 1
+position = Vector2(948, 636)
+script = ExtResource("3_kh4tt")
+visible_at_start = false
+transition_time = 0.8
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="Parallax2D2" type="Parallax2D" parent="Beat2/Layer 2" unique_id=1188520024]
+scroll_scale = Vector2(1.2, 1.2)
+follow_viewport = false
+
+[node name="TextTorreReloj2" parent="Beat2/Layer 2/Parallax2D2" unique_id=1105710684 instance=ExtResource("38_ef2xy")]
+offset_left = -180.0
+offset_top = -536.0
+offset_right = 944.0
+offset_bottom = -202.0
+text = "En un apartamento del barrio de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Grácia[/font][/color], mis padres [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Elies Duce[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Mercè Ripolles[/font][/color] me vieron dar mis primeros pasos.
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Parallax2D" type="Parallax2D" parent="Beat2/Layer 2" unique_id=674206589]
+scroll_scale = Vector2(1.5, 1.5)
+follow_viewport = false
+
+[node name="retratoMadre" type="AnimatedSprite2D" parent="Beat2/Layer 2/Parallax2D" unique_id=406980719]
+z_index = 3
+position = Vector2(0, 57)
+sprite_frames = SubResource("SpriteFrames_c0tch")
+autoplay = "default"
+
+[node name="retratoPadre" type="AnimatedSprite2D" parent="Beat2/Layer 2/Parallax2D" unique_id=732667043]
+z_index = 3
+position = Vector2(59, 57)
+sprite_frames = SubResource("SpriteFrames_8hknf")
+autoplay = "default"
+
+[node name="CameraGuide" type="Node2D" parent="Beat2" unique_id=1546901994]
+position = Vector2(1037, 735)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Timer" type="Timer" parent="Beat2" unique_id=1930025843]
+wait_time = 0.5
+one_shot = true
+
+[node name="Beat3" type="Node2D" parent="." unique_id=1576427208 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(3261, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Cuadro" type="AnimatedSprite2D" parent="Beat3" unique_id=616681379]
+z_index = 1
+position = Vector2(726, 730)
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_dwrc3")
+animation = &"giro"
+script = ExtResource("210_rhjyd")
+
+[node name="ParedCuadros" type="Node2D" parent="Beat3" unique_id=1142854656]
+position = Vector2(-3261, 96)
+
+[node name="ParedCuadrosText" parent="Beat3/ParedCuadros" unique_id=1876953193 instance=ExtResource("38_ef2xy")]
+z_index = 15
+offset_left = 3443.0
+offset_top = 168.0
+offset_right = 3944.0
+offset_bottom = 858.0
+text = "Fui la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]segunda de seis hermanos[/font][/color] [br]y, como buena hermana mayor, siempre me ocupé de cuidar de mis hermanos y ayudar en los labores del hogar."
+metadata/_edit_use_anchors_ = true
+
+[node name="Pared" type="Sprite2D" parent="Beat3/ParedCuadros" unique_id=186456705]
+z_index = 10
+position = Vector2(4010, 645)
+scale = Vector2(1.01, 1.01)
+texture = ExtResource("211_ywavp")
+
+[node name="CameraGuide" type="Node2D" parent="Beat3" unique_id=562562235]
+position = Vector2(1095, 752)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Timer" type="Timer" parent="Beat3" unique_id=1627254774]
+wait_time = 0.5
+one_shot = true
+
+[node name="Beat4" type="Node2D" parent="." unique_id=1565303454 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(6293, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="EscuelaMonjas" type="Node2D" parent="Beat4" unique_id=1505098089]
+position = Vector2(-6293, 0)
+
+[node name="PersonajesEscuelaMonjas" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1894290940]
+z_index = 1
+position = Vector2(6863, 1162)
+texture = ExtResource("212_lu2hc")
+
+[node name="EscuelaMonjasText" parent="Beat4/EscuelaMonjas" unique_id=1133325201 instance=ExtResource("38_ef2xy")]
+z_index = 15
+offset_left = 6580.0
+offset_top = 39.0
+offset_right = 7031.0
+offset_bottom = 729.0
+text = "A los 4 años fui acogida como estudiante en la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela de monjas de la Presentación.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="Pelota" type="Sprite2D" parent="Beat4/EscuelaMonjas" unique_id=1233734635]
+position = Vector2(7821, 1029)
+scale = Vector2(4, 4)
+texture = ExtResource("213_s1rov")
+
+[node name="CameraGuide" type="Node2D" parent="Beat4" unique_id=188433583]
+position = Vector2(1095, 752)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Beat5" type="Node2D" parent="." unique_id=183310743 node_paths=PackedStringArray("camera_guide")]
+z_index = 25
+position = Vector2(7389, 755)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+duration = 0.1
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="EscuelaMonjasText2" parent="Beat5" unique_id=717508414 instance=ExtResource("38_ef2xy")]
+z_index = 15
+offset_left = 101.0
+offset_top = -459.0
+offset_right = 775.0
+offset_bottom = -116.0
+text = "Mi estadía fue marcada por la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]diferencia de beneficios[/font][/color] entre yo y las alumnas de pago."
+metadata/_edit_use_anchors_ = true
+
+[node name="CameraGuide" type="Node2D" parent="Beat5" unique_id=22894307]
+script = ExtResource("53_7l036")
+
+[node name="Timer" type="Timer" parent="Beat5" unique_id=1563296643]
+wait_time = 0.5
+one_shot = true
+
+[node name="Beat6" type="Node2D" parent="." unique_id=1614294285 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(8639, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="JardinProhibido" type="Sprite2D" parent="Beat6" unique_id=859389563]
+z_index = -1
+position = Vector2(379, 764)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("214_55g1v")
+
+[node name="EstudiantyesClase" type="Sprite2D" parent="Beat6" unique_id=1550179101]
+z_index = 5
+position = Vector2(909, 1218)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("215_lyg45")
+
+[node name="EscuelaMonjas2" type="Node2D" parent="Beat6" unique_id=786075957]
+position = Vector2(-8639, 0)
+
+[node name="EscuelaMonjasText3" parent="Beat6/EscuelaMonjas2" unique_id=1969452792 instance=ExtResource("38_ef2xy")]
+z_index = 15
+offset_left = 8895.0
+offset_top = 249.0
+offset_right = 9663.0
+offset_bottom = 592.0
+text = "No dejé que eso me hundiese y me propuse [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]esforzarme en los estudios.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="CameraGuide" type="Node2D" parent="Beat6" unique_id=854650164]
+position = Vector2(1095, 752)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Timer" type="Timer" parent="Beat6" unique_id=1016113326]
+wait_time = 0.5
+one_shot = true
+
+[node name="Beat7" type="Node2D" parent="." unique_id=1947654205 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(11738, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="EscuelaMonjas2" type="Node" parent="Beat7" unique_id=334927508]
+
+[node name="FondoAulaPintura" type="Sprite2D" parent="Beat7/EscuelaMonjas2" unique_id=257099128]
+z_index = -5
+position = Vector2(12596, 790.99994)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("216_duixs")
+
+[node name="FondoAulaPintura2" type="Sprite2D" parent="Beat7/EscuelaMonjas2" unique_id=1439326574]
+z_index = -11
+position = Vector2(14533.999, 792)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("216_duixs")
+
+[node name="VentanaEscuelaMonjas" type="Sprite2D" parent="Beat7/EscuelaMonjas2" unique_id=482635862]
+z_index = -1
+position = Vector2(12668.5, 752)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("217_kd6kb")
+
+[node name="ArbustosVentanaEscuelaMonjas" type="Sprite2D" parent="Beat7/EscuelaMonjas2" unique_id=1905961923]
+z_index = 15
+position = Vector2(12561, 1344)
+texture = ExtResource("218_wxax5")
+
+[node name="PersonajesPintando" type="Sprite2D" parent="Beat7/EscuelaMonjas2" unique_id=1235596890]
+z_index = -2
+position = Vector2(13096, 1091)
+texture = ExtResource("219_njo3d")
+
+[node name="EscuelaMonjasText4" parent="Beat7/EscuelaMonjas2" unique_id=100275373 instance=ExtResource("38_ef2xy")]
+z_index = 15
+offset_left = 12039.0
+offset_top = 350.0
+offset_right = 10849.0
+offset_bottom = -650.0
+text = "Mis esfuerzos dieron frutos y las monjas consideraron que tenía un talento privilegiado. Premiaron mis esfuerzos con beneficios a los que antes no tenía acceso, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]clases de pintura.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="CameraGuide" type="Node2D" parent="Beat7" unique_id=731724070]
+position = Vector2(1095, 752)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Timer" type="Timer" parent="Beat7" unique_id=1711596998]
+wait_time = 0.5
+one_shot = true
+
+[node name="Beat8" type="Node2D" parent="." unique_id=1588251449 node_paths=PackedStringArray("camera_guide")]
+z_index = 15
+position = Vector2(14105, 0)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Dibujar" parent="Beat8" unique_id=1154869635 instance=ExtResource("220_c0yke")]
+position = Vector2(1119, 800)
+percentage = 0.5
+time_to_show_drawing = 3.0
+
+[node name="CameraGuide" type="Node2D" parent="Beat8" unique_id=477984233]
+position = Vector2(1095, 752)
+script = ExtResource("53_7l036")
+metadata/_custom_type_script = "uid://vujrcsq3ycfk"
+
+[node name="Beat9" type="Node2D" parent="." unique_id=1137420932 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(17321, 762)
+script = ExtResource("37_7ldtj")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Farigola" type="Node2D" parent="Beat9" unique_id=230822056]
+position = Vector2(-627, -490)
+
+[node name="FarigolaInicio" parent="Beat9/Farigola" unique_id=21664543 instance=ExtResource("38_ef2xy")]
+z_index = 15
+offset_left = 37.0
+offset_top = -210.0
+offset_right = 1223.0
+offset_bottom = 231.0
+text = "Trasladaron a mi padre al barrio de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Vallcarca[/font][/color], a la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela Farigola[/font][/color], para que trabajara de conserje."
+metadata/_edit_use_anchors_ = true
+
+[node name="FelicidadMaleta" type="Sprite2D" parent="Beat9/Farigola" unique_id=2086083667]
+z_index = 15
+position = Vector2(-67, 886)
+texture = ExtResource("221_onvwc")
+
+[node name="EscolaFarigola" type="Sprite2D" parent="Beat9/Farigola" unique_id=941631338]
+position = Vector2(2653, 494.99994)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("222_4estv")
+
+[node name="Timer" type="Timer" parent="Beat9" unique_id=1706897246]
+wait_time = 0.5
+one_shot = true
+
+[node name="CameraGuide" type="Node2D" parent="Beat9" unique_id=1330417993]
+position = Vector2(363, 0)
+script = ExtResource("53_7l036")
+
+[connection signal="close_to_finish" from="." to="LoadNextScene" method="load_scene"]
+[connection signal="finished" from="." to="LoadNextScene" method="start"]
+[connection signal="finished" from="Beat1" to="Beat1/Layer 1" method="hide_layer"]
+[connection signal="finished" from="Beat1" to="Beat2/Layer 2" method="show_layer"]
+[connection signal="finished" from="Beat1/Layer 1/TextTorreReloj" to="Beat1/Timer" method="start"]
+[connection signal="timeout" from="Beat1/Timer" to="Beat1" method="stop"]
+[connection signal="finished" from="Beat2" to="Beat3/Cuadro" method="play"]
+[connection signal="finished" from="Beat2/Layer 2/Parallax2D2/TextTorreReloj2" to="Beat2/Timer" method="start"]
+[connection signal="timeout" from="Beat2/Timer" to="Beat2" method="stop"]
+[connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
+[connection signal="finished" from="Beat3/ParedCuadros/ParedCuadrosText" to="Beat3/Timer" method="start"]
+[connection signal="timeout" from="Beat3/Timer" to="Beat3" method="stop"]
+[connection signal="finished" from="Beat4/EscuelaMonjas/EscuelaMonjasText" to="Beat4" method="stop"]
+[connection signal="finished" from="Beat5/EscuelaMonjasText2" to="Beat5/Timer" method="start"]
+[connection signal="timeout" from="Beat5/Timer" to="Beat5" method="stop"]
+[connection signal="finished" from="Beat6/EscuelaMonjas2/EscuelaMonjasText3" to="Beat6/Timer" method="start"]
+[connection signal="timeout" from="Beat6/Timer" to="Beat6" method="stop"]
+[connection signal="finished" from="Beat7/EscuelaMonjas2/EscuelaMonjasText4" to="Beat7/Timer" method="start"]
+[connection signal="timeout" from="Beat7/Timer" to="Beat7" method="stop"]
+[connection signal="finished" from="Beat8/Dibujar" to="Beat8" method="stop"]
+[connection signal="finished" from="Beat9/Farigola/FarigolaInicio" to="Beat9/Timer" method="start"]
+[connection signal="timeout" from="Beat9/Timer" to="Beat9" method="stop"]

@@ -1,0 +1,419 @@
+[gd_scene format=3 uid="uid://clp3rfegrx01"]
+
+[ext_resource type="Script" uid="uid://dsq7ol5atjcor" path="res://components/framework/sequence/sequence.gd" id="1_xfrmx"]
+[ext_resource type="Script" uid="uid://b64sti4ucw6wo" path="res://components/framework/load_next_scene.gd" id="2_b0kvf"]
+[ext_resource type="Script" uid="uid://ch0m0yimte0qe" path="res://components/framework/beat/beat.gd" id="2_xypd6"]
+[ext_resource type="Texture2D" uid="uid://bew7vd3hne6y7" path="res://scenes/part1/05_Farigola/sprites/arbustos_farigola.png" id="3_b0kvf"]
+[ext_resource type="Texture2D" uid="uid://dsc74a7n6ye1h" path="res://scenes/part1/05_Farigola/sprites/feli_maestra_farigola.png" id="4_nqw5u"]
+[ext_resource type="Texture2D" uid="uid://21hg8pe2d34" path="res://scenes/part1/05_Farigola/sprites/estudiantas_farigola.png" id="5_yh6e3"]
+[ext_resource type="Script" uid="uid://vujrcsq3ycfk" path="res://components/framework/camera_guide/camera_guide.gd" id="6_3ytmh"]
+[ext_resource type="PackedScene" uid="uid://gfrxcsbjyhwf" path="res://components/text_box/text_box.tscn" id="7_fdodd"]
+[ext_resource type="Texture2D" uid="uid://bmrq8541tdes5" path="res://scenes/part1/06_5Pesetas/Sprite/mapa_gracia.png" id="8_qsj3g"]
+[ext_resource type="Script" uid="uid://b5yui4s13ipdq" path="res://components/framework/layer/layer.gd" id="9_n3kw2"]
+[ext_resource type="Texture2D" uid="uid://c40eylcfvn3ti" path="res://scenes/part1/06_5Pesetas/Sprite/edificios fondo.png" id="10_wq5iw"]
+[ext_resource type="Texture2D" uid="uid://b76wlff6nogql" path="res://scenes/part1/06_5Pesetas/Sprite/mujeres_confusas.png" id="11_ptcgl"]
+[ext_resource type="Texture2D" uid="uid://b56iahswjtc6s" path="res://scenes/part1/06_5Pesetas/Sprite/felicity_pesetas.png" id="12_ild7h"]
+[ext_resource type="Texture2D" uid="uid://cypmdveip7qxn" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco pesetas interacción/mano_fondo.png" id="13_mlrwk"]
+[ext_resource type="PackedScene" uid="uid://byn5kqhax3dvh" path="res://scenes/part1/07_Interaccion5Pesetas/Sprites/cinco_pesetas_interaccion.tscn" id="14_q3nod"]
+[ext_resource type="Texture2D" uid="uid://kj3o4tafne5u" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_A.png" id="15_lwjej"]
+[ext_resource type="Texture2D" uid="uid://cqmq5bb6eljgf" path="res://scenes/part1/08_EscuelaTaller/Sprites/pared_aulataller.png" id="16_j2fbt"]
+[ext_resource type="Texture2D" uid="uid://bijs83imcgs0w" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_B.png" id="17_5qli3"]
+[ext_resource type="Texture2D" uid="uid://d3gplb7tcg1a2" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumna_taller_D.png" id="18_kdmj5"]
+[ext_resource type="Texture2D" uid="uid://dbs0tfvt8c827" path="res://scenes/part1/08_EscuelaTaller/Sprites/alumnas_taller_C.png" id="19_uea17"]
+[ext_resource type="Texture2D" uid="uid://dwetvccjjou6u" path="res://scenes/part1/08_EscuelaTaller/Sprites/felicity_orgullosa.png" id="20_na3rt"]
+[ext_resource type="Texture2D" uid="uid://c0bovr4uyhowi" path="res://scenes/part1/08_EscuelaTaller/Sprites/metodo_feli.png" id="21_4erdw"]
+[ext_resource type="Texture2D" uid="uid://c8h114k43il7x" path="res://scenes/part1/09_GuerraCivil/Sprites/feli_guerracivil.png" id="22_637bc"]
+[ext_resource type="Texture2D" uid="uid://dfgahwh0kde78" path="res://scenes/part1/09_GuerraCivil/Sprites/soldados.png" id="23_urjtf"]
+
+[node name="Part1b" type="Node2D" unique_id=930452226]
+script = ExtResource("1_xfrmx")
+metadata/_custom_type_script = "uid://dsq7ol5atjcor"
+
+[node name="LoadNextScene" type="Node2D" parent="." unique_id=206272627]
+script = ExtResource("2_b0kvf")
+next_scene = "uid://m7vsd6o0af6g"
+
+[node name="Beat10" type="Node2D" parent="." unique_id=246591665 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(19940, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ClaseFarigola" type="Node2D" parent="Beat10" unique_id=474258194]
+
+[node name="ArbustosFarigola" type="Sprite2D" parent="Beat10/ClaseFarigola" unique_id=1652784689]
+z_index = 15
+position = Vector2(479, 650)
+texture = ExtResource("3_b0kvf")
+
+[node name="FeliMaestraFarigola" type="Sprite2D" parent="Beat10/ClaseFarigola" unique_id=203387365]
+position = Vector2(591, 345)
+texture = ExtResource("4_nqw5u")
+
+[node name="EstudiantasFarigola" type="Sprite2D" parent="Beat10/ClaseFarigola" unique_id=1697030487]
+position = Vector2(-379, 491)
+texture = ExtResource("5_yh6e3")
+
+[node name="CameraGuide" type="Node2D" parent="Beat10" unique_id=65210051]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat10" unique_id=1961446517]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="FarigolaFinal" parent="Beat10" unique_id=1603631282 instance=ExtResource("7_fdodd")]
+offset_left = -94.0
+offset_top = -700.0
+offset_right = 995.0
+offset_bottom = 40.0
+text = "Gracias a él, empecé a enseñar modisteria a niñas. Daba las clases en el patio, entre [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]camelias[/font][/color], [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]rosales[/font][/color], [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]tulipanes[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]cipreses.[/font][/color] Fue allí dónde empecé a imaginar una [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela propia.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat11" type="Node2D" parent="." unique_id=520787778 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(21986, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="MapaGracia" type="Sprite2D" parent="Beat11" unique_id=1031179461]
+position = Vector2(17, 1)
+texture = ExtResource("8_qsj3g")
+
+[node name="CameraGuide" type="Node2D" parent="Beat11" unique_id=317245763]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat11" unique_id=1221855081]
+wait_time = 2.0
+one_shot = true
+
+[node name="Layer" type="Node2D" parent="Beat11" unique_id=1072055284]
+script = ExtResource("9_n3kw2")
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox" parent="Beat11/Layer" unique_id=1546656838 instance=ExtResource("7_fdodd")]
+offset_left = 113.0
+offset_top = 241.0
+offset_right = 937.0
+offset_bottom = 685.0
+text = "La abrí en el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]19 de la Rambla del Prat.[/font][/color] Era pequeña, y a menudo hacía más de taller que de escuela. Pero las chicas venían a [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]aprender a coser, a arreglarse su ropa.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat12" type="Node2D" parent="." unique_id=68994650 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(21986, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat12" unique_id=413811694]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat12" unique_id=1649820623]
+wait_time = 2.0
+one_shot = true
+
+[node name="Layer" type="Node2D" parent="Beat12" unique_id=2112794860]
+script = ExtResource("9_n3kw2")
+visible_at_start = false
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox2" parent="Beat12/Layer" unique_id=612799151 instance=ExtResource("7_fdodd")]
+offset_left = 113.0
+offset_top = 241.0
+offset_right = 937.0
+offset_bottom = 685.0
+text = "Cambiamos un par de veces de sitio, primero el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]131 de Gran de Gracia[/font][/color] y, al final, acabamos en el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]74, un par de calles más abajo.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat13" type="Node2D" parent="." unique_id=980073382 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(24037, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat13" unique_id=375219851]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat13" unique_id=153792824]
+wait_time = 2.0
+one_shot = true
+
+[node name="Layer" type="Node2D" parent="Beat13" unique_id=251315055]
+script = ExtResource("9_n3kw2")
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox3" parent="Beat13/Layer" unique_id=742147097 instance=ExtResource("7_fdodd")]
+offset_left = -853.0
+offset_top = -666.0
+offset_right = 225.0
+offset_bottom = -222.0
+text = "La mayoría de las mujeres sabían coser. Tenían buenas manos, pero [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]el patronaje les parecía cosa de otras.[/font][/color]
+
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat14" type="Node2D" parent="." unique_id=180690080 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(24037, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+duration = 0.0
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="MujeresConfusas" type="Sprite2D" parent="Beat14" unique_id=463115331]
+position = Vector2(-418.67578, 451.09998)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("11_ptcgl")
+
+[node name="FelicityPesetas" type="Sprite2D" parent="Beat14" unique_id=365173149]
+position = Vector2(551.3242, 467.09998)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("12_ild7h")
+
+[node name="CameraGuide" type="Node2D" parent="Beat14" unique_id=667511635]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat14" unique_id=1956195271]
+wait_time = 2.0
+one_shot = true
+
+[node name="Layer" type="Node2D" parent="Beat14" unique_id=485001058]
+script = ExtResource("9_n3kw2")
+visible_at_start = false
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextBox4" parent="Beat14/Layer" unique_id=1053487298 instance=ExtResource("7_fdodd")]
+offset_left = -881.0
+offset_top = -666.0
+offset_right = 197.0
+offset_bottom = -222.0
+text = " Yo quería que pudieran hacerse su ropa suya, así empecé con el folleto de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]“Vestidos Elegantes a Cinco Pesetas”.[/font][/color]
+
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat15" type="Node2D" parent="." unique_id=1215409651 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(27475, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="EdificiosFondo" type="Sprite2D" parent="Beat15" unique_id=107752916]
+z_index = -3
+position = Vector2(-2737.002, 156.99994)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("10_wq5iw")
+
+[node name="ManoFondo" type="Sprite2D" parent="Beat15" unique_id=49712797]
+position = Vector2(-484, 481)
+texture = ExtResource("13_mlrwk")
+
+[node name="CincoPesetasInteraccion" parent="Beat15" unique_id=730137135 instance=ExtResource("14_q3nod")]
+position = Vector2(-921, -753)
+
+[node name="CameraGuide" type="Node2D" parent="Beat15" unique_id=1513646277]
+script = ExtResource("6_3ytmh")
+
+[node name="Beat16" type="Node2D" parent="." unique_id=730423623 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(29583, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="AlumnaTallerA" type="Sprite2D" parent="Beat16" unique_id=1560512453]
+position = Vector2(-617, 383)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("15_lwjej")
+
+[node name="AlumnaTallerB" type="Sprite2D" parent="Beat16" unique_id=311291553]
+position = Vector2(466, 502)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("17_5qli3")
+
+[node name="CameraGuide" type="Node2D" parent="Beat16" unique_id=847668564]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat16" unique_id=1006193993]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="TextBox" parent="Beat16" unique_id=169168094 instance=ExtResource("7_fdodd")]
+offset_left = -570.0
+offset_top = -589.0
+offset_right = 318.0
+offset_bottom = -145.0
+text = "Cada vez teníamos más trabajo y había que encontrar una manera de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]medir más deprisa.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat17" type="Node2D" parent="." unique_id=1252490554 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(31561, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat17" unique_id=590568509]
+script = ExtResource("6_3ytmh")
+
+[node name="AlumnaTallerD" type="Sprite2D" parent="Beat17" unique_id=45227520]
+position = Vector2(438, 456.99988)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("18_kdmj5")
+
+[node name="AlumnasTallerC" type="Sprite2D" parent="Beat17" unique_id=2026034814]
+position = Vector2(-676, 448.90002)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("19_uea17")
+
+[node name="Timer" type="Timer" parent="Beat17" unique_id=1836204690]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="TextBox2" parent="Beat17" unique_id=1259270397 instance=ExtResource("7_fdodd")]
+offset_left = -708.0
+offset_top = -589.0
+offset_right = 180.0
+offset_bottom = -145.0
+text = "Pensé en que debíamos encontrar un [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]método para poder agilizar los procesos.[/font][/color]
+Para poder poner el foco en nuestra [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]visión.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="Beat18" type="Node2D" parent="." unique_id=1759976774 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(33660, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ParedAulataller" type="Sprite2D" parent="Beat18" unique_id=1672482086]
+z_index = -3
+position = Vector2(-1767, 24)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("16_j2fbt")
+
+[node name="TextBox3" parent="Beat18" unique_id=1302194984 instance=ExtResource("7_fdodd")]
+offset_left = -781.0
+offset_top = -589.0
+offset_right = 311.0
+offset_bottom = -145.0
+text = "Con[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf] siete milímetros[/font][/color] obteníamos las escalas para los vestidos.
+Después solo había que llevar aquellas medidas al patrón y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]dar forma para conseguir el volumen y la silueta.[/font][/color]"
+metadata/_edit_use_anchors_ = true
+
+[node name="FelicityOrgullosa" type="Sprite2D" parent="Beat18" unique_id=1354013058]
+position = Vector2(523, 419)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("20_na3rt")
+
+[node name="MetodoFeli" type="Sprite2D" parent="Beat18" unique_id=1024847111]
+position = Vector2(-355, 354)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_4erdw")
+
+[node name="CameraGuide" type="Node2D" parent="Beat18" unique_id=1263352177]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat18" unique_id=1580590403]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat19" type="Node2D" parent="." unique_id=816681045 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(37391, 762)
+script = ExtResource("2_xypd6")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="TextBox4" parent="Beat19" unique_id=2143692603 instance=ExtResource("7_fdodd")]
+offset_left = -847.0
+offset_top = -592.0
+offset_right = -391.0
+offset_bottom = 518.0
+text = "Pero llegó la guerra.
+
+Empezamos a hacer ropa para hombres, para militares.
+
+Nos pagaban con suministros y cartillas para las alumnas y para mí.
+
+
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="FeliGuerracivil" type="Sprite2D" parent="Beat19" unique_id=1295888241]
+position = Vector2(535, 406)
+texture = ExtResource("22_637bc")
+
+[node name="Soldados" type="Sprite2D" parent="Beat19" unique_id=1849975824]
+z_index = -1
+position = Vector2(4188, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("23_urjtf")
+
+[node name="Soldados2" type="Sprite2D" parent="Beat19" unique_id=1146545971]
+z_index = -1
+position = Vector2(7115.6016, 106)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("23_urjtf")
+
+[node name="Soldados3" type="Sprite2D" parent="Beat19" unique_id=1207882276]
+z_index = -1
+position = Vector2(9548.602, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("23_urjtf")
+
+[node name="Soldados4" type="Sprite2D" parent="Beat19" unique_id=686316281]
+z_index = -1
+position = Vector2(11962.602, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("23_urjtf")
+
+[node name="Soldados5" type="Sprite2D" parent="Beat19" unique_id=1421434833]
+z_index = -1
+position = Vector2(14296, 126)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("23_urjtf")
+
+[node name="CameraGuide" type="Node2D" parent="Beat19" unique_id=1780563170]
+script = ExtResource("6_3ytmh")
+
+[node name="Timer" type="Timer" parent="Beat19" unique_id=461646796]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[connection signal="close_to_finish" from="." to="LoadNextScene" method="load_scene"]
+[connection signal="finished" from="." to="LoadNextScene" method="start"]
+[connection signal="timeout" from="Beat10/Timer" to="Beat10" method="stop"]
+[connection signal="finished" from="Beat11" to="Beat11/Layer" method="hide_layer"]
+[connection signal="timeout" from="Beat11/Timer" to="Beat11" method="stop"]
+[connection signal="finished" from="Beat11/Layer/TextBox" to="Beat11/Timer" method="start"]
+[connection signal="timeout" from="Beat12/Timer" to="Beat12" method="stop"]
+[connection signal="finished" from="Beat12/Layer/TextBox2" to="Beat12/Timer" method="start"]
+[connection signal="finished" from="Beat13" to="Beat13/Layer" method="hide_layer"]
+[connection signal="timeout" from="Beat13/Timer" to="Beat13" method="stop"]
+[connection signal="finished" from="Beat13/Layer/TextBox3" to="Beat13/Timer" method="start"]
+[connection signal="timeout" from="Beat14/Timer" to="Beat14" method="stop"]
+[connection signal="finished" from="Beat14/Layer/TextBox4" to="Beat14/Timer" method="start"]
+[connection signal="finished" from="Beat15/CincoPesetasInteraccion" to="Beat15" method="stop"]
+[connection signal="timeout" from="Beat16/Timer" to="Beat16" method="stop"]
+[connection signal="timeout" from="Beat17/Timer" to="Beat17" method="stop"]
+[connection signal="timeout" from="Beat18/Timer" to="Beat18" method="stop"]
+[connection signal="timeout" from="Beat19/Timer" to="Beat19" method="stop"]

@@ -1,0 +1,1294 @@
+[gd_scene format=3 uid="uid://dsbs6enqoxu84"]
+
+[ext_resource type="Script" uid="uid://dsq7ol5atjcor" path="res://components/framework/sequence/sequence.gd" id="1_38yce"]
+[ext_resource type="Script" uid="uid://ch0m0yimte0qe" path="res://components/framework/beat/beat.gd" id="3_8e4dl"]
+[ext_resource type="Script" uid="uid://vujrcsq3ycfk" path="res://components/framework/camera_guide/camera_guide.gd" id="4_b7jmc"]
+[ext_resource type="PackedScene" uid="uid://gfrxcsbjyhwf" path="res://components/text_box/text_box.tscn" id="100_5mo1b"]
+[ext_resource type="Script" uid="uid://b5yui4s13ipdq" path="res://components/framework/layer/layer.gd" id="101_4kao1"]
+[ext_resource type="Texture2D" uid="uid://dmo4tf7id0onn" path="res://scenes/part1/cuadradoBlanco.png" id="102_nxvhu"]
+[ext_resource type="Texture2D" uid="uid://by2hnrst24jtu" path="res://scenes/part2/10_Siluetas_Radio/Sprites/revista_abierta.png" id="103_ymt8s"]
+[ext_resource type="Texture2D" uid="uid://blyidwa7wqm4a" path="res://scenes/part2/10_Siluetas_Radio/Sprites/chicas_leyendo.png" id="104_a2w3u"]
+[ext_resource type="Texture2D" uid="uid://b57fyadxsjbbs" path="res://scenes/part2/10_Siluetas_Radio/Sprites/pared_radio.png" id="105_m4r40"]
+[ext_resource type="Texture2D" uid="uid://dc2443xmg00i1" path="res://scenes/part2/10_Siluetas_Radio/Sprites/feli_radio.png" id="106_0jpwr"]
+[ext_resource type="PackedScene" uid="uid://cvtlhtxyxcvob" path="res://scenes/part2/11_Intearccion_Radio/radio_interaction.tscn" id="107_00dy8"]
+[ext_resource type="Texture2D" uid="uid://qhj8efbxmrvs" path="res://scenes/part2/12_Expansion/Sprites/tren.png" id="108_li40j"]
+[ext_resource type="Texture2D" uid="uid://c6pnspdqag1af" path="res://scenes/part2/12_Expansion/Sprites/alumnas expansion.png" id="109_7pph3"]
+[ext_resource type="Texture2D" uid="uid://c2dd4d30liwxr" path="res://scenes/part2/12_Expansion/Sprites/edificio expansion.png" id="110_u8hg7"]
+[ext_resource type="Texture2D" uid="uid://07xnlihtcjkt" path="res://scenes/part2/12_Expansion/Sprites/modelo expansion.png" id="111_bmksf"]
+[ext_resource type="Texture2D" uid="uid://4nbmlfjxwl2r" path="res://scenes/part2/12_Expansion/Sprites/publico.png" id="112_8lrcy"]
+[ext_resource type="Texture2D" uid="uid://busypm8ekskx1" path="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0006.png" id="113_kw8ec"]
+[ext_resource type="Texture2D" uid="uid://dpo8slxexi4xs" path="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0007.png" id="114_g0kst"]
+[ext_resource type="Texture2D" uid="uid://q1bp3ux4fhjj" path="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0008.png" id="115_67u4u"]
+[ext_resource type="Texture2D" uid="uid://ieutwyb8lejw" path="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0009.png" id="116_5ixmy"]
+[ext_resource type="Texture2D" uid="uid://dwjpt6rlrgv0n" path="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0010.png" id="117_qp13i"]
+[ext_resource type="Texture2D" uid="uid://cfyjndh1w04q2" path="res://scenes/part2/animacionesReutilizables/fotogramas flash foto/final-0011.png" id="118_w4njt"]
+[ext_resource type="Texture2D" uid="uid://dem7dku0ossms" path="res://components/placeholder/square.svg" id="119_2xnun"]
+[ext_resource type="Texture2D" uid="uid://dyfrjyyw8a52y" path="res://scenes/part2/13_libros feli/feli_escribiendo.png" id="120_gsa4g"]
+[ext_resource type="Texture2D" uid="uid://18hcc12f8nbl" path="res://scenes/part2/13_libros feli/libros.png" id="121_kh1du"]
+[ext_resource type="Texture2D" uid="uid://bolxbl7kma38a" path="res://scenes/part2/13_libros feli/pared_feliescribiendo.png" id="122_56gki"]
+[ext_resource type="Texture2D" uid="uid://baykt7w2s8mp8" path="res://scenes/part2/14_llave ciudad/chica_llave.png" id="123_ilqxv"]
+[ext_resource type="Texture2D" uid="uid://1msxd8ete88p" path="res://scenes/part2/14_llave ciudad/felicity.png" id="124_0le8m"]
+[ext_resource type="Texture2D" uid="uid://cbtomgjywp8y1" path="res://scenes/part2/14_llave ciudad/gente aplaudiendo.png" id="125_3wm63"]
+[ext_resource type="Texture2D" uid="uid://d5dip13sr0vt" path="res://scenes/part2/14_llave ciudad/pedro_rodriguez.png" id="126_kmdmi"]
+[ext_resource type="PackedScene" uid="uid://cdd17aar0edsx" path="res://scenes/part2/15_interacción llave ciudad/city_key_interaction.tscn" id="127_ca7eu"]
+[ext_resource type="Texture2D" uid="uid://7pnavmrlkkng" path="res://scenes/part2/16_llaveDespuesç/publico fondo.png" id="128_6yclw"]
+[ext_resource type="Texture2D" uid="uid://c3xnkueu3wft8" path="res://scenes/part2/16_llaveDespuesç/feli_recibiendollave.png" id="129_wb7wy"]
+[ext_resource type="Texture2D" uid="uid://jdl6whb4ftai" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0001.png" id="130_xlf43"]
+[ext_resource type="Texture2D" uid="uid://c7hb5w0wuydpu" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0002.png" id="131_q3doj"]
+[ext_resource type="Texture2D" uid="uid://718fgopapcqo" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0003.png" id="132_w1y76"]
+[ext_resource type="Texture2D" uid="uid://blub3xmb7ffaa" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0004.png" id="133_asjvq"]
+[ext_resource type="Texture2D" uid="uid://c2ck7rtfw63c6" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0005.png" id="134_tl5qo"]
+[ext_resource type="Texture2D" uid="uid://bc6vtoun2evh7" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0006.png" id="135_px1pq"]
+[ext_resource type="Texture2D" uid="uid://cgjlf8171pk4b" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0007.png" id="136_r40v2"]
+[ext_resource type="Texture2D" uid="uid://c6ifhbub8bo4i" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0008.png" id="137_ki0oe"]
+[ext_resource type="Texture2D" uid="uid://dti2dxmone8a0" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0009.png" id="138_kbdtt"]
+[ext_resource type="Texture2D" uid="uid://dovfd2vi4hsty" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0010.png" id="139_uxf1d"]
+[ext_resource type="Texture2D" uid="uid://dcek04b3j4byu" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0011.png" id="140_5jxp5"]
+[ext_resource type="Texture2D" uid="uid://bf8b8yqah4cin" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0012.png" id="141_fx111"]
+[ext_resource type="Texture2D" uid="uid://bk0rlwklbk6si" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0013.png" id="142_eemgb"]
+[ext_resource type="Texture2D" uid="uid://1dhupfrtofpi" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0014.png" id="143_h33qf"]
+[ext_resource type="Texture2D" uid="uid://dctuppohy3d56" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0015.png" id="144_iyrqp"]
+[ext_resource type="Texture2D" uid="uid://ccv1kw7ajo5o" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0016.png" id="145_3qgi8"]
+[ext_resource type="Texture2D" uid="uid://cjr30vdhnxjbj" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0017.png" id="146_j2ruu"]
+[ext_resource type="Texture2D" uid="uid://c5qtn1mqek828" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0018.png" id="147_6nlgh"]
+[ext_resource type="Texture2D" uid="uid://d1jhta738hnuu" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0019.png" id="148_48em5"]
+[ext_resource type="Texture2D" uid="uid://b51kflpwmklp6" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0020.png" id="149_k38n5"]
+[ext_resource type="Texture2D" uid="uid://dbhytq8ll7k24" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0021.png" id="150_djnrn"]
+[ext_resource type="Texture2D" uid="uid://bvbylt8lx1b2" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0022.png" id="151_ligo6"]
+[ext_resource type="Texture2D" uid="uid://bdsglxyx8ah7w" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0023.png" id="152_43uxn"]
+[ext_resource type="Texture2D" uid="uid://c42kkqgvnp3kw" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0024.png" id="153_krcci"]
+[ext_resource type="Texture2D" uid="uid://lhvutolbt4t7" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0025.png" id="154_eraad"]
+[ext_resource type="Texture2D" uid="uid://cfy0bj4yevmya" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0026.png" id="155_1y0x3"]
+[ext_resource type="Texture2D" uid="uid://c04dn5gymlwii" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0027.png" id="156_jfcf2"]
+[ext_resource type="Texture2D" uid="uid://d33le33tv6mmx" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0028.png" id="157_agwl0"]
+[ext_resource type="Texture2D" uid="uid://dii7162qajbbl" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0029.png" id="158_1fscq"]
+[ext_resource type="Texture2D" uid="uid://2hog363pprjt" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0030.png" id="159_wl3mu"]
+[ext_resource type="Texture2D" uid="uid://bxcpx7u8il1i2" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0031.png" id="160_cj05s"]
+[ext_resource type="Texture2D" uid="uid://c253mikv6cjn4" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0032.png" id="161_u45up"]
+[ext_resource type="Texture2D" uid="uid://2724w4rhtdth" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0033.png" id="162_j48x8"]
+[ext_resource type="Texture2D" uid="uid://c546lqx4yvffr" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0034.png" id="163_bjae1"]
+[ext_resource type="Texture2D" uid="uid://c22dwnyshw4e3" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0035.png" id="164_lpuob"]
+[ext_resource type="Texture2D" uid="uid://cg50fokv1ty7k" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0036.png" id="165_7v42b"]
+[ext_resource type="Texture2D" uid="uid://bd76xwlg62tfv" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0037.png" id="166_jvlw0"]
+[ext_resource type="Texture2D" uid="uid://bnswipqhfn2l1" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0038.png" id="167_g1s3q"]
+[ext_resource type="Texture2D" uid="uid://ch6auk1wddor4" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0039.png" id="168_bvhyt"]
+[ext_resource type="Texture2D" uid="uid://cbqyt0qv5djpk" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0040.png" id="169_fwims"]
+[ext_resource type="Texture2D" uid="uid://b0h7hf58k8gr3" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0041.png" id="170_vstrm"]
+[ext_resource type="Texture2D" uid="uid://b1elptt5wm20s" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0042.png" id="171_ratv4"]
+[ext_resource type="Texture2D" uid="uid://c3iu1npsyayas" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0043.png" id="172_ekxkc"]
+[ext_resource type="Texture2D" uid="uid://bm04npqihvoct" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0044.png" id="173_y6643"]
+[ext_resource type="Texture2D" uid="uid://uc2ls02eeofe" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0045.png" id="174_mvbao"]
+[ext_resource type="Texture2D" uid="uid://djiob7mjl4j2l" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0046.png" id="175_psbr3"]
+[ext_resource type="Texture2D" uid="uid://0r1ht6hre7gq" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0047.png" id="176_d1qke"]
+[ext_resource type="Texture2D" uid="uid://dyy3jk2tiu8n1" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0048.png" id="177_pe8gp"]
+[ext_resource type="Texture2D" uid="uid://k47goue6lbfp" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0049.png" id="178_cbwta"]
+[ext_resource type="Texture2D" uid="uid://o76kxmm6iiue" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0050.png" id="179_31bdf"]
+[ext_resource type="Texture2D" uid="uid://evjycxaak044" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0051.png" id="180_syd2f"]
+[ext_resource type="Texture2D" uid="uid://dsyuuj75ikdib" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0052.png" id="181_vk5q4"]
+[ext_resource type="Texture2D" uid="uid://dixytd3s0jk6f" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0053.png" id="182_b6u7i"]
+[ext_resource type="Texture2D" uid="uid://dbkh25d0e7cb7" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0054.png" id="183_wb17s"]
+[ext_resource type="Texture2D" uid="uid://d2h7470r0lv8x" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0055.png" id="184_mwr8c"]
+[ext_resource type="Texture2D" uid="uid://dfg143hlh1i3u" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0056.png" id="185_jg1xe"]
+[ext_resource type="Texture2D" uid="uid://c8libynve20u8" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0057.png" id="186_bgmyh"]
+[ext_resource type="Texture2D" uid="uid://bgjkqb47aorlx" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0058.png" id="187_xaprb"]
+[ext_resource type="Texture2D" uid="uid://bmxtqfoww4dua" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0059.png" id="188_pdyyy"]
+[ext_resource type="Texture2D" uid="uid://c530d07h2plru" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0060.png" id="189_mwpf0"]
+[ext_resource type="Texture2D" uid="uid://7y85rr03f52k" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0061.png" id="190_hes67"]
+[ext_resource type="Texture2D" uid="uid://8v7uqnprj2aq" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0062.png" id="191_5exul"]
+[ext_resource type="Texture2D" uid="uid://50u5d5vgoafu" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0063.png" id="192_yf8ua"]
+[ext_resource type="Texture2D" uid="uid://cna2d042wpsiv" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0064.png" id="193_21bto"]
+[ext_resource type="Texture2D" uid="uid://drjwnkpimy65l" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0065.png" id="194_qaimo"]
+[ext_resource type="Texture2D" uid="uid://b28rtmfjgenhy" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0066.png" id="195_54bqh"]
+[ext_resource type="Texture2D" uid="uid://cwv5yr7iol7e" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0067.png" id="196_3ca3b"]
+[ext_resource type="Texture2D" uid="uid://ccfind8ce7buu" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0068.png" id="197_ukxfr"]
+[ext_resource type="Texture2D" uid="uid://cw85klivh112" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0069.png" id="198_jpb0q"]
+[ext_resource type="Texture2D" uid="uid://dqshgxkbcf1jj" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0070.png" id="199_i1gh7"]
+[ext_resource type="Texture2D" uid="uid://slfu8qvp0edg" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0071.png" id="200_hhl8f"]
+[ext_resource type="Texture2D" uid="uid://ch65q0du2uxro" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0072.png" id="201_j5n57"]
+[ext_resource type="Texture2D" uid="uid://dlikkqgb01wdq" path="res://scenes/part2/17_mirador/arbustos_mirador.png" id="202_7p3xk"]
+[ext_resource type="Texture2D" uid="uid://bburiefjewfip" path="res://scenes/part2/17_mirador/felicity_banco.png" id="203_51t8o"]
+[ext_resource type="Texture2D" uid="uid://dge1wy8266y3p" path="res://scenes/part2/17_mirador/fondo_ciudad.png" id="204_6iqk7"]
+[ext_resource type="Texture2D" uid="uid://bmt1klbp4mcll" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0001.png" id="205_uycjb"]
+[ext_resource type="Texture2D" uid="uid://hfj5gbnvoolh" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0002.png" id="206_bdh73"]
+[ext_resource type="Texture2D" uid="uid://byt0c35g0x3oo" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0003.png" id="207_1lo2b"]
+[ext_resource type="Texture2D" uid="uid://cexfqou75ocxb" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0004.png" id="208_m73my"]
+[ext_resource type="Texture2D" uid="uid://4y7ng2g8cljj" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0005.png" id="209_qfajq"]
+[ext_resource type="Texture2D" uid="uid://bjree1ntjyv68" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0006.png" id="210_bbhbd"]
+[ext_resource type="Texture2D" uid="uid://b88kodordgow4" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0007.png" id="211_gpgab"]
+[ext_resource type="Texture2D" uid="uid://cmi03rso37eah" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0008.png" id="212_rgt72"]
+[ext_resource type="Texture2D" uid="uid://xq77jhfes4sx" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0009.png" id="213_dkws3"]
+[ext_resource type="Texture2D" uid="uid://dtj4ir2qnimm8" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0010.png" id="214_nhs20"]
+[ext_resource type="Texture2D" uid="uid://60rb08xu4rpp" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0011.png" id="215_ukjk7"]
+[ext_resource type="Texture2D" uid="uid://cjg62h3c5ymau" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0012.png" id="216_wrsm2"]
+[ext_resource type="Texture2D" uid="uid://c8laqm5ffuxwu" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0013.png" id="217_s8avi"]
+[ext_resource type="Texture2D" uid="uid://cm28qr21j0s4i" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0014.png" id="218_ii01y"]
+[ext_resource type="Texture2D" uid="uid://6hm7sqyvvu0n" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0015.png" id="219_dvr8e"]
+[ext_resource type="Texture2D" uid="uid://c2b02ldxht2it" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0016.png" id="220_654qf"]
+[ext_resource type="Texture2D" uid="uid://t2bysh3hi1yh" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0017.png" id="221_q6eu3"]
+[ext_resource type="Texture2D" uid="uid://iwcbbx5vfxp" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0018.png" id="222_p8eiy"]
+[ext_resource type="Texture2D" uid="uid://cf23gjbgy2w62" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0019.png" id="223_sq7vf"]
+[ext_resource type="Texture2D" uid="uid://th38kkydr4vn" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0020.png" id="224_hwhen"]
+[ext_resource type="Texture2D" uid="uid://bpc0wjlekyjun" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0021.png" id="225_nh6ut"]
+[ext_resource type="Texture2D" uid="uid://bwm0uclyvkol6" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0022.png" id="226_4nnme"]
+[ext_resource type="Texture2D" uid="uid://ujbgp232lq2l" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0023.png" id="227_8ky38"]
+[ext_resource type="Texture2D" uid="uid://1vwwvyx582gj" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0024.png" id="228_q8uxt"]
+[ext_resource type="Texture2D" uid="uid://c17jhs6ihx5ko" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0025.png" id="229_fgnyu"]
+[ext_resource type="Texture2D" uid="uid://jafx6j6debwj" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0026.png" id="230_nytmw"]
+[ext_resource type="Texture2D" uid="uid://gj5bmjf8imb2" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0027.png" id="231_0mo2i"]
+[ext_resource type="Texture2D" uid="uid://wdvvpbjqiisp" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0028.png" id="232_kjaho"]
+[ext_resource type="Texture2D" uid="uid://c2pb3e3eiri5c" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0029.png" id="233_khy1b"]
+[ext_resource type="Texture2D" uid="uid://eyfirxah0veo" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0030.png" id="234_ft4hg"]
+[ext_resource type="Texture2D" uid="uid://dyf71y0snacfd" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0031.png" id="235_iaoou"]
+[ext_resource type="Texture2D" uid="uid://caymintjt6n2i" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0032.png" id="236_lies2"]
+[ext_resource type="Texture2D" uid="uid://nio1ano7vqqx" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0033.png" id="237_tn4b6"]
+[ext_resource type="Texture2D" uid="uid://mj1pv0ljkutm" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0034.png" id="238_312ek"]
+[ext_resource type="Texture2D" uid="uid://rgt7mqm0na13" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0035.png" id="239_m67in"]
+[ext_resource type="Texture2D" uid="uid://c0jtjwkbdg2ya" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0036.png" id="240_41rmk"]
+[ext_resource type="Texture2D" uid="uid://c022t6whtck8u" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0037.png" id="241_vgpyf"]
+[ext_resource type="Texture2D" uid="uid://clrn85wbi2tjb" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0038.png" id="242_ldiv0"]
+[ext_resource type="Texture2D" uid="uid://c2t1ry6fbnteu" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0039.png" id="243_rkdbs"]
+[ext_resource type="Texture2D" uid="uid://b01eaplda24d4" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0040.png" id="244_iqhku"]
+[ext_resource type="Texture2D" uid="uid://3ulglumd5861" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0041.png" id="245_h3ltu"]
+[ext_resource type="Texture2D" uid="uid://bdctaq4qawq77" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0042.png" id="246_1taco"]
+[ext_resource type="Texture2D" uid="uid://ca88j7v2ddxxl" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0043.png" id="247_v5nuw"]
+[ext_resource type="Texture2D" uid="uid://ej0yb4klcwr6" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0044.png" id="248_mmw27"]
+[ext_resource type="Texture2D" uid="uid://bmjan7oyrksls" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0045.png" id="249_ot25c"]
+[ext_resource type="Texture2D" uid="uid://d2n72hof85qqy" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0046.png" id="250_fch41"]
+[ext_resource type="Texture2D" uid="uid://qnu67wyp6r6l" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0047.png" id="251_uhvk1"]
+[ext_resource type="Texture2D" uid="uid://cjbsq52ldbq2" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0048.png" id="252_pjdru"]
+
+[sub_resource type="Animation" id="Animation_c37kj"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_d27ea"]
+resource_name = "nubes"
+length = 154.73334
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hsqry"]
+_data = {
+&"RESET": SubResource("Animation_c37kj"),
+&"nubes": SubResource("Animation_d27ea")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lkluq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("113_kw8ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_g0kst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_67u4u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_5ixmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_qp13i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_w4njt")
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"default",
+"speed": 14.0
+}]
+
+[sub_resource type="Animation" id="Animation_m8acs"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("flash:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("flash2:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FlashWhite:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jay7v"]
+resource_name = "flashes"
+length = 10.0
+loop_mode = 1
+step = 0.01
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("flash")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.7, 4, 6.7000003, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("flash:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.7, 4, 6.7000003, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [9, 0, 0, 0, 0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("flash2:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6, 3.6, 5.2, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [9, 0, 0, 0, 0]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("flash2")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.6, 3.6, 5.2, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("FlashWhite:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.58, 0.6, 0.98, 1.6899999, 1.71, 2.0900002, 3.59, 3.6100001, 3.99, 4.01, 4.3900003, 5.18, 5.2, 5.58, 6.68, 6.7, 7.08, 8.09, 8.110001, 8.49),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2xk2m"]
+_data = {
+&"RESET": SubResource("Animation_m8acs"),
+&"flashes": SubResource("Animation_jay7v")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sowbf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("130_xlf43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_q3doj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_w1y76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_asjvq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_tl5qo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_px1pq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_r40v2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_ki0oe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138_kbdtt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_uxf1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_5jxp5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_fx111")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_eemgb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_h33qf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_iyrqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_3qgi8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_j2ruu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_6nlgh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_48em5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_k38n5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_djnrn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_ligo6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_43uxn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_krcci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_eraad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_1y0x3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_jfcf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_agwl0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_1fscq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_wl3mu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_cj05s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_u45up")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_j48x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163_bjae1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164_lpuob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_7v42b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_jvlw0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_g1s3q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_bvhyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_fwims")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_vstrm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_ratv4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_ekxkc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_y6643")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_mvbao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_psbr3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_d1qke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_pe8gp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_cbwta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_31bdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_syd2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_vk5q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_b6u7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_wb17s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_mwr8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_jg1xe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_bgmyh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187_xaprb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_pdyyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_mwpf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_hes67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_5exul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_yf8ua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_21bto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_qaimo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_54bqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_3ca3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_ukxfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_jpb0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_i1gh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_hhl8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_j5n57")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 14.0
+}]
+
+[sub_resource type="Animation" id="Animation_m6obw"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-510.8944, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(866.3366, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_di1p2"]
+resource_name = "pajaroVolando"
+length = 10.0
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
+"points": PackedFloat32Array(-510.8944, 0, 0, 0, 0, -158.41609, -0.22828147, -58.74348, 0.5861281, 150.82785, 746.53357, -0.8144096, -209.64998, 0.85225713, 219.3929, 1632.672, -0.5737885, -147.76088, 0.2784686, 71.71068, 2063.3628, -1.6666667, -429.04288, 0, 0),
+"times": PackedFloat32Array(0, 1.3696887, 4.8864574, 8.329188, 10)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
+"points": PackedFloat32Array(866.3366, 0, 0, 0, 0, 895.04944, -0.22828147, -1.6189137, 0.5861281, 4.15667, 900.9901, -0.8144096, 0, 0.85225713, 0, 860.3961, -0.5737885, 3.8884554, 0.2784686, -1.8871286, 866.3366, -1.6666667, 0, 0, 0),
+"times": PackedFloat32Array(0, 1.3696887, 4.8864574, 8.329188, 10)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_i2cb4"]
+_data = {
+&"RESET": SubResource("Animation_m6obw"),
+&"pajaroVolando": SubResource("Animation_di1p2")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sqt0q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("205_uycjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_bdh73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_1lo2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_m73my")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_qfajq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210_bbhbd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211_gpgab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_rgt72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_dkws3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("214_nhs20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215_ukjk7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216_wrsm2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217_s8avi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("218_ii01y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("219_dvr8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("220_654qf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("221_q6eu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("222_p8eiy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("223_sq7vf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224_hwhen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225_nh6ut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("226_4nnme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("227_8ky38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("228_q8uxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("229_fgnyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("230_nytmw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("231_0mo2i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("232_kjaho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("233_khy1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("234_ft4hg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("235_iaoou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("236_lies2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("237_tn4b6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("238_312ek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("239_m67in")
+}, {
+"duration": 1.0,
+"texture": ExtResource("240_41rmk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("241_vgpyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("242_ldiv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("243_rkdbs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("244_iqhku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("245_h3ltu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("246_1taco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("247_v5nuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("248_mmw27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("249_ot25c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("250_fch41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("251_uhvk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("252_pjdru")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 16.0
+}]
+
+[node name="Part2b" type="Node2D" unique_id=1402624390]
+script = ExtResource("1_38yce")
+metadata/_custom_type_script = "uid://dsq7ol5atjcor"
+
+[node name="Layer" type="Node2D" parent="." unique_id=601783291]
+script = ExtResource("101_4kao1")
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="Parallax2D" type="Parallax2D" parent="Layer" unique_id=1839457231]
+scroll_scale = Vector2(0, 0)
+follow_viewport = false
+
+[node name="Fondo" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1904380655]
+modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
+z_index = -5
+position = Vector2(35987, 916.89355)
+scale = Vector2(109.51898, 8.25556)
+texture = ExtResource("102_nxvhu")
+
+[node name="Fondo3" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1086995357]
+modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
+z_index = -3
+position = Vector2(78317, 916.89355)
+scale = Vector2(106.19241, 8.25556)
+texture = ExtResource("102_nxvhu")
+
+[node name="Parallax2D2" type="Parallax2D" parent="Layer" unique_id=1118976570]
+scroll_scale = Vector2(0.2, 0.2)
+follow_viewport = false
+
+[node name="nubes" type="Node2D" parent="Layer/Parallax2D2" unique_id=1049864347]
+position = Vector2(1146, 1241)
+
+[node name="animNubes" type="AnimationPlayer" parent="Layer/Parallax2D2/nubes" unique_id=187521485]
+libraries/ = SubResource("AnimationLibrary_hsqry")
+autoplay = &"nubes"
+
+[node name="Parallax2D3" type="Parallax2D" parent="Layer" unique_id=564961397]
+scroll_scale = Vector2(0, 0)
+follow_viewport = false
+
+[node name="Parallax2D4" type="Parallax2D" parent="Layer" unique_id=1196285133]
+scroll_scale = Vector2(0.4, 0.4)
+follow_viewport = false
+
+[node name="TorreReloj" type="Node2D" parent="Layer/Parallax2D4" unique_id=1917424411]
+position = Vector2(1146, 1241)
+
+[node name="Parallax2D5" type="Parallax2D" parent="Layer" unique_id=2114070428]
+follow_viewport = false
+
+[node name="Beat21" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(59194, 762)
+script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="TextBox6" parent="Beat21" unique_id=1086103240 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = -871.0
+offset_top = -664.0
+offset_right = -72.0
+offset_bottom = 19.0
+text = "Volví a empezar, poco a poco, con ganas de devolver la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]ilusión[/font][/color] y aquel aire de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]libertad[/font][/color] que da hacerse la ropa una misma.
+"
+
+[node name="CameraGuide" type="Node2D" parent="Beat21" unique_id=1505083535]
+script = ExtResource("4_b7jmc")
+
+[node name="Beat31" type="Node2D" parent="." unique_id=776209267 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(59194, 762)
+script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="TextBox7" parent="Beat31" unique_id=1603631282 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = 102.0
+offset_top = -413.0
+offset_right = 901.0
+offset_bottom = 279.0
+text = "Bajo el nombre prestado de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Olga del Castillo[/font][/color], inspirado en el pueblo de mi padre, empecé a escribir en la revista [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Siluetas[/font][/color]. Así logré entrar en los hogares de las [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]grandes firmas[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]compartir con sus lectoras[/font][/color] consejos e ideas."
+
+[node name="RevistaAbierta" type="Sprite2D" parent="Beat31" unique_id=1200031955]
+position = Vector2(6, -88.5)
+texture = ExtResource("103_ymt8s")
+
+[node name="ChicasLeyendo" type="Sprite2D" parent="Beat31" unique_id=1328140701]
+position = Vector2(-13, 557.5)
+texture = ExtResource("104_a2w3u")
+
+[node name="CameraGuide" type="Node2D" parent="Beat31" unique_id=761551874]
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat31" unique_id=714112008]
+wait_time = 0.6
+one_shot = true
+
+[node name="Beat22" type="Node2D" parent="." unique_id=1380089806 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(61365, 762)
+script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ParedRadio" type="Sprite2D" parent="Beat22" unique_id=957822000]
+position = Vector2(852.9961, 6)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("105_m4r40")
+
+[node name="FeliRadio" type="Sprite2D" parent="Beat22" unique_id=63528044]
+z_index = 3
+position = Vector2(-400, 334)
+texture = ExtResource("106_0jpwr")
+
+[node name="CameraGuide" type="Node2D" parent="Beat22" unique_id=793469894]
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat22" unique_id=939781981]
+wait_time = 2.0
+one_shot = true
+
+[node name="TextBox8" parent="Beat22" unique_id=1808270843 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = -291.0
+offset_top = -699.0
+offset_right = 848.0
+offset_bottom = 115.0
+text = "Entendí que para enseñar había que hacer valer mi palabra, y me fui a la radio. 
+
+Dos veces por semana entraba en Radio Barcelona y hablaba delante del aparato, sin verles la cara. Y me pasaban consultas y más consultas: de cómo cortar un vestido, de modas de antes y de penas y apuros de dentro de casa. Yo les respondía lo que sabía, y volví a tener alumnas."
+
+[node name="Beat23" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
+position = Vector2(64298, 762)
+script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
+wait_for_click_to_advance = false
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="RadioInteraction" parent="Beat23" unique_id=1546639483 instance=ExtResource("107_00dy8")]
+position = Vector2(0, 0)
+scale = Vector2(0.85, 0.85)
+
+[node name="CameraGuide" type="Node2D" parent="Beat23" unique_id=1414279606]
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat23" unique_id=1155966860]
+one_shot = true
+
+[node name="Beat24" type="Node2D" parent="." unique_id=1415551585 node_paths=PackedStringArray("camera_guide")]
+z_index = 5
+position = Vector2(66673, 762)
+script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
+zoom_out = 1.0
+transition_type = 4
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Tren" type="Sprite2D" parent="Beat24" unique_id=1407910644]
+position = Vector2(477.47656, 231.39996)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("108_li40j")
+
+[node name="AlumnasExpansion" type="Sprite2D" parent="Beat24" unique_id=932595754]
+position = Vector2(125.99611, 484.40002)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("109_7pph3")
+
+[node name="EdificioExpansion" type="Sprite2D" parent="Beat24" unique_id=95816026]
+position = Vector2(2425.4766, 9.999985)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("110_u8hg7")
+
+[node name="CameraGuide" type="Node2D" parent="Beat24" unique_id=838744428]
+position = Vector2(578, 0)
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat24" unique_id=138167313]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="TextBox9" parent="Beat24" unique_id=1518508737 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = -369.0
+offset_top = -735.0
+offset_right = 986.0
+offset_bottom = -43.0
+text = "Los tiempos apretaban, y yo, testaruda como siempre, quise que la escuela volviera a ser aquel proyecto al que tanto cariño le había puesto.
+
+Como ya me conocían, volví a juntar chicas. Las llevaba a pasarelas y las traía a residencias, de arriba abajo, y les enseñaba cómo rodaba de verdad el oficio de la moda."
+
+[node name="Beat25" type="Node2D" parent="." unique_id=1916420086]
+position = Vector2(66673, 762)
+script = ExtResource("3_8e4dl")
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="ModeloExpansion" type="Sprite2D" parent="Beat25" unique_id=856821590]
+z_index = 5
+position = Vector2(4337, 0)
+texture = ExtResource("111_bmksf")
+
+[node name="Publico" type="Sprite2D" parent="Beat25" unique_id=1179191593]
+z_index = 6
+position = Vector2(4715, 478)
+texture = ExtResource("112_8lrcy")
+
+[node name="CameraGuide" type="Node2D" parent="Beat25" unique_id=880703580]
+z_index = 100
+position = Vector2(4612, 0)
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat25" unique_id=1834284545]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Flashes" type="Node2D" parent="Beat25" unique_id=945526207]
+
+[node name="flash" type="AnimatedSprite2D" parent="Beat25/Flashes" unique_id=1551078888]
+z_index = 20
+position = Vector2(4108, 611)
+sprite_frames = SubResource("SpriteFrames_lkluq")
+frame = 9
+
+[node name="flash2" type="AnimatedSprite2D" parent="Beat25/Flashes" unique_id=1436856419]
+z_index = 20
+position = Vector2(5279, 397)
+sprite_frames = SubResource("SpriteFrames_lkluq")
+frame = 9
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Beat25/Flashes" unique_id=1585275981]
+libraries/ = SubResource("AnimationLibrary_2xk2m")
+autoplay = &"flashes"
+
+[node name="FlashWhite" type="Sprite2D" parent="Beat25/Flashes" unique_id=595319244]
+modulate = Color(1, 1, 1, 0)
+z_index = 100
+position = Vector2(4604, 45.000008)
+scale = Vector2(21.783169, 17.052046)
+texture = ExtResource("119_2xnun")
+
+[node name="TextBox10" parent="Beat25" unique_id=426499183 instance=ExtResource("100_5mo1b")]
+z_index = 101
+offset_left = 5047.0
+offset_top = -526.0
+offset_right = 5612.0
+offset_bottom = 436.0
+text = "Conseguimos pasarelas y muestras de las alumnas.
+Por fin teníamos algo nuestro para enseñar con condiciones. "
+
+[node name="Beat26" type="Node2D" parent="." unique_id=1055196657]
+z_index = 20
+position = Vector2(73414, 762)
+script = ExtResource("3_8e4dl")
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="TextBox11" parent="Beat26" unique_id=872658440 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = -724.0
+offset_top = -678.0
+offset_right = 734.0
+offset_bottom = 284.0
+text = "Y volví al papel, a enseñar por correspondencia. Con libros de historia, y explicando el método que habíamos sacado adelante, y con cartas a las chicas que querían aprender, y dando charlas en otras capitales de Europa.
+
+Poco a poco, volvimos a encontrar nuestro sitio."
+
+[node name="FeliEscribiendo" type="Sprite2D" parent="Beat26" unique_id=2144044374]
+position = Vector2(757, 357.5)
+texture = ExtResource("120_gsa4g")
+
+[node name="Libros" type="Sprite2D" parent="Beat26" unique_id=380147212]
+z_index = 5
+position = Vector2(-558, 816.5)
+texture = ExtResource("121_kh1du")
+
+[node name="ParedFeliescribiendo" type="Sprite2D" parent="Beat26" unique_id=2101243063]
+z_index = -16
+position = Vector2(701, 3)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("122_56gki")
+
+[node name="CameraGuide" type="Node2D" parent="Beat26" unique_id=292975456]
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat26" unique_id=1585517727]
+wait_time = 2.0
+one_shot = true
+
+[node name="Beat27" type="Node2D" parent="." unique_id=1287887323]
+z_index = 50
+position = Vector2(77344, 762)
+script = ExtResource("3_8e4dl")
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="TextBox13" parent="Beat27" unique_id=1648530942 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = -621.0
+offset_top = -704.0
+offset_right = 799.0
+offset_bottom = -38.0
+text = "Muchos años me acompañó Pedro Rodríguez Cervera, que fue profesor en la escuela y uno de los grandes de la moda.
+
+Y me dieron la llave de la ciudad, el honor más grande de esta Barcelona que me vio crecer y por la que di tanto."
+
+[node name="CameraGuide" type="Node2D" parent="Beat27" unique_id=2096122376]
+z_index = 100
+script = ExtResource("4_b7jmc")
+
+[node name="ChicaLlave" type="Sprite2D" parent="Beat27" unique_id=940945583]
+z_index = 15
+position = Vector2(636, 371)
+texture = ExtResource("123_ilqxv")
+
+[node name="Felicity" type="Sprite2D" parent="Beat27" unique_id=213163690]
+z_index = 12
+position = Vector2(-144.5, 322)
+texture = ExtResource("124_0le8m")
+
+[node name="GenteAplaudiendo" type="Sprite2D" parent="Beat27" unique_id=542278285]
+z_index = 10
+position = Vector2(92, 4)
+scale = Vector2(1.01, 1.01)
+texture = ExtResource("125_3wm63")
+
+[node name="PedroRodriguez" type="Sprite2D" parent="Beat27" unique_id=492338776]
+z_index = 10
+position = Vector2(-669.5, 291)
+texture = ExtResource("126_kmdmi")
+
+[node name="Timer" type="Timer" parent="Beat27" unique_id=551795048]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat28" type="Node2D" parent="." unique_id=1073014481]
+z_index = 100
+position = Vector2(80531, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+wait_for_click_to_advance = false
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat28" unique_id=163780413]
+script = ExtResource("4_b7jmc")
+
+[node name="CityKeyInteraction" parent="Beat28" unique_id=548243599 instance=ExtResource("127_ca7eu")]
+position = Vector2(0, 100)
+
+[node name="Timer" type="Timer" parent="Beat28" unique_id=1644008114]
+one_shot = true
+
+[node name="Beat29" type="Node2D" parent="." unique_id=1840885048]
+z_index = 100
+position = Vector2(83673, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="PublicoFondo" type="Sprite2D" parent="Beat29" unique_id=174355465]
+position = Vector2(83.66692, 455.29715)
+scale = Vector2(0.990099, 0.990099)
+texture = ExtResource("128_6yclw")
+
+[node name="FeliRecibiendollave" type="Sprite2D" parent="Beat29" unique_id=1794019284]
+position = Vector2(77.72161, 24.604023)
+scale = Vector2(1.089109, 1.089109)
+texture = ExtResource("129_wb7wy")
+
+[node name="CameraGuide" type="Node2D" parent="Beat29" unique_id=1576856011]
+script = ExtResource("4_b7jmc")
+
+[node name="Timer" type="Timer" parent="Beat29" unique_id=1866267583]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Beat30" type="Node2D" parent="." unique_id=2057084841]
+z_index = 100
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="Pájaro" type="Node2D" parent="Beat30" unique_id=849943314]
+position = Vector2(-510.8944, 866.3366)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=719669669]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(30.695854, -580.19794)
+scale = Vector2(0.02, 0.02)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=989522502]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(11.883976, -571.2871)
+scale = Vector2(0.02, 0.02)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+frame = 15
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=497503944]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(47.52754, -566.3367)
+scale = Vector2(0.02, 0.02)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+frame = 32
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=835078179]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(-8.908104, -579.20795)
+scale = Vector2(0.02, 0.02)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+frame = 45
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Beat30/Pájaro" unique_id=235306227]
+libraries/ = SubResource("AnimationLibrary_i2cb4")
+
+[node name="ArbustosMirador" type="Sprite2D" parent="Beat30" unique_id=920346825]
+position = Vector2(921.66724, 569.30695)
+texture = ExtResource("202_7p3xk")
+
+[node name="FelicityBanco" type="Sprite2D" parent="Beat30" unique_id=1972401059]
+z_index = -1
+position = Vector2(397.90146, 403.9604)
+scale = Vector2(0.990099, 0.990099)
+texture = ExtResource("203_51t8o")
+
+[node name="CameraGuide" type="Node2D" parent="Beat30" unique_id=1615964456]
+position = Vector2(764.35645, -95.0495)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="FondoCiudad" type="Sprite2D" parent="Beat30" unique_id=680846865]
+z_index = -23
+position = Vector2(705.938, 603.9603)
+texture = ExtResource("204_6iqk7")
+
+[node name="humos" type="Node2D" parent="Beat30" unique_id=729055408]
+z_index = -25
+position = Vector2(-140.59406, 57.425743)
+
+[node name="Humo" type="AnimatedSprite2D" parent="Beat30/humos" unique_id=1428056847]
+z_index = -20
+position = Vector2(1489.109, 372.27722)
+scale = Vector2(0.4, 0.4)
+sprite_frames = SubResource("SpriteFrames_sqt0q")
+autoplay = "default"
+frame = 5
+
+[node name="Humo2" type="AnimatedSprite2D" parent="Beat30/humos" unique_id=272491242]
+z_index = -20
+position = Vector2(1447.5248, 385.14853)
+scale = Vector2(0.44, 0.44)
+sprite_frames = SubResource("SpriteFrames_sqt0q")
+autoplay = "default"
+frame = 10
+
+[node name="TextBox15" parent="Beat30" unique_id=1735974956 instance=ExtResource("100_5mo1b")]
+z_index = 15
+offset_left = -276.2407
+offset_top = -922.7723
+offset_right = 1799.0015
+offset_bottom = -256.77228
+text = "Desde aquí arriba, después de todo, la ciudad queda lejos, como si por fin hubiera llegado hasta aquí.
+
+Y una, sin darse cuenta, ha ido cambiando con los años. Vestidos, uniformes, radio, cartas. 
+
+Por Gràcia, quedan patrones en cajones y tizas y tijeras por pisos que ya no veré. Todo lo que enseñé, repartido por las calles, andando solo."
+
+[node name="Timer" type="Timer" parent="Beat30" unique_id=1583563532]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[connection signal="finished" from="Beat21/TextBox6" to="Beat21" method="stop"]
+[connection signal="finished" from="Beat31/TextBox7" to="Beat31/Timer" method="start"]
+[connection signal="timeout" from="Beat31/Timer" to="Beat31" method="stop"]
+[connection signal="timeout" from="Beat22/Timer" to="Beat22" method="stop"]
+[connection signal="finished" from="Beat22/TextBox8" to="Beat22/Timer" method="start"]
+[connection signal="finished" from="Beat23/RadioInteraction" to="Beat23/Timer" method="start"]
+[connection signal="timeout" from="Beat23/Timer" to="Beat23" method="stop"]
+[connection signal="timeout" from="Beat24/Timer" to="Beat24" method="stop"]
+[connection signal="timeout" from="Beat25/Timer" to="Beat25" method="stop"]
+[connection signal="finished" from="Beat26/TextBox11" to="Beat26/Timer" method="start"]
+[connection signal="timeout" from="Beat26/Timer" to="Beat26" method="stop"]
+[connection signal="timeout" from="Beat27/Timer" to="Beat27" method="stop"]
+[connection signal="finished" from="Beat28/CityKeyInteraction" to="Beat28/Timer" method="start"]
+[connection signal="timeout" from="Beat28/Timer" to="Beat28" method="stop"]
+[connection signal="timeout" from="Beat29/Timer" to="Beat29" method="stop"]
+[connection signal="timeout" from="Beat30/Timer" to="Beat30" method="stop"]

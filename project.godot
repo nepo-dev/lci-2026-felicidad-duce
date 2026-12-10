@@ -17,6 +17,10 @@ boot_splash/bg_color=Color(0.99607843, 0.91764706, 0.92941177, 1)
 boot_splash/image="uid://crlgf286st7kd"
 config/icon="uid://crlgf286st7kd"
 
+[autoload]
+
+Camera="*uid://c72xsf2iba5ae"
+
 [display]
 
 window/size/viewport_width=2048
