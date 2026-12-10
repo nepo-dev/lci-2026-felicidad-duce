@@ -26,6 +26,9 @@ func _ready() -> void:
 	drawing_board.percentage = percentage
 	drawing_board.grid_size = grid_size
 
+	$Layer.hide_layer()
+	$Layer/AnimationPlayer.play("RESET")
+
 
 func _on_drawing_finished() -> void:
 	await _show_full_drawing().finished
@@ -36,10 +39,16 @@ func _on_drawing_finished() -> void:
 		drawing_board.reset()
 		drawing_board.color = Color.TRANSPARENT
 		await _animate_new_drawing().finished
-		_animate_transition(drawings[drawings_finished])
+		_avoid_tutorial_from_showing()
+		await _animate_transition(drawings[drawings_finished]).finished
+		_avoid_tutorial_from_showing()
 	else:
 		finished.emit()
 
+
+func _avoid_tutorial_from_showing():
+	drawing_board._is_idle = false
+	drawing_board._last_time_without_input = Time.get_ticks_msec()
 
 func _animate_new_drawing() -> Tween:
 	var tween := create_tween()
@@ -58,3 +67,12 @@ func _show_full_drawing() -> Tween:
 	var tween := create_tween()
 	tween.tween_property(drawing_board, "color", Color.TRANSPARENT, transition_duration)
 	return tween
+
+
+func _on_drawing_board_idle() -> void:
+	$Layer.show_layer()
+	$Layer/AnimationPlayer.play("tutorial")
+
+func _on_drawing_board_received_input() -> void:
+	await $Layer.hide_layer().finished
+	$Layer/AnimationPlayer.play("RESET")

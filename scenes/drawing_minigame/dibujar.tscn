@@ -8,9 +8,99 @@
 [ext_resource type="Shader" uid="uid://b8312ffhu8j6a" path="res://scenes/drawing_minigame/mask.gdshader" id="5_3jfp7"]
 [ext_resource type="Script" uid="uid://dhrl706aicsm3" path="res://scenes/drawing_minigame/DrawLayer.gd" id="6_m7gij"]
 [ext_resource type="Texture2D" uid="uid://bxprhssepwdj6" path="res://scenes/drawing_minigame/Brush.png" id="7_fstge"]
+[ext_resource type="Texture2D" uid="uid://bipkiyap33iln" path="res://components/slide_button/button.svg" id="9_84nnd"]
+[ext_resource type="Script" uid="uid://b5yui4s13ipdq" path="res://components/framework/layer/layer.gd" id="9_m7gij"]
+[ext_resource type="PackedScene" uid="uid://c8rk5q35wtqir" path="res://components/trail.tscn" id="9_p47jq"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_nye1r"]
 shader = ExtResource("5_3jfp7")
+
+[sub_resource type="Animation" id="Animation_84nnd"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Layer/TutorialBoton:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-235, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Layer/TutorialBoton:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-110, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Layer/Trail")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"reset"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_p47jq"]
+resource_name = "tutorial"
+length = 4.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Layer/TutorialBoton:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(-267.7143, -0.25, 0, 0, 3.5431213, -0.20848846, -0.3, -90.34964, 0, 0, -228.73994, -0.24069959, 147.03961, 0, 0, 146.83113, -0.29999995, -143.49649, 0, 0, -161.4206, -0.20000005, 171.84148, 0, 0, 184.03392, -0.29999995, -81.49184, 0, 0),
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Layer/TutorialBoton:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(-9.066299, -0.25, 0, 0, -5.314682, -170.2784, -0.19999999, 108.06525, 0, 0, 83.05491, -0.32147622, -120.46619, 0, 0, -23.238789, -0.29999995, 99.20745, 0, 0, 260.21106, -0.29999995, -81.49182, 0, 0, 164.54674, -0.29999995, 88.57808, 0, 0),
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5)
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Layer/Trail")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"reset"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_m7gij"]
+_data = {
+&"RESET": SubResource("Animation_84nnd"),
+&"tutorial": SubResource("Animation_p47jq")
+}
 
 [node name="Dibujar" type="Node2D" unique_id=1154869635 node_paths=PackedStringArray("drawings")]
 script = ExtResource("1_10lr7")
@@ -44,4 +134,23 @@ brush_texture = ExtResource("7_fstge")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1581239833]
 
+[node name="Layer" type="Node2D" parent="." unique_id=58200528]
+script = ExtResource("9_m7gij")
+visible_at_start = false
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="Trail" parent="Layer" unique_id=1757408974 node_paths=PackedStringArray("object_to_follow") instance=ExtResource("9_p47jq")]
+object_to_follow = NodePath("../TutorialBoton")
+
+[node name="TutorialBoton" type="Sprite2D" parent="Layer" unique_id=787164489]
+position = Vector2(-235, -110)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("9_84nnd")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer" unique_id=533426587]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_m7gij")
+
 [connection signal="finished" from="DrawingBoard" to="." method="_on_drawing_finished"]
+[connection signal="idle" from="DrawingBoard" to="." method="_on_drawing_board_idle"]
+[connection signal="received_input" from="DrawingBoard" to="." method="_on_drawing_board_received_input"]

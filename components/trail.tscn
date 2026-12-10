@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c8rk5q35wtqir"]
+
+[ext_resource type="Script" uid="uid://clxmc1yaakvsf" path="res://scenes/drawing_minigame/tutorial_button_trail.gd" id="1_sjo7d"]
+
+[sub_resource type="Curve" id="Curve_1ly3r"]
+_data = [Vector2(0.32929915, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="Trail" type="Line2D" unique_id=1757408974 node_paths=PackedStringArray("object_to_follow")]
+scale = Vector2(0.75, 0.75)
+width = 66.0
+width_curve = SubResource("Curve_1ly3r")
+default_color = Color(0.7, 0.67946666, 0.54599994, 1)
+joint_mode = 2
+script = ExtResource("1_sjo7d")
+object_to_follow = NodePath("")
+max_points = 70

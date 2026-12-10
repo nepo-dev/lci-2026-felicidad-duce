@@ -11,10 +11,12 @@ func _ready() -> void:
 	if not visible_at_start:
 		modulate = Color.TRANSPARENT
 
-func show_layer() -> void:
+func show_layer() -> Tween:
 	var tween := create_tween()
 	tween.tween_property(self, "modulate", original_color, transition_time)
+	return tween
 
-func hide_layer() -> void:
+func hide_layer() -> Tween:
 	var tween := create_tween()
 	tween.tween_property(self, "modulate", Color.TRANSPARENT, transition_time)
+	return tween
