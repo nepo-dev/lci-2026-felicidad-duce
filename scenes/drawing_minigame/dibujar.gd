@@ -17,6 +17,7 @@ var drawings_finished: int = 0
 @export var transition_duration: float = 1
 @onready var drawing_board: ColorRect = $DrawingBoard
 @onready var _drawing_board_original_color: Color = drawing_board.color
+@onready var tutorial_timer: Timer = $Layer/TutorialTimer
 
 func _ready() -> void:
 	for drawing in drawings:
@@ -28,9 +29,11 @@ func _ready() -> void:
 
 	$Layer.hide_layer()
 	$Layer/AnimationPlayer.play("RESET")
+	tutorial_timer.timeout.connect(_on_tutorial_timer_timeout)
 
 
 func _on_drawing_finished() -> void:
+	tutorial_timer.process_mode = Node.PROCESS_MODE_DISABLED
 	await _show_full_drawing().finished
 	await get_tree().create_timer(time_to_show_drawing).timeout
 
@@ -39,16 +42,11 @@ func _on_drawing_finished() -> void:
 		drawing_board.reset()
 		drawing_board.color = Color.TRANSPARENT
 		await _animate_new_drawing().finished
-		_avoid_tutorial_from_showing()
 		await _animate_transition(drawings[drawings_finished]).finished
-		_avoid_tutorial_from_showing()
 	else:
 		finished.emit()
+	tutorial_timer.process_mode = Node.PROCESS_MODE_INHERIT
 
-
-func _avoid_tutorial_from_showing():
-	drawing_board._is_idle = false
-	drawing_board._last_time_without_input = Time.get_ticks_msec()
 
 func _animate_new_drawing() -> Tween:
 	var tween := create_tween()
@@ -69,9 +67,16 @@ func _show_full_drawing() -> Tween:
 	return tween
 
 
-func _on_drawing_board_idle() -> void:
+func _avoid_tutorial_from_showing():
+	$Layer.modulate = Color.TRANSPARENT
+	$Layer/AnimationPlayer.play("RESET")
+	drawing_board._is_idle = false
+	drawing_board._last_time_without_input = Time.get_ticks_msec()
+
+func _on_tutorial_timer_timeout() -> void:
 	$Layer.show_layer()
 	$Layer/AnimationPlayer.play("tutorial")
+
 
 func _on_drawing_board_received_input() -> void:
 	await $Layer.hide_layer().finished
