@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/pared_radio.png-95d11045de26a1062432a17ae6d25
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

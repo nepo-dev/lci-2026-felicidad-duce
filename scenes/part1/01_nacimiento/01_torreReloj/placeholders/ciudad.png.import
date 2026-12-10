@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/ciudad.png-8c4d89696a21f80378c2e3fcb4aacca1.c
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

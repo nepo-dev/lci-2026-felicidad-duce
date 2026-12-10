@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/escola farigola.png-24d376a202a704ddf64180131
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

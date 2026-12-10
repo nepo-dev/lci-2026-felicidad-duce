@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/personajes_pintando.png-65e9680a3f7d419757998
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

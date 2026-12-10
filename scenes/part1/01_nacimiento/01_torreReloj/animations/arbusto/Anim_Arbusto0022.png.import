@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Anim_Arbusto0022.png-4b90e72c79d63f790cc157c6
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Faith Camps.png-6e213df32da884d790e6cd4690b2a
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

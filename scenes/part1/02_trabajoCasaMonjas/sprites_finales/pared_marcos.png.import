@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/pared_marcos.png-89e5ab4f27bd349fbc2d938b0a5a
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

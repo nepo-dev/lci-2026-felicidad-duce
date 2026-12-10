@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/ondas_radio.png-f7eb9a3634db867a009a4fa4283ab
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

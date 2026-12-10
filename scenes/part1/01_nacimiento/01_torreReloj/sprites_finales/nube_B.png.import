@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/nube_B.png-306a28772301fad158956f4730441cdf.c
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

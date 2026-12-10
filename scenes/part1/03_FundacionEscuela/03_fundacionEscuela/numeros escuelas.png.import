@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/numeros escuelas.png-d947b99df230ae1bc6198496
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

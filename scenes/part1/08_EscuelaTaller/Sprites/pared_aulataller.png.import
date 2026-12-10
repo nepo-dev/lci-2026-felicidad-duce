@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/pared_aulataller.png-d8940255c3d1e09e8ed1b2e2
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

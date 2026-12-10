@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/pedro_rodriguez.png-f2cf62e01184683e982343c69
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

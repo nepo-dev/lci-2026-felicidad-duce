@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/empaquetando.png-a9da90179d0ad32ef30b593f2384
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

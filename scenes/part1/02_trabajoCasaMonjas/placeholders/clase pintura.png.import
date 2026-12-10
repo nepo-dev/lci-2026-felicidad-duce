@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/clase pintura.png-0e5bc56f10496d0e08a68236db8
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

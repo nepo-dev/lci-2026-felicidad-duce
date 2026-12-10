@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Anim_Bocadillo0009.png-6b8f3fb7b60f32bde5002e
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

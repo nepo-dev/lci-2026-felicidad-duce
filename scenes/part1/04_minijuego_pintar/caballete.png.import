@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/caballete.png-6d1a04733e18cd28dc05b2d6bacf806
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

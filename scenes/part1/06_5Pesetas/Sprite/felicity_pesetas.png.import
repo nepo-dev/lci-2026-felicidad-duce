@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/felicity_pesetas.png-95a21c7e96b019d444b66c0c
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

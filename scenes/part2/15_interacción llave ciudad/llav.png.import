@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/llav.png-384789089627698f670be774f63e1b31.cte
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

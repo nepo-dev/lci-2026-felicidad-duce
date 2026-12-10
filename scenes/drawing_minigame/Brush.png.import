@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Brush.png-da8e2595718dc1c1cc16b35d9fc7e31d.ct
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

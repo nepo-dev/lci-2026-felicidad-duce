@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Anim_Retrato_Madre0020.png-d1ba7e92e56241862f
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

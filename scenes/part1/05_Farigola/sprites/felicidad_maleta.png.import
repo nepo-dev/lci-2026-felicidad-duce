@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/felicidad_maleta.png-76b7086ee0604690bd0e4932
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

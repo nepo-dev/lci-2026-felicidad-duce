@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/chica_llave.png-4da27fc03a37ca217494469ad6f04
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
