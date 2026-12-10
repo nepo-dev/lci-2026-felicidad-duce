@@ -1,6 +1,9 @@
 @tool
 extends CharacterBody2D
 
+signal grabbed
+signal released
+
 ## Makes it so that the key can only be moved vertically.
 @export var lock_x: bool = false
 ## Makes it so that the key can only be moved horizontally.
@@ -26,10 +29,12 @@ func _input(ev: InputEvent):
 			and (grab_from_all_screen or _is_mouse_inside_rect()):
 			# TODO check if mouse is inside area before starting drag
 			_is_dragging = true
+			grabbed.emit()
 		elif _is_dragging and not ev.is_pressed():
 			release()
 
 func release() -> void:
+	released.emit()
 	_is_dragging = false
 	global_transform = _original_transform
 	queue_redraw()

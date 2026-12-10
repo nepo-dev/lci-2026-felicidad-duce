@@ -15,6 +15,11 @@
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_nye1r"]
 shader = ExtResource("5_3jfp7")
 
+[sub_resource type="Gradient" id="Gradient_m7gij"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.23301175, 0.9746225, 1)
+colors = PackedColorArray(0.7, 0.67689997, 0.54599994, 0, 0.7019608, 0.6784314, 0.54509807, 1, 0.7, 0.67689997, 0.54599994, 1)
+
 [sub_resource type="Animation" id="Animation_84nnd"]
 length = 0.001
 tracks/0/type = "bezier"
@@ -140,9 +145,12 @@ visible_at_start = false
 metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 
 [node name="Trail" parent="Layer" unique_id=1757408974 node_paths=PackedStringArray("object_to_follow") instance=ExtResource("9_p47jq")]
+z_index = 19
+gradient = SubResource("Gradient_m7gij")
 object_to_follow = NodePath("../TutorialBoton")
 
 [node name="TutorialBoton" type="Sprite2D" parent="Layer" unique_id=787164489]
+z_index = 20
 position = Vector2(-235, -110)
 scale = Vector2(0.75, 0.75)
 texture = ExtResource("9_84nnd")

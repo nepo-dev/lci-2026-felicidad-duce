@@ -7,12 +7,14 @@ signal finished
 @export_range(0, 4) var happy_transition_time: float = 1
 @export var transition_curve: Tween.TransitionType = Tween.TRANS_LINEAR
 @export var client_list: Array[Client]
+@export var time_to_tutorial: float
 
 @onready var client: Sprite2D = $Client
 @onready var client_satisfied: Sprite2D = $Client2
 @onready var key = $Key
 @onready var patron: Sprite2D = $Key/Patron
 @onready var patron_origin: Node2D = $PatronOrigin
+@onready var tutorial_timer: Timer = $TutorialTimer
 var _current_client: int = 0
 var _is_transitioning: bool = false
 
@@ -95,3 +97,13 @@ func _patron_disappear() -> Tween:
 	tween.tween_property(key, "modulate", Color.TRANSPARENT, appear_transition_time)
 
 	return tween
+
+func _on_key_grabbed() -> void:
+	tutorial_timer.stop()
+	$AnimationPlayer.play("RESET")
+
+func _on_key_released() -> void:
+	tutorial_timer.start()
+
+func _on_tutorial_timer_timeout() -> void:
+	$AnimationPlayer.play("tutorial")

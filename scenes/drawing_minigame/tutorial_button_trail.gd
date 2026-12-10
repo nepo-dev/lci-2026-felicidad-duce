@@ -8,7 +8,7 @@ func _ready() -> void:
 
 
 func _process(_delta: float) -> void:
-	add_point(object_to_follow.global_position)
+	add_point(object_to_follow.global_position - global_position)
 	if points.size() > max_points:
 		remove_point(0)
 
