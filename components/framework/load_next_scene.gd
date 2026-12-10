@@ -29,7 +29,7 @@ func instantiate_scene(scene: PackedScene) -> void:
 	next_sequence.close_to_finish.connect(get_parent().queue_free)
 
 func start() -> void:
-	if not next_scene:
+	if not next_sequence:
 		instantiate_scene(ResourceLoader.load_threaded_get(next_scene))
 	next_sequence.process_mode = Node.PROCESS_MODE_INHERIT
 	next_sequence.start()
