@@ -61,7 +61,9 @@
 [ext_resource type="Texture2D" uid="uid://cfy0bj4yevmya" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0026.png" id="155_1y0x3"]
 [ext_resource type="Texture2D" uid="uid://c04dn5gymlwii" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0027.png" id="156_jfcf2"]
 [ext_resource type="Texture2D" uid="uid://d33le33tv6mmx" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0028.png" id="157_agwl0"]
+[ext_resource type="FontFile" uid="uid://cvxwkiiowaal5" path="res://scenes/fonts/Fraunces_72pt-SemiBold.ttf" id="157_ier1f"]
 [ext_resource type="Texture2D" uid="uid://dii7162qajbbl" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0029.png" id="158_1fscq"]
+[ext_resource type="FontFile" uid="uid://b7fk0fo7xcfit" path="res://scenes/fonts/SpaceGrotesk-Regular.ttf" id="158_jo65v"]
 [ext_resource type="Texture2D" uid="uid://2hog363pprjt" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0030.png" id="159_wl3mu"]
 [ext_resource type="Texture2D" uid="uid://bxcpx7u8il1i2" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0031.png" id="160_cj05s"]
 [ext_resource type="Texture2D" uid="uid://c253mikv6cjn4" path="res://scenes/part2/animacionesReutilizables/fotogramas pajaro/final-0032.png" id="161_u45up"]
@@ -156,190 +158,6 @@
 [ext_resource type="Texture2D" uid="uid://d2n72hof85qqy" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0046.png" id="250_fch41"]
 [ext_resource type="Texture2D" uid="uid://qnu67wyp6r6l" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0047.png" id="251_uhvk1"]
 [ext_resource type="Texture2D" uid="uid://cjbsq52ldbq2" path="res://scenes/part2/animacionesReutilizables/fotogramas humo fabrica/final-0048.png" id="252_pjdru"]
-
-[sub_resource type="Animation" id="Animation_c37kj"]
-length = 0.001
-
-[sub_resource type="Animation" id="Animation_d27ea"]
-resource_name = "nubes"
-length = 154.73334
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_hsqry"]
-_data = {
-&"RESET": SubResource("Animation_c37kj"),
-&"nubes": SubResource("Animation_d27ea")
-}
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_lkluq"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("113_kw8ec")
-}, {
-"duration": 1.0,
-"texture": ExtResource("114_g0kst")
-}, {
-"duration": 1.0,
-"texture": ExtResource("115_67u4u")
-}, {
-"duration": 1.0,
-"texture": ExtResource("116_5ixmy")
-}, {
-"duration": 1.0,
-"texture": ExtResource("117_qp13i")
-}, {
-"duration": 1.0,
-"texture": ExtResource("118_w4njt")
-}, {
-"duration": 1.0,
-"texture": null
-}, {
-"duration": 1.0,
-"texture": null
-}, {
-"duration": 1.0,
-"texture": null
-}, {
-"duration": 1.0,
-"texture": null
-}],
-"loop": 0,
-"name": &"default",
-"speed": 14.0
-}]
-
-[sub_resource type="Animation" id="Animation_m8acs"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("flash:frame")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [9]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("flash2:frame")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [9]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("FlashWhite:modulate")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(1, 1, 1, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_jay7v"]
-resource_name = "flashes"
-length = 10.0
-loop_mode = 1
-step = 0.01
-tracks/0/type = "method"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("flash")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(1.7, 4, 6.7000003, 8.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"values": [{
-"args": [&"", 1.0, false],
-"method": &"play"
-}, {
-"args": [&"", 1.0, false],
-"method": &"play"
-}, {
-"args": [&"", 1.0, false],
-"method": &"play"
-}, {
-"args": [&"", 1.0, false],
-"method": &"play"
-}]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("flash:frame")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0, 1.7, 4, 6.7000003, 8.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
-"update": 1,
-"values": [9, 0, 0, 0, 0]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("flash2:frame")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.6, 3.6, 5.2, 8.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
-"update": 1,
-"values": [9, 0, 0, 0, 0]
-}
-tracks/3/type = "method"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("flash2")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(0.6, 3.6, 5.2, 8.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
-"values": [{
-"args": [&"", 1.0, false],
-"method": &"play"
-}, {
-"args": [&"", 1.0, false],
-"method": &"play"
-}, {
-"args": [&"", 1.0, false],
-"method": &"play"
-}, {
-"args": [&"", 1.0, false],
-"method": &"play"
-}]
-}
-tracks/4/type = "value"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("FlashWhite:modulate")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"times": PackedFloat32Array(0.58, 0.6, 0.98, 1.6899999, 1.71, 2.0900002, 3.59, 3.6100001, 3.99, 4.01, 4.3900003, 5.18, 5.2, 5.58, 6.68, 6.7, 7.08, 8.09, 8.110001, 8.49),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_2xk2m"]
-_data = {
-&"RESET": SubResource("Animation_m8acs"),
-&"flashes": SubResource("Animation_jay7v")
-}
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_sowbf"]
 animations = [{
@@ -566,7 +384,8 @@ animations = [{
 }]
 
 [sub_resource type="Animation" id="Animation_m6obw"]
-length = 0.001
+length = 8.0
+step = 1.0
 tracks/0/type = "bezier"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -574,9 +393,9 @@ tracks/0/path = NodePath(".:position:x")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(-510.8944, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(86014, -0.25, 0, 0.25, 0, 88674, -1.3333334, -443.33334, 0, 0),
+"times": PackedFloat32Array(0, 8)
 }
 tracks/1/type = "bezier"
 tracks/1/imported = false
@@ -585,9 +404,9 @@ tracks/1/path = NodePath(".:position:y")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(866.3366, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1590.9999, -0.25, 0, 0.25, 0, 1793, -1.3333334, -33.666687, 0, 0),
+"times": PackedFloat32Array(0, 8)
 }
 
 [sub_resource type="Animation" id="Animation_di1p2"]
@@ -600,9 +419,9 @@ tracks/0/path = NodePath(".:position:x")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
-"points": PackedFloat32Array(-510.8944, 0, 0, 0, 0, -158.41609, -0.22828147, -58.74348, 0.5861281, 150.82785, 746.53357, -0.8144096, -209.64998, 0.85225713, 219.3929, 1632.672, -0.5737885, -147.76088, 0.2784686, 71.71068, 2063.3628, -1.6666667, -429.04288, 0, 0),
-"times": PackedFloat32Array(0, 1.3696887, 4.8864574, 8.329188, 10)
+"handle_modes": PackedInt32Array(2, 2),
+"points": PackedFloat32Array(86028, 0, 0, 0, 0, 88780, -1.6666667, -458.66672, 0, 0),
+"times": PackedFloat32Array(0, 10)
 }
 tracks/1/type = "bezier"
 tracks/1/imported = false
@@ -611,9 +430,9 @@ tracks/1/path = NodePath(".:position:y")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 2, 2, 2, 2),
-"points": PackedFloat32Array(866.3366, 0, 0, 0, 0, 895.04944, -0.22828147, -1.6189137, 0.5861281, 4.15667, 900.9901, -0.8144096, 0, 0.85225713, 0, 860.3961, -0.5737885, 3.8884554, 0.2784686, -1.8871286, 866.3366, -1.6666667, 0, 0, 0),
-"times": PackedFloat32Array(0, 1.3696887, 4.8864574, 8.329188, 10)
+"handle_modes": PackedInt32Array(2, 2),
+"points": PackedFloat32Array(1576, 0, 0, 0, 0, 1765, -1.6666667, -31.5, 0, 0),
+"times": PackedFloat32Array(0, 10)
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_i2cb4"]
@@ -774,9 +593,193 @@ animations = [{
 "speed": 16.0
 }]
 
+[sub_resource type="Animation" id="Animation_c37kj"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_d27ea"]
+resource_name = "nubes"
+length = 154.73334
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hsqry"]
+_data = {
+&"RESET": SubResource("Animation_c37kj"),
+&"nubes": SubResource("Animation_d27ea")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lkluq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("113_kw8ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_g0kst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_67u4u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_5ixmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_qp13i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_w4njt")
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"default",
+"speed": 14.0
+}]
+
+[sub_resource type="Animation" id="Animation_m8acs"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("flash:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("flash2:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FlashWhite:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jay7v"]
+resource_name = "flashes"
+length = 10.0
+loop_mode = 1
+step = 0.01
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("flash")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.7, 4, 6.7000003, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("flash:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.7, 4, 6.7000003, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [9, 0, 0, 0, 0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("flash2:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6, 3.6, 5.2, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [9, 0, 0, 0, 0]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("flash2")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.6, 3.6, 5.2, 8.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}, {
+"args": [&"", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("FlashWhite:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.58, 0.6, 0.98, 1.6899999, 1.71, 2.0900002, 3.59, 3.6100001, 3.99, 4.01, 4.3900003, 5.18, 5.2, 5.58, 6.68, 6.7, 7.08, 8.09, 8.110001, 8.49),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2xk2m"]
+_data = {
+&"RESET": SubResource("Animation_m8acs"),
+&"flashes": SubResource("Animation_jay7v")
+}
+
 [node name="Part2b" type="Node2D" unique_id=1402624390]
 script = ExtResource("1_38yce")
-current_beat = 2
+current_beat = 9
 metadata/_custom_type_script = "uid://dsq7ol5atjcor"
 
 [node name="Layer" type="Node2D" parent="." unique_id=601783291]
@@ -786,6 +789,112 @@ metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 [node name="Parallax2D" type="Parallax2D" parent="Layer" unique_id=1839457231]
 scroll_scale = Vector2(0, 0)
 follow_viewport = false
+
+[node name="Pájaro" type="Node2D" parent="Layer/Parallax2D" unique_id=849943314]
+z_index = 4
+position = Vector2(86014, 1590.9999)
+scale = Vector2(1.01, 1.01)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Layer/Parallax2D/Pájaro" unique_id=719669669]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(30.695854, -580.19794)
+scale = Vector2(0.05, 0.05)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Layer/Parallax2D/Pájaro" unique_id=989522502]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(1.9829855, -543.56433)
+scale = Vector2(0.05, 0.05)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+frame_progress = 0.17426123
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Layer/Parallax2D/Pájaro" unique_id=497503944]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(72.280014, -569.30695)
+scale = Vector2(0.05, 0.05)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+frame = 32
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="Layer/Parallax2D/Pájaro" unique_id=835078179]
+modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
+z_index = -5
+position = Vector2(-33.660583, -579.20795)
+scale = Vector2(0.05, 0.05)
+sprite_frames = SubResource("SpriteFrames_sowbf")
+autoplay = "default"
+frame = 45
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Layer/Parallax2D/Pájaro" unique_id=235306227]
+libraries/ = SubResource("AnimationLibrary_i2cb4")
+
+[node name="ArbustosMirador" type="Sprite2D" parent="Layer/Parallax2D" unique_id=920346825]
+position = Vector2(87539.88, 1341)
+scale = Vector2(1.01, 1.01)
+texture = ExtResource("202_7p3xk")
+
+[node name="FelicityBanco" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1972401059]
+z_index = 6
+position = Vector2(87010.88, 1174)
+texture = ExtResource("203_51t8o")
+
+[node name="CameraGuide2" type="Node2D" parent="Layer/Parallax2D" unique_id=1615964456]
+position = Vector2(87381, 670)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="FondoCiudad" type="Sprite2D" parent="Layer/Parallax2D" unique_id=680846865]
+z_index = -1
+position = Vector2(87322.01, 1376)
+scale = Vector2(1.01, 1.01)
+texture = ExtResource("204_6iqk7")
+
+[node name="humos" type="Node2D" parent="Layer/Parallax2D" unique_id=729055408]
+z_index = 18
+position = Vector2(86419.99, 824)
+scale = Vector2(1.01, 1.01)
+
+[node name="Humo" type="AnimatedSprite2D" parent="Layer/Parallax2D/humos" unique_id=1428056847]
+z_index = -20
+position = Vector2(1489.109, 372.27722)
+scale = Vector2(0.4, 0.4)
+sprite_frames = SubResource("SpriteFrames_sqt0q")
+autoplay = "default"
+frame = 5
+
+[node name="Humo2" type="AnimatedSprite2D" parent="Layer/Parallax2D/humos" unique_id=272491242]
+z_index = -20
+position = Vector2(1447.5248, 385.14853)
+scale = Vector2(0.44, 0.44)
+sprite_frames = SubResource("SpriteFrames_sqt0q")
+autoplay = "default"
+frame = 10
+
+[node name="LayerCreditos" type="Node2D" parent="Layer/Parallax2D" unique_id=1239241557]
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("101_4kao1")
+visible_at_start = false
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="Créditos" type="RichTextLabel" parent="Layer/Parallax2D/LayerCreditos" unique_id=1274502191]
+offset_left = 205.96094
+offset_top = -872.2773
+offset_right = 1465.3672
+offset_bottom = -717.8221
+theme_override_colors/default_color = Color(0.78431374, 0.16470589, 0.24705882, 1)
+theme_override_fonts/normal_font = ExtResource("157_ier1f")
+theme_override_font_sizes/normal_font_size = 100
+text = "Créditos"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Fondo" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1904380655]
 modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
@@ -1191,101 +1300,31 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="Beat30" type="Node2D" parent="." unique_id=2057084841]
+[node name="Beat30" type="Node2D" parent="." unique_id=2057084841 node_paths=PackedStringArray("camera_guide")]
 z_index = 100
 position = Vector2(86609, 766)
 scale = Vector2(1.01, 1.01)
 script = ExtResource("3_8e4dl")
+camera_guide = NodePath("../Layer/Parallax2D/CameraGuide2")
 zoom_out = 1.0
 transition_type = 3
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="Pájaro" type="Node2D" parent="Beat30" unique_id=849943314]
-position = Vector2(-510.8944, 866.3366)
+[node name="Timer" type="Timer" parent="Beat30" unique_id=1583563532]
+wait_time = 2.0
+one_shot = true
+autostart = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=719669669]
-modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
-z_index = -5
-position = Vector2(30.695854, -580.19794)
-scale = Vector2(0.02, 0.02)
-sprite_frames = SubResource("SpriteFrames_sowbf")
-autoplay = "default"
+[node name="Layer" type="Node2D" parent="Beat30" unique_id=1621454208]
+script = ExtResource("101_4kao1")
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 
-[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=989522502]
-modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
-z_index = -5
-position = Vector2(11.883976, -571.2871)
-scale = Vector2(0.02, 0.02)
-sprite_frames = SubResource("SpriteFrames_sowbf")
-autoplay = "default"
-frame_progress = 0.17426123
-
-[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=497503944]
-modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
-z_index = -5
-position = Vector2(47.52754, -566.3367)
-scale = Vector2(0.02, 0.02)
-sprite_frames = SubResource("SpriteFrames_sowbf")
-autoplay = "default"
-frame = 32
-
-[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=835078179]
-modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)
-z_index = -5
-position = Vector2(-8.908104, -579.20795)
-scale = Vector2(0.02, 0.02)
-sprite_frames = SubResource("SpriteFrames_sowbf")
-autoplay = "default"
-frame = 45
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Beat30/Pájaro" unique_id=235306227]
-libraries/ = SubResource("AnimationLibrary_i2cb4")
-
-[node name="ArbustosMirador" type="Sprite2D" parent="Beat30" unique_id=920346825]
-position = Vector2(921.66724, 569.30695)
-texture = ExtResource("202_7p3xk")
-
-[node name="FelicityBanco" type="Sprite2D" parent="Beat30" unique_id=1972401059]
-z_index = -1
-position = Vector2(397.90146, 403.9604)
-scale = Vector2(0.990099, 0.990099)
-texture = ExtResource("203_51t8o")
-
-[node name="CameraGuide" type="Node2D" parent="Beat30" unique_id=1615964456]
-position = Vector2(764.35645, -95.0495)
-script = ExtResource("4_b7jmc")
-zoom = 0.85
-
-[node name="FondoCiudad" type="Sprite2D" parent="Beat30" unique_id=680846865]
-z_index = -23
-position = Vector2(705.938, 603.9603)
-texture = ExtResource("204_6iqk7")
-
-[node name="humos" type="Node2D" parent="Beat30" unique_id=729055408]
-z_index = -25
-position = Vector2(-140.59406, 57.425743)
-
-[node name="Humo" type="AnimatedSprite2D" parent="Beat30/humos" unique_id=1428056847]
-z_index = -20
-position = Vector2(1489.109, 372.27722)
-scale = Vector2(0.4, 0.4)
-sprite_frames = SubResource("SpriteFrames_sqt0q")
-autoplay = "default"
-frame = 5
-
-[node name="Humo2" type="AnimatedSprite2D" parent="Beat30/humos" unique_id=272491242]
-z_index = -20
-position = Vector2(1447.5248, 385.14853)
-scale = Vector2(0.44, 0.44)
-sprite_frames = SubResource("SpriteFrames_sqt0q")
-autoplay = "default"
-frame = 10
-
-[node name="TextBox15" parent="Beat30" unique_id=1735974956 instance=ExtResource("100_5mo1b")]
+[node name="TextBox15" parent="Beat30/Layer" unique_id=1735974956 instance=ExtResource("100_5mo1b")]
 z_index = 15
-offset_left = 158.41278
+offset_left = 158.41406
 offset_top = -844.55444
-offset_right = 2233.655
+offset_right = 2233.6563
 offset_bottom = -178.55444
 text = "Desde aquí arriba, después de todo, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]la ciudad queda lejos[/font][/color],
 como si por fin hubiera llegado hasta aquí.
@@ -1298,10 +1337,221 @@ por pisos que ya no veré. Todo lo que enseñé, [color=#C61A29][font=res://scen
 repartido por las calles[/font][/color], andando solo."
 metadata/_edit_use_anchors_ = true
 
-[node name="Timer" type="Timer" parent="Beat30" unique_id=1583563532]
+[node name="Beat32" type="Node2D" parent="." unique_id=188097287]
+z_index = 100
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+duration = 0.0
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat32" unique_id=2033862726]
+position = Vector2(764.35645, -95.0495)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="Timer" type="Timer" parent="Beat32" unique_id=1019249990]
 wait_time = 2.0
 one_shot = true
 autostart = true
+
+[node name="Layer" type="Node2D" parent="Beat32" unique_id=237261868]
+script = ExtResource("101_4kao1")
+visible_at_start = false
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextoCreditos1" type="RichTextLabel" parent="Beat32/Layer" unique_id=768367130]
+offset_left = 205.94531
+offset_top = -700.9901
+offset_right = 1465.3516
+offset_bottom = -7.9207764
+theme_override_colors/default_color = Color(0.24705882, 0.23137255, 0.23137255, 1)
+theme_override_fonts/normal_font = ExtResource("158_jo65v")
+theme_override_font_sizes/normal_font_size = 55
+bbcode_enabled = true
+text = "[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Game Design[/font][/color]
+Carla Castellà Aragó
+
+[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Conceptualización, Game Design
+y Diseño Gráfico[/font][/color]
+David Gómez Andión
+"
+horizontal_alignment = 1
+
+[node name="Beat33" type="Node2D" parent="." unique_id=523570375]
+z_index = 100
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+duration = 0.0
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat33" unique_id=683471801]
+position = Vector2(764.35645, -95.0495)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="Timer" type="Timer" parent="Beat33" unique_id=101957971]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Layer" type="Node2D" parent="Beat33" unique_id=861751525]
+script = ExtResource("101_4kao1")
+visible_at_start = false
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextoCreditos1" type="RichTextLabel" parent="Beat33/Layer" unique_id=1162591958]
+offset_left = 205.94531
+offset_top = -700.9901
+offset_right = 1465.3516
+offset_bottom = -7.9207764
+theme_override_colors/default_color = Color(0.24705882, 0.23137255, 0.23137255, 1)
+theme_override_fonts/normal_font = ExtResource("158_jo65v")
+theme_override_font_sizes/normal_font_size = 55
+bbcode_enabled = true
+text = "[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Conceptualización, Arte Final,
+Escritura y Apoyo a la Implementación[/font][/color]
+Lilian López González
+
+[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Programación, Artista Técnico,
+Implementación y QA[/font][/color]
+Juan Antonio Nepormoseno Rosales
+"
+horizontal_alignment = 1
+
+[node name="Beat34" type="Node2D" parent="." unique_id=624084600]
+z_index = 100
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+duration = 0.0
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat34" unique_id=1658196019]
+position = Vector2(764.35645, -95.0495)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="Timer" type="Timer" parent="Beat34" unique_id=1422041814]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Layer" type="Node2D" parent="Beat34" unique_id=643278407]
+script = ExtResource("101_4kao1")
+visible_at_start = false
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextoCreditos1" type="RichTextLabel" parent="Beat34/Layer" unique_id=1003199540]
+offset_left = 205.94531
+offset_top = -700.9901
+offset_right = 1465.3516
+offset_bottom = -7.9207764
+theme_override_colors/default_color = Color(0.24705882, 0.23137255, 0.23137255, 1)
+theme_override_fonts/normal_font = ExtResource("158_jo65v")
+theme_override_font_sizes/normal_font_size = 55
+bbcode_enabled = true
+text = "[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Programación[/font][/color]
+Andrea Rodriguez Bernus
+
+[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Conceptualización, Producción,
+Implementación y Escritura[/font][/color]
+Víctor Rubio i Maturana
+"
+horizontal_alignment = 1
+
+[node name="Beat35" type="Node2D" parent="." unique_id=950244314]
+z_index = 100
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+duration = 0.0
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat35" unique_id=1613949854]
+position = Vector2(764.35645, -95.0495)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="Timer" type="Timer" parent="Beat35" unique_id=892673372]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Layer" type="Node2D" parent="Beat35" unique_id=1321350443]
+script = ExtResource("101_4kao1")
+visible_at_start = false
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextoCreditos1" type="RichTextLabel" parent="Beat35/Layer" unique_id=507336038]
+offset_left = 205.94531
+offset_top = -700.9901
+offset_right = 1465.3516
+offset_bottom = -7.9207764
+theme_override_colors/default_color = Color(0.24705882, 0.23137255, 0.23137255, 1)
+theme_override_fonts/normal_font = ExtResource("158_jo65v")
+theme_override_font_sizes/normal_font_size = 55
+bbcode_enabled = true
+text = "[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Storyboard, Concept Art
+y Diseño Gráfico[/font][/color]
+Constanza Salcedo Fiore
+
+[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Animación y Concept Art[/font][/color]
+Janna Subirats Salom
+"
+horizontal_alignment = 1
+
+[node name="Beat36" type="Node2D" parent="." unique_id=2076917058]
+z_index = 100
+position = Vector2(86609, 766)
+scale = Vector2(1.01, 1.01)
+script = ExtResource("3_8e4dl")
+duration = 0.0
+zoom_out = 1.0
+transition_type = 3
+metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="CameraGuide" type="Node2D" parent="Beat36" unique_id=416141212]
+position = Vector2(764.35645, -95.0495)
+script = ExtResource("4_b7jmc")
+zoom = 0.85
+
+[node name="Timer" type="Timer" parent="Beat36" unique_id=1426988094]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="GRACIASPORJUGARLAYER" type="Node2D" parent="Beat36" unique_id=1880148419]
+script = ExtResource("101_4kao1")
+visible_at_start = false
+transition_time = 0.5
+metadata/_custom_type_script = "uid://b5yui4s13ipdq"
+
+[node name="TextoCreditos1" type="RichTextLabel" parent="Beat36/GRACIASPORJUGARLAYER" unique_id=559699654]
+offset_left = 205.94531
+offset_top = -700.9901
+offset_right = 1465.3516
+offset_bottom = -7.9207764
+theme_override_colors/default_color = Color(0.78431374, 0.16470589, 0.24705882, 1)
+theme_override_fonts/normal_font = ExtResource("157_ier1f")
+theme_override_font_sizes/normal_font_size = 150
+bbcode_enabled = true
+text = "¡Gracias
+por jugar!"
+horizontal_alignment = 1
 
 [connection signal="finished" from="Beat21/TextBox6" to="Beat21" method="stop"]
 [connection signal="finished" from="Beat31/TextBox7" to="Beat31/Timer" method="start"]
@@ -1318,4 +1568,22 @@ autostart = true
 [connection signal="finished" from="Beat28/CityKeyInteraction" to="Beat28/Timer" method="start"]
 [connection signal="timeout" from="Beat28/Timer" to="Beat28" method="stop"]
 [connection signal="timeout" from="Beat29/Timer" to="Beat29" method="stop"]
+[connection signal="finished" from="Beat30" to="Beat30/Layer" method="hide_layer"]
+[connection signal="started" from="Beat30" to="Layer/Parallax2D/Pájaro/AnimationPlayer" method="play" binds= ["pajaroVolando"]]
 [connection signal="timeout" from="Beat30/Timer" to="Beat30" method="stop"]
+[connection signal="finished" from="Beat32" to="Beat32/Layer" method="hide_layer"]
+[connection signal="started" from="Beat32" to="Beat32/Layer" method="show_layer"]
+[connection signal="started" from="Beat32" to="Layer/Parallax2D/LayerCreditos" method="show_layer"]
+[connection signal="timeout" from="Beat32/Timer" to="Beat32" method="stop"]
+[connection signal="finished" from="Beat33" to="Beat33/Layer" method="hide_layer"]
+[connection signal="started" from="Beat33" to="Beat33/Layer" method="show_layer"]
+[connection signal="timeout" from="Beat33/Timer" to="Beat33" method="stop"]
+[connection signal="finished" from="Beat34" to="Beat34/Layer" method="hide_layer"]
+[connection signal="started" from="Beat34" to="Beat34/Layer" method="show_layer"]
+[connection signal="timeout" from="Beat34/Timer" to="Beat34" method="stop"]
+[connection signal="finished" from="Beat35" to="Beat35/Layer" method="hide_layer"]
+[connection signal="finished" from="Beat35" to="Layer/Parallax2D/LayerCreditos" method="hide_layer"]
+[connection signal="started" from="Beat35" to="Beat35/Layer" method="show_layer"]
+[connection signal="timeout" from="Beat35/Timer" to="Beat35" method="stop"]
+[connection signal="started" from="Beat36" to="Beat36/GRACIASPORJUGARLAYER" method="show_layer"]
+[connection signal="timeout" from="Beat36/Timer" to="Beat36" method="stop"]
