@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://bmvpumymfomu4"]
+
+[ext_resource type="Script" uid="uid://btn0lpc0l2s1x" path="res://components/tutorial_button_next_beat.gd" id="1_xv6oh"]
+[ext_resource type="Texture2D" uid="uid://bipkiyap33iln" path="res://components/slide_button/button.svg" id="2_0g6c6"]
+
+[sub_resource type="Animation" id="Animation_kj5co"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MarginContainer/Button:offset_transform_position_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MarginContainer/Button:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_0g6c6"]
+resource_name = "slide"
+length = 2.4000000000000004
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MarginContainer/Button:offset_transform_position_ratio")
+tracks/0/interp = 2
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.5, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(-1.5, 0), Vector2(-1.5, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MarginContainer/Button:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.5, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kj5co"]
+_data = {
+&"RESET": SubResource("Animation_kj5co"),
+&"slide": SubResource("Animation_0g6c6")
+}
+
+[node name="TutorialButtonNextBeat" type="CanvasLayer" unique_id=1489947866]
+layer = 9999
+script = ExtResource("1_xv6oh")
+
+[node name="Control" type="Control" parent="." unique_id=979031901]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=1590086681]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -60.0
+offset_top = -60.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 60
+
+[node name="Button" type="TextureRect" parent="Control/MarginContainer" unique_id=1493204842]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.75, 0.75)
+texture = ExtResource("2_0g6c6")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Control" unique_id=2087682769]
+libraries/ = SubResource("AnimationLibrary_kj5co")

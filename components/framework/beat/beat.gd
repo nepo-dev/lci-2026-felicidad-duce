@@ -89,9 +89,13 @@ func start() -> void:
 func stop() -> void:
 	print("%s stopped" % name)
 	if wait_for_click_to_advance:
+		var tutorial_button := get_tree().create_timer(4)
+		tutorial_button.timeout.connect(TutorialButtonNextBeat.show_button)
 		await user_clicked
 		while not has_transition_finished():
 			await user_clicked
+	TutorialButtonNextBeat.hide_button()
+
 	finished.emit()
 	#process_mode = PROCESS_MODE_DISABLED
 

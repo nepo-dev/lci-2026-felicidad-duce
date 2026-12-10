@@ -20,6 +20,7 @@ config/icon="uid://crlgf286st7kd"
 [autoload]
 
 Camera="*uid://c72xsf2iba5ae"
+TutorialButtonNextBeat="*uid://bmvpumymfomu4"
 
 [display]
 
