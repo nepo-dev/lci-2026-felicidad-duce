@@ -94,6 +94,7 @@ func stop() -> void:
 		await user_clicked
 		while not has_transition_finished():
 			await user_clicked
+		tutorial_button.timeout.disconnect(TutorialButtonNextBeat.show_button)
 	TutorialButtonNextBeat.hide_button()
 
 	finished.emit()
