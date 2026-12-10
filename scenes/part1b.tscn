@@ -80,10 +80,6 @@ zoom_out = 1.0
 transition_type = 4
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
-[node name="MapaGracia" type="Sprite2D" parent="Beat11" unique_id=1031179461]
-position = Vector2(17, 1)
-texture = ExtResource("8_qsj3g")
-
 [node name="CameraGuide" type="Node2D" parent="Beat11" unique_id=317245763]
 script = ExtResource("6_3ytmh")
 
@@ -166,6 +162,10 @@ script = ExtResource("2_xypd6")
 camera_guide = NodePath("CameraGuide")
 duration = 0.0
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
+
+[node name="MapaGracia" type="Sprite2D" parent="Beat14" unique_id=1031179461]
+position = Vector2(-2034, 1)
+texture = ExtResource("8_qsj3g")
 
 [node name="MujeresConfusas" type="Sprite2D" parent="Beat14" unique_id=463115331]
 position = Vector2(-418.67578, 451.09998)

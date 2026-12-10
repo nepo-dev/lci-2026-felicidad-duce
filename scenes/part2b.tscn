@@ -828,10 +828,10 @@ follow_viewport = false
 [node name="Beat21" type="Node2D" parent="." unique_id=1416117299 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
 script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="TextBox6" parent="Beat21" unique_id=1086103240 instance=ExtResource("100_5mo1b")]
@@ -849,17 +849,17 @@ script = ExtResource("4_b7jmc")
 [node name="Beat31" type="Node2D" parent="." unique_id=776209267 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(59194, 762)
 script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="TextBox7" parent="Beat31" unique_id=1603631282 instance=ExtResource("100_5mo1b")]
 z_index = 15
-offset_left = 102.0
-offset_top = -413.0
-offset_right = 901.0
-offset_bottom = 279.0
+offset_left = 99.0
+offset_top = -368.0
+offset_right = 898.0
+offset_bottom = 324.0
 text = "Bajo el nombre prestado de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Olga del Castillo[/font][/color], inspirado en el pueblo de mi padre, empecé a escribir en la revista [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Siluetas[/font][/color]. Así logré entrar en los hogares de las [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]grandes firmas[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]compartir con sus lectoras[/font][/color] consejos e ideas."
 
 [node name="RevistaAbierta" type="Sprite2D" parent="Beat31" unique_id=1200031955]
@@ -880,9 +880,9 @@ one_shot = true
 [node name="Beat22" type="Node2D" parent="." unique_id=1380089806 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(61365, 762)
 script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="ParedRadio" type="Sprite2D" parent="Beat22" unique_id=957822000]
@@ -908,17 +908,18 @@ offset_left = -291.0
 offset_top = -699.0
 offset_right = 848.0
 offset_bottom = 115.0
-text = "Entendí que para enseñar había que hacer valer mi palabra, y me fui a la radio. 
+text = "Entendí que para enseñar había que [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]hacer valer mi palabra
+[/font][/color], y me fui a la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]radio. [/font][/color]
 
-Dos veces por semana entraba en Radio Barcelona y hablaba delante del aparato, sin verles la cara. Y me pasaban consultas y más consultas: de cómo cortar un vestido, de modas de antes y de penas y apuros de dentro de casa. Yo les respondía lo que sabía, y volví a tener alumnas."
+Dos veces por semana entraba en [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Radio Barcelona[/font][/color] y hablaba delante del aparato. Me pasaban consultas de cómo [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]cortar un vestido[/font][/color], de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]modas de antes[/font][/color] y de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]penas y apuros[/font][/color] de dentro de casa. Yo les respondía lo que sabía, y volví a tener [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]alumnas[/font][/color]."
 
 [node name="Beat23" type="Node2D" parent="." unique_id=1448731298 node_paths=PackedStringArray("camera_guide")]
 position = Vector2(64298, 762)
 script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
 wait_for_click_to_advance = false
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="RadioInteraction" parent="Beat23" unique_id=1546639483 instance=ExtResource("107_00dy8")]
@@ -935,9 +936,9 @@ one_shot = true
 z_index = 5
 position = Vector2(66673, 762)
 script = ExtResource("3_8e4dl")
+camera_guide = NodePath("CameraGuide")
 zoom_out = 1.0
 transition_type = 4
-camera_guide = NodePath("CameraGuide")
 metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="Tren" type="Sprite2D" parent="Beat24" unique_id=1407910644]
@@ -968,11 +969,11 @@ autostart = true
 z_index = 15
 offset_left = -369.0
 offset_top = -735.0
-offset_right = 986.0
+offset_right = 1269.0
 offset_bottom = -43.0
-text = "Los tiempos apretaban, y yo, testaruda como siempre, quise que la escuela volviera a ser aquel proyecto al que tanto cariño le había puesto.
+text = "Los tiempos apretaban, y yo, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]testaruda como siempre[/font][/color], quise que la escuela volviera a ser aquel proyecto al que [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]tanto cariño le había puesto.[/font][/color]
 
-Como ya me conocían, volví a juntar chicas. Las llevaba a pasarelas y las traía a residencias, de arriba abajo, y les enseñaba cómo rodaba de verdad el oficio de la moda."
+Como ya me conocían, volví a juntar chicas. Las llevaba a [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]pasarelas[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]las traía a residencias[/font][/color], de arriba abajo, y les enseñaba cómo rodaba de verdad el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]oficio de la moda.[/font][/color]"
 
 [node name="Beat25" type="Node2D" parent="." unique_id=1916420086]
 position = Vector2(66673, 762)
@@ -1032,7 +1033,7 @@ offset_left = 5047.0
 offset_top = -526.0
 offset_right = 5612.0
 offset_bottom = 436.0
-text = "Conseguimos pasarelas y muestras de las alumnas.
+text = "Conseguimos [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]pasarelas[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]muestras de las alumnas[/font][/color].
 Por fin teníamos algo nuestro para enseñar con condiciones. "
 
 [node name="Beat26" type="Node2D" parent="." unique_id=1055196657]
@@ -1047,11 +1048,10 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 z_index = 15
 offset_left = -724.0
 offset_top = -678.0
-offset_right = 734.0
+offset_right = 942.0
 offset_bottom = 284.0
-text = "Y volví al papel, a enseñar por correspondencia. Con libros de historia, y explicando el método que habíamos sacado adelante, y con cartas a las chicas que querían aprender, y dando charlas en otras capitales de Europa.
-
-Poco a poco, volvimos a encontrar nuestro sitio."
+text = "Y volví al [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]papel[/font][/color], a enseñar por correspondencia. Con [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]libros[/font][/color], y explicando el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]método[/font][/color] que habíamos sacado adelante, y con [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]cartas[/font][/color] a las chicas que querían aprender, y dando [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]charlas[/font][/color] en otras capitales de Europa. Poco a poco, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]volvimos a encontrar nuestro sitio.[/font][/color]
+"
 
 [node name="FeliEscribiendo" type="Sprite2D" parent="Beat26" unique_id=2144044374]
 position = Vector2(757, 357.5)
@@ -1085,13 +1085,13 @@ metadata/_custom_type_script = "uid://ch0m0yimte0qe"
 
 [node name="TextBox13" parent="Beat27" unique_id=1648530942 instance=ExtResource("100_5mo1b")]
 z_index = 15
-offset_left = -621.0
-offset_top = -704.0
-offset_right = 799.0
-offset_bottom = -38.0
-text = "Muchos años me acompañó Pedro Rodríguez Cervera, que fue profesor en la escuela y uno de los grandes de la moda.
+offset_left = -709.0
+offset_top = -701.0
+offset_right = 711.0
+offset_bottom = -35.0
+text = "Muchos años me acompañó [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Pedro Rodríguez[/font][/color], que fue profesor en la escuela y uno de los grandes de la moda.
 
-Y me dieron la llave de la ciudad, el honor más grande de esta Barcelona que me vio crecer y por la que di tanto."
+Y me dieron la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]llave de la ciudad[/font][/color], el honor más grande de esta [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Barcelona[/font][/color] por la que di tanto."
 
 [node name="CameraGuide" type="Node2D" parent="Beat27" unique_id=2096122376]
 z_index = 100

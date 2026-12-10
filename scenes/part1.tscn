@@ -1005,6 +1005,11 @@ metadata/_custom_type_script = "uid://b5yui4s13ipdq"
 scroll_scale = Vector2(0, 0)
 follow_viewport = false
 
+[node name="EscolaFarigola" type="Sprite2D" parent="Layer/Parallax2D" unique_id=941631338]
+position = Vector2(19347, 766.99994)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("222_4estv")
+
 [node name="Fondo" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1904380655]
 modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
 z_index = -5
@@ -1162,7 +1167,7 @@ one_shot = true
 
 [node name="Beat2" type="Node2D" parent="." unique_id=220442221 node_paths=PackedStringArray("camera_guide")]
 z_index = 15
-position = Vector2(107, 0)
+position = Vector2(112, 0)
 script = ExtResource("37_7ldtj")
 camera_guide = NodePath("CameraGuide")
 duration = 1.0
@@ -1460,11 +1465,6 @@ metadata/_edit_use_anchors_ = true
 z_index = 15
 position = Vector2(-67, 886)
 texture = ExtResource("221_onvwc")
-
-[node name="EscolaFarigola" type="Sprite2D" parent="Beat9/Farigola" unique_id=941631338]
-position = Vector2(2653, 494.99994)
-scale = Vector2(1.05, 1.05)
-texture = ExtResource("222_4estv")
 
 [node name="Timer" type="Timer" parent="Beat9" unique_id=1706897246]
 wait_time = 0.5
