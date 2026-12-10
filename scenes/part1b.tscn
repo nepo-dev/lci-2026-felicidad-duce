@@ -24,7 +24,6 @@
 [ext_resource type="Texture2D" uid="uid://c0bovr4uyhowi" path="res://scenes/part1/08_EscuelaTaller/Sprites/metodo_feli.png" id="21_4erdw"]
 [ext_resource type="Texture2D" uid="uid://c8h114k43il7x" path="res://scenes/part1/09_GuerraCivil/Sprites/feli_guerracivil.png" id="22_637bc"]
 [ext_resource type="Texture2D" uid="uid://dfgahwh0kde78" path="res://scenes/part1/09_GuerraCivil/Sprites/soldados.png" id="23_urjtf"]
-[ext_resource type="Texture2D" uid="uid://df2xwdsqmei4u" path="res://scenes/part1/05_Farigola/sprites/escola_farigola.png" id="25_e3b6a"]
 [ext_resource type="Texture2D" uid="uid://dmo4tf7id0onn" path="res://scenes/part1/cuadradoBlanco.png" id="26_18kh1"]
 
 [node name="Part1b" type="Node2D" unique_id=930452226]
@@ -67,10 +66,10 @@ one_shot = true
 autostart = true
 
 [node name="FarigolaFinal" parent="Beat10" unique_id=1603631282 instance=ExtResource("7_fdodd")]
-offset_left = -221.0
-offset_top = -610.0
-offset_right = 829.0
-offset_bottom = 130.0
+offset_left = -55.0
+offset_top = -725.0
+offset_right = 995.0
+offset_bottom = 15.0
 text = "Gracias a él, empecé a enseñar modisteria a niñas. Daba las clases 
 en el patio, entre [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]camelias[/font][/color], [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]rosales[/font][/color], [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]tulipanes[/font][/color] y [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]cipreses.[/font][/color] Fue allí dónde empecé a imaginar una [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela propia.[/font][/color]"
 
@@ -231,7 +230,7 @@ position = Vector2(-484, 481)
 texture = ExtResource("13_mlrwk")
 
 [node name="CincoPesetasInteraccion" parent="Beat15" unique_id=730137135 instance=ExtResource("14_q3nod")]
-position = Vector2(-921, -753)
+position = Vector2(-752, -753)
 
 [node name="CameraGuide" type="Node2D" parent="Beat15" unique_id=1513646277]
 script = ExtResource("6_3ytmh")
@@ -324,9 +323,9 @@ texture = ExtResource("16_j2fbt")
 
 [node name="TextBox3" parent="Beat18" unique_id=1302194984 instance=ExtResource("7_fdodd")]
 offset_left = -781.0
-offset_top = -589.0
+offset_top = -643.0
 offset_right = 311.0
-offset_bottom = -145.0
+offset_bottom = -199.0
 text = "Con[color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf] siete medímetros[/font][/color] obteníamos
 las escalas para los vestidos.
 
@@ -416,16 +415,11 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="EscolaFarigola" type="Sprite2D" parent="." unique_id=1188647789]
-z_index = -1
-position = Vector2(18855, 807)
-texture = ExtResource("25_e3b6a")
-
-[node name="Fondo2" type="Sprite2D" parent="." unique_id=820124820]
-modulate = Color(0.98450464, 0.98296434, 0.9720358, 1)
+[node name="Fondo" type="Sprite2D" parent="." unique_id=97518096]
+modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
 z_index = -5
-position = Vector2(27125, 582.00006)
-scale = Vector2(148.90376, 8.25556)
+position = Vector2(38859, 1035.8936)
+scale = Vector2(109.51898, 8.25556)
 texture = ExtResource("26_18kh1")
 
 [connection signal="close_to_finish" from="." to="LoadNextScene" method="load_scene"]

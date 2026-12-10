@@ -776,6 +776,7 @@ animations = [{
 
 [node name="Part2b" type="Node2D" unique_id=1402624390]
 script = ExtResource("1_38yce")
+current_beat = 2
 metadata/_custom_type_script = "uid://dsq7ol5atjcor"
 
 [node name="Layer" type="Node2D" parent="." unique_id=601783291]
@@ -1069,7 +1070,8 @@ text = "Y volví al [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBo
 Con [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]libros[/font][/color], y explicando el [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]método[/font][/color] que teníamos,
 y con [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]cartas[/font][/color] y dando [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]charlas[/font][/color] en otras ciudades.
 
-Poco a poco, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]volvimos a encontrar nuestro sitio.[/font][/color]
+Volvimos a encontrar
+nuestro sitio.
 "
 
 [node name="FeliEscribiendo" type="Sprite2D" parent="Beat26" unique_id=2144044374]
@@ -1216,7 +1218,7 @@ position = Vector2(11.883976, -571.2871)
 scale = Vector2(0.02, 0.02)
 sprite_frames = SubResource("SpriteFrames_sowbf")
 autoplay = "default"
-frame = 15
+frame_progress = 0.17426123
 
 [node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Beat30/Pájaro" unique_id=497503944]
 modulate = Color(0.43529412, 0.3647059, 0.3529412, 1)

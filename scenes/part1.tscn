@@ -1006,14 +1006,14 @@ scroll_scale = Vector2(0, 0)
 follow_viewport = false
 
 [node name="EscolaFarigola" type="Sprite2D" parent="Layer/Parallax2D" unique_id=941631338]
-position = Vector2(19347, 766.99994)
+position = Vector2(19170, 766.99994)
 scale = Vector2(1.05, 1.05)
 texture = ExtResource("222_4estv")
 
 [node name="Fondo" type="Sprite2D" parent="Layer/Parallax2D" unique_id=1904380655]
 modulate = Color(0.9607843, 0.95686275, 0.92941177, 1)
 z_index = -5
-position = Vector2(35987, 916.89355)
+position = Vector2(35926, 917)
 scale = Vector2(109.51898, 8.25556)
 texture = ExtResource("4_48sqg")
 
@@ -1349,10 +1349,10 @@ position = Vector2(-8639, 0)
 
 [node name="EscuelaMonjasText3" parent="Beat6/EscuelaMonjas2" unique_id=1969452792 instance=ExtResource("38_ef2xy")]
 z_index = 15
-offset_left = 8895.0
-offset_top = 249.0
-offset_right = 9663.0
-offset_bottom = 592.0
+offset_left = 8945.0
+offset_top = 308.0
+offset_right = 9713.0
+offset_bottom = 651.0
 text = "No dejé que eso me hundiese y me propuse [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]esforzarme en los estudios.[/font][/color]"
 metadata/_edit_use_anchors_ = true
 
@@ -1406,10 +1406,10 @@ texture = ExtResource("219_njo3d")
 
 [node name="EscuelaMonjasText4" parent="Beat7/EscuelaMonjas2" unique_id=100275373 instance=ExtResource("38_ef2xy")]
 z_index = 15
-offset_left = 12039.0
-offset_top = 350.0
-offset_right = 10849.0
-offset_bottom = -650.0
+offset_left = 11966.0
+offset_top = 283.0
+offset_right = 10776.0
+offset_bottom = -717.0
 text = "Mis esfuerzos dieron frutos y las monjas consideraron que tenía un talento privilegiado. Premiaron mis esfuerzos con beneficios a los que antes no tenía acceso, [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]clases de pintura.[/font][/color]"
 metadata/_edit_use_anchors_ = true
 
@@ -1459,7 +1459,9 @@ offset_left = 37.0
 offset_top = -210.0
 offset_right = 1223.0
 offset_bottom = 231.0
-text = "Trasladaron a mi padre al barrio de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Vallcarca[/font][/color], a la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela Farigola[/font][/color], para que trabajara de conserje."
+text = "Trasladaron a mi padre al barrio 
+de [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]Vallcarca[/font][/color], a la [color=#C61A29][font=res://scenes/fonts/Fraunces_72pt-SemiBold.ttf]escuela Farigola[/font][/color], 
+para que trabajara de conserje."
 metadata/_edit_use_anchors_ = true
 
 [node name="FelicidadMaleta" type="Sprite2D" parent="Beat9/Farigola" unique_id=2086083667]
@@ -1486,6 +1488,7 @@ script = ExtResource("53_7l036")
 [connection signal="started" from="Beat2" to="Beat2/Layer 2" method="show_layer"]
 [connection signal="finished" from="Beat2/Layer 2/Parallax2D2/TextTorreReloj2" to="Beat2/Timer" method="start"]
 [connection signal="timeout" from="Beat2/Timer" to="Beat2" method="stop"]
+[connection signal="started" from="Beat3" to="Beat3/Cuadro" method="play"]
 [connection signal="animation_finished" from="Beat3/Cuadro" to="Beat3/Cuadro" method="_on_animation_finished"]
 [connection signal="finished" from="Beat3/ParedCuadros/ParedCuadrosText" to="Beat3/Timer" method="start"]
 [connection signal="timeout" from="Beat3/Timer" to="Beat3" method="stop"]
