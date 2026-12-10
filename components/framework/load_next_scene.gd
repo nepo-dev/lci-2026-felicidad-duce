@@ -9,9 +9,10 @@ var _load_already_finished: bool = false
 var next_sequence: FrameworkNode
 
 func _process(_delta: float) -> void:
-	var result := ResourceLoader.load_threaded_get_status(next_scene, _loading_progress)
-	if result == ResourceLoader.THREAD_LOAD_LOADED and _loading_progress[0] >= .9999999:
-		instantiate_scene(ResourceLoader.load_threaded_get(next_scene))
+	if _load_already_requested and not _load_already_finished:
+		var result := ResourceLoader.load_threaded_get_status(next_scene, _loading_progress)
+		if result == ResourceLoader.THREAD_LOAD_LOADED and _loading_progress[0] >= .9999999:
+			instantiate_scene(ResourceLoader.load_threaded_get(next_scene))
 
 func load_scene() -> void:
 	if not _load_already_requested:
